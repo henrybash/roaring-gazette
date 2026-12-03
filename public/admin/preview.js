@@ -40,4 +40,5 @@
 
   CMS.registerPreviewStyle('preview.css');
   CMS.registerPreviewTemplate('articles', ArticlePreview);
+  CMS.registerPreviewTemplate('archive', ArticlePreview);
 })();

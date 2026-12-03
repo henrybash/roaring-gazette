@@ -37,6 +37,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 BASE_URL = "https://www.theroaringgazette.net"
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES_DIR = ROOT / "src" / "content" / "articles"
+ARCHIVE_DIR = ROOT / "src" / "content" / "archive"  # older posts (scripts/archive-old.mjs)
 IMAGES_DIR = ROOT / "public" / "images" / "articles"
 CACHE_DIR = Path(__file__).resolve().parent / ".cache"
 DEFAULT_AUTHOR = "JWMS Newspaper Club"
@@ -494,7 +495,8 @@ def write_post(post: Post) -> Path:
     if post.cover:
         lines.append(f"coverImage: {yaml_str(post.cover)}")
     lines += [f"excerpt: {yaml_str(post.excerpt)}", "draft: false", "---", "", post.body]
-    path = ARTICLES_DIR / f"{post.slug}.md"
+    archived = ARCHIVE_DIR / f"{post.slug}.md"
+    path = archived if archived.exists() else ARTICLES_DIR / f"{post.slug}.md"
     path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return path
 
@@ -529,7 +531,7 @@ def main() -> None:
     uncategorized: list[str] = []
     for i, url in enumerate(urls, 1):
         slug = url.rstrip("/").rsplit("/post/", 1)[1]
-        if (ARTICLES_DIR / f"{slug}.md").exists() and not args.force:
+        if ((ARTICLES_DIR / f"{slug}.md").exists() or (ARCHIVE_DIR / f"{slug}.md").exists()) and not args.force:
             skipped += 1
             continue
         print(f"[{i}/{len(urls)}] {slug}")

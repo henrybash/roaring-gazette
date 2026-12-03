@@ -3,7 +3,13 @@ import { glob } from 'astro/loaders';
 import { CATEGORIES } from './lib/categories';
 
 const articles = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/articles' }),
+  // Recent stories live in articles/, older ones in archive/ (moved by scripts/archive-old.mjs to keep
+  // the editor fast). The site treats them the same: the file name is the URL, whichever folder it's in.
+  loader: glob({
+    pattern: ['articles/**/*.{md,mdx}', 'archive/**/*.{md,mdx}'],
+    base: './src/content',
+    generateId: ({ entry }) => entry.replace(/^.*\//, '').replace(/\.mdx?$/, ''),
+  }),
   schema: z.object({
     title: z.string(),
     author: z.string().default('JWMS Newspaper Club'),

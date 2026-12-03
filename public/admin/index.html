@@ -9,15 +9,15 @@
   </head>
   <body>
     <script>
-      // Open the article list newest-first. Decap remembers whatever sort an editor picks
+      // Open the article lists newest-first. Decap remembers whatever sort an editor picks
       // after that, so this only sets the starting point.
       try {
         const key = 'decap-cms.entries.sort';
         const saved = JSON.parse(localStorage.getItem(key) || '{}');
-        if (!saved.articles) {
-          saved.articles = { pubDate: { key: 'pubDate', direction: 'Descending', index: 0 } };
-          localStorage.setItem(key, JSON.stringify(saved));
+        for (const collection of ['articles', 'archive']) {
+          saved[collection] ??= { pubDate: { key: 'pubDate', direction: 'Descending', index: 0 } };
         }
+        localStorage.setItem(key, JSON.stringify(saved));
       } catch {}
     </script>
     <script>
@@ -63,7 +63,10 @@
       })();
     </script>
     <!-- Decap CMS: the article editor. Settings live in ./config.yml -->
-    <script src="https://unpkg.com/decap-cms@^3.8.3/dist/decap-cms.js"></script>
+    <!-- Exact version so browsers can cache the 5 MB editor for good (a version range re-checks every minute).
+         To upgrade: change the number to the latest from https://www.npmjs.com/package/decap-cms -->
+    <link rel="preconnect" href="https://unpkg.com" />
+    <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
     <script src="preview.js"></script>
   </body>
 </html>

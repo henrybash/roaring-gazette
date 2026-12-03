@@ -1,0 +1,40 @@
+name: Archive old articles
+
+# Once a month, move published articles older than 3 months from src/content/articles/ into
+# src/content/archive/ so the newsroom editor stays fast. Nothing changes on the website itself.
+# Run it any time from Actions → Archive old articles → Run workflow.
+on:
+  schedule:
+    - cron: '0 9 1 * *' # 1st of every month, 09:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - run: node scripts/archive-old.mjs
+
+      - name: Commit
+        run: |
+          git add -A src/content
+          if git diff --cached --quiet; then
+            echo "Nothing to archive."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archive articles older than 3 months"
+          git push

@@ -8,13 +8,15 @@ Built with [Astro](https://astro.build) + [Tailwind CSS](https://tailwindcss.com
 
 | Path | What it is |
 | --- | --- |
-| `src/content/articles/*.md` | One Markdown file per article (frontmatter + body) |
+| `src/content/articles/*.md` | One Markdown file per article from the last 3 months (frontmatter + body) |
+| `src/content/archive/*.md` | Older articles, moved there monthly by `scripts/archive-old.mjs` (same URLs on the site) |
 | `public/images/articles/<slug>/` | Images for each article |
 | `src/content.config.ts` | Article schema (`title`, `author`, `pubDate`, `category`, `coverImage`, `excerpt`, `draft`, `featured`) |
 | `src/lib/categories.ts` | The 16 official categories |
 | `src/lib/site.ts` | Site title, subtitle, contact email, social links, navigation |
 | `public/admin/` | The newsroom editor (Decap CMS) and its `config.yml` |
 | `.github/workflows/deploy.yml` | Builds and deploys the site on every push to `main` |
+| `.github/workflows/archive.yml` | On the 1st of each month, moves articles older than 3 months into the archive |
 | `scripts/make-thumbs.mjs` | Makes small cover thumbnails (`public/thumbs/`, generated, not committed) before every dev/build |
 | `scripts/scrape_wix.py` | One-time migration from the old Wix site |
 | `worker/` | Optional heart-counter API (Cloudflare Worker). See `worker/README.md` |
@@ -84,6 +86,13 @@ The editor needs a login service, because a static site can't safely check passw
 *Articles → New Article*, then fill in the title, author, date, category, cover image, excerpt, and text.
 New articles start as **Draft** (hidden from the site). Untick it to publish, or tick **Feature on homepage**
 to put the story in the top-stories area.
+
+### Articles vs. Archive
+
+The editor has two lists. **Articles** holds the last 3 months and opens instantly; **Archive** holds everything
+older and only loads when you click it (or use *Search all*). On the 1st of each month a GitHub Action moves
+articles older than 3 months into the Archive (drafts are never moved). Nothing changes on the website: links
+and images stay the same. To archive right away: *Actions → Archive old articles → Run workflow*.
 
 ### Testing the editor on your computer
 

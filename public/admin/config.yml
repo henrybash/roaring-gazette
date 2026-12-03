@@ -46,7 +46,7 @@ collections:
   - name: articles
     label: Articles
     label_singular: Article
-    description: Every story in The Roaring Gazette. New articles start as drafts. Untick "Draft" to publish.
+    description: Stories from the last 3 months. New articles start as drafts. Untick "Draft" to publish. Older stories move to the Archive automatically each month.
     folder: src/content/articles
     create: true
     slug: "{{slug}}"
@@ -57,13 +57,13 @@ collections:
     media_folder: "/public/images/articles/{{filename}}"
     public_folder: "/images/articles/{{filename}}"
     # The list opens sorted newest-first (set in admin/index.html); these are the other choices
-    sortable_fields: [pubDate, title, author, category]
-    view_filters:
+    sortable_fields: &sortable [pubDate, title, author, category]
+    view_filters: &filters
       - { label: Drafts, field: draft, pattern: true }
       - { label: Featured, field: featured, pattern: true }
-    view_groups:
+    view_groups: &groups
       - { label: Category, field: category }
-    fields:
+    fields: &fields
       - { label: Title, name: title, widget: string }
       - label: Author
         name: author
@@ -118,3 +118,22 @@ collections:
         default: true
         required: false
       - { label: Article, name: body, widget: markdown }
+
+  # Older stories (moved here monthly by .github/workflows/archive.yml). Kept separate so the editor
+  # only downloads them when someone opens the Archive. Same fields, same URLs and images on the site.
+  - name: archive
+    label: Archive
+    label_singular: Archived article
+    description: Stories older than 3 months. Editing works the same as in Articles. Use the search box at the top to find an old story quickly.
+    folder: src/content/archive
+    create: false
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} — {{author}} ({{pubDate | date('MMM D, YYYY')}})"
+    media_folder: "/public/images/articles/{{filename}}"
+    public_folder: "/images/articles/{{filename}}"
+    sortable_fields: *sortable
+    view_filters: *filters
+    view_groups: *groups
+    fields: *fields
