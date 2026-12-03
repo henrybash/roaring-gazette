@@ -4,7 +4,7 @@ The student newspaper of **Julius West Middle School** (Rockville, MD), publishe
 [theroaringgazette.net](https://theroaringgazette.net).
 
 Built with [Astro](https://astro.build) + [Tailwind CSS](https://tailwindcss.com), edited with
-[Pages CMS](https://pagescms.org), and hosted for free on **GitHub Pages**.
+[Decap CMS](https://decapcms.org) at `/admin`, and hosted for free on **GitHub Pages**.
 
 | Path | What it is |
 | --- | --- |
@@ -13,7 +13,7 @@ Built with [Astro](https://astro.build) + [Tailwind CSS](https://tailwindcss.com
 | `src/content.config.ts` | Article schema (`title`, `author`, `pubDate`, `category`, `coverImage`, `excerpt`, `draft`, `featured`) |
 | `src/lib/categories.ts` | The 16 official categories |
 | `src/lib/site.ts` | Site title, subtitle, contact email, social links, navigation |
-| `.pages.yml` | Pages CMS editor configuration |
+| `public/admin/` | The newsroom editor (Decap CMS) and its `config.yml` |
 | `.github/workflows/deploy.yml` | Builds and deploys the site on every push to `main` |
 | `scripts/scrape_wix.py` | One-time migration from the old Wix site |
 
@@ -52,19 +52,44 @@ The workflow reads the correct URL and base path from GitHub automatically, so l
 
 Tip: in Settings → Pages you can also *verify* the domain for your account to prevent takeovers.
 
-## 3. Edit articles with Pages CMS
+## 3. The newsroom editor (`/admin`)
 
-1. Go to [app.pagescms.org](https://app.pagescms.org) and sign in with GitHub.
-2. Install the Pages CMS GitHub app on the `roaring-gazette` repository when prompted, then open it.
-3. Under **Articles** you can create and edit stories with a rich-text editor, upload images, pick a category,
-   mark an article as **featured** (homepage hero), and toggle **draft**.
-4. Saving commits the change to GitHub, which automatically rebuilds and redeploys the site.
+Editors write and publish articles at **`<your site>/admin/`**, for example
+`https://henrybash.github.io/roaring-gazette/admin/` (later `https://theroaringgazette.net/admin/`).
+Saving an article commits it to GitHub, and the site redeploys itself in about a minute.
 
-New articles start as **drafts**. Drafts are visible in `npm run dev` but are left out of the live site.
-Untick *Draft* to publish.
+### Turn on username/password logins (one-time setup, about 10 minutes)
 
-To let other club members edit, add them as collaborators on the GitHub repository
-(Settings → Collaborators). They can then sign in to Pages CMS with their own GitHub account.
+The editor needs a login service, because a static site can't safely check passwords by itself.
+**DecapBridge** is the recommended one: free for 10 editors, and nobody needs a GitHub account.
+
+1. Create a fine-grained GitHub token: GitHub → Settings → Developer settings → Personal access tokens →
+   **Fine-grained tokens** → *Generate new token*. Limit it to the `roaring-gazette` repository with
+   **Contents: Read and write**. Copy the token.
+2. Sign up at [decapbridge.com](https://decapbridge.com) and click **Create site**:
+   - Repository: `henrybash/roaring-gazette`, token: the one from step 1
+   - Decap CMS login URL: `https://henrybash.github.io/roaring-gazette/admin/index.html`
+     (change it to `https://theroaringgazette.net/admin/index.html` after the domain moves)
+   - Auth type: **Classic** (username/email + password on your own `/admin` page)
+3. DecapBridge shows a `backend:` block. Paste it over the `backend:` block at the top of
+   `public/admin/config.yml`, then commit and push.
+4. Open `/admin/`, log in, and in DecapBridge use **Manage collaborators → Invite** to add editors by email.
+   Each person gets an email, chooses their own password, and can reset it themselves. Remove someone there to
+   cut off their access.
+
+### Writing an article
+
+*Articles → New Article*, then fill in the title, author, date, category, cover image, excerpt, and text.
+New articles start as **Draft** (hidden from the site). Untick it to publish, or tick **Feature on homepage**
+to put the story in the top-stories area.
+
+### Testing the editor on your computer
+
+```bash
+npx decap-server   # terminal 1: lets /admin save straight to your local files, no login
+npm run dev        # terminal 2
+```
+Then open http://localhost:4321/admin/index.html.
 
 ## 4. Re-running the Wix migration
 
@@ -82,4 +107,4 @@ python scripts/scrape_wix.py --limit 5     # quick test
 The script reads the Wix sitemap, works out each post's category from the 16 Wix category pages, splits the
 author out of titles like *"The Gum, by Alex O."*, converts the post body (headings, bold/italic, lists, quotes,
 links, tables, embeds) to Markdown, and downloads images as resized WebP files. Posts that Wix didn't list in any
-category are filed under **JWMS Life** and printed at the end so you can recategorize them in Pages CMS.
+category are filed under **JWMS Life** and printed at the end so you can recategorize them in the editor.

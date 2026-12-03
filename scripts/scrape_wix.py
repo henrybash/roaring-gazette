@@ -533,7 +533,7 @@ def main() -> None:
     print(f"\nDone: {written} written, {skipped} skipped (already exist), {failed} failed.")
     if uncategorized:
         print(f"{len(uncategorized)} posts were not found on any category page and were filed under "
-              f"'{FALLBACK_CATEGORY}'. Review them in Pages CMS:")
+              f"'{FALLBACK_CATEGORY}'. Review them in the /admin editor:")
         for s in uncategorized:
             print(f"  - {s}")
 

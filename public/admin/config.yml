@@ -1,0 +1,88 @@
+# Decap CMS configuration: the newsroom editor at /admin
+# Docs: https://decapcms.org/docs/configuration-options/
+
+# ---------------------------------------------------------------------------
+# LOGIN BACKEND
+# Replace this block with the one your login service gives you:
+#   - DecapBridge: copy the config.yml "backend" block from your site's page
+#     in the DecapBridge dashboard (https://decapbridge.com).
+# ---------------------------------------------------------------------------
+backend:
+  name: github
+  repo: henrybash/roaring-gazette
+  branch: main
+
+# Lets you test the editor on your own computer without logging in:
+#   npx decap-server   (in one terminal)   +   npm run dev   (in another)
+#   then open http://localhost:4321/admin/
+local_backend: true
+
+site_url: https://theroaringgazette.net
+display_url: https://theroaringgazette.net
+
+media_folder: public/images/articles
+public_folder: /images/articles
+
+collections:
+  - name: articles
+    label: Articles
+    label_singular: Article
+    description: Every story in The Roaring Gazette. New articles start as drafts. Untick "Draft" to publish.
+    folder: src/content/articles
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} — {{author}} ({{pubDate | date('MMM D, YYYY')}})"
+    sortable_fields: [pubDate, title, author, category]
+    view_filters:
+      - { label: Drafts, field: draft, pattern: true }
+      - { label: Featured, field: featured, pattern: true }
+    view_groups:
+      - { label: Category, field: category }
+    fields:
+      - { label: Title, name: title, widget: string }
+      - label: Author
+        name: author
+        widget: string
+        default: JWMS Newspaper Club
+        hint: First name and last initial only, e.g. "Kaia U."
+      - label: Publish date
+        name: pubDate
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: MMMM D, YYYY
+        time_format: false
+        picker_utc: true
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - JWMS Life
+          - Current Events & Pop Culture
+          - Reviews
+          - Art & Music
+          - Advice & How-To
+          - Science, Technology, & Nature
+          - Health & Wellbeing
+          - Creative Writing
+          - Food & Recipes
+          - Opinion (Op-Ed) Pieces
+          - Comics
+          - Interviews
+          - Sports and Recreation
+          - Games
+          - The Country Series
+          - History
+      - { label: Cover image, name: coverImage, widget: image, required: false }
+      - label: Excerpt
+        name: excerpt
+        widget: text
+        required: false
+        hint: One or two sentences shown on article cards and in search results.
+      - { label: Feature on homepage, name: featured, widget: boolean, default: false }
+      - label: Draft (hidden from the live site)
+        name: draft
+        widget: boolean
+        default: true
+      - { label: Article, name: body, widget: markdown }
