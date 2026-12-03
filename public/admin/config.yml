@@ -103,9 +103,15 @@ collections:
         widget: text
         required: false
         hint: One or two sentences shown on article cards and in search results.
-      - { label: Feature on homepage, name: featured, widget: boolean, default: false }
+      - label: Feature on homepage
+        name: featured
+        widget: boolean
+        default: false
+        required: false
+        hint: Puts this article in the big lead spot at the top of the homepage. If several are featured, the newest one wins.
       - label: Draft (hidden from the live site)
         name: draft
         widget: boolean
         default: true
+        required: false
       - { label: Article, name: body, widget: markdown }

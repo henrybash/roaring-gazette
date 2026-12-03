@@ -5,9 +5,11 @@ import { getPublishedArticles, articleUrl, formatDate } from '../lib/articles';
 import { categoryUrl } from '../lib/categories';
 import { withBase } from '../lib/url';
 
-// Strictly newest first: the front page follows publication order.
+// Newest first. An article marked "Feature on homepage" takes the lead spot (newest featured wins);
+// everything else follows in publication order.
 const articles = await getPublishedArticles();
-const [lead, ...rest] = articles;
+const lead = articles.find((a) => a.data.featured) ?? articles[0];
+const rest = articles.filter((a) => a !== lead);
 const sidebar = rest.slice(0, 4); // "Latest" column beside the lead story
 const secondRow = rest.slice(4, 7); // three-column row with pictures
 const briefs = rest.slice(7, 19); // text-only headlines
@@ -18,7 +20,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
     {lead ? (
       <>
         <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink/15 pb-2 text-xs uppercase tracking-widest text-ink/55">
-          <span>Latest edition · updated {formatDate(lead.data.pubDate)}</span>
+          <span>Latest edition · updated {formatDate(articles[0]!.data.pubDate)}</span>
           <a href={withBase('/articles/')} class="font-semibold text-roar-600 hover:underline">All {articles.length} articles →</a>
         </div>
 
