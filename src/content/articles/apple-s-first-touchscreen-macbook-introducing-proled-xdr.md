@@ -1,10 +1,12 @@
 ---
 title: "Apple’s First Touchscreen MacBook: Introducing PROLED XDR"
-author: "JWMS Newspaper Club"
+author: JWMS Newspaper Club
 pubDate: 2026-12-03
-category: ["JWMS Life"]
-coverImage: "/images/articles/apple-s-first-touchscreen-macbook-introducing-proled-xdr/fb9f5b_1dc9280eee324c6cb6d9d55f888d34a9.webp"
-excerpt: "Apple has finally released a touchscreen MacBook Pro, breaking its 16-year design rule. Announced on October 28, 2026, the new laptop lets users interact with the 14-inch and 16-inch display options in ways…"
+category: Science, Technology, & Nature
+coverImage: /images/articles/apple-s-first-touchscreen-macbook-introducing-proled-xdr/fb9f5b_1dc9280eee324c6cb6d9d55f888d34a9.webp
+excerpt: Apple has finally released a touchscreen MacBook Pro, breaking its
+  16-year design rule. Announced on October 28, 2026, the new laptop lets users
+  interact with the 14-inch and 16-inch display options in ways…
 draft: false
 ---
 
