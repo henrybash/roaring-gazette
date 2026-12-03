@@ -8,7 +8,62 @@
     <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   </head>
   <body>
+    <script>
+      // Open the article list newest-first. Decap remembers whatever sort an editor picks
+      // after that, so this only sets the starting point.
+      try {
+        const key = 'decap-cms.entries.sort';
+        const saved = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!saved.articles) {
+          saved.articles = { pubDate: { key: 'pubDate', direction: 'Descending', index: 0 } };
+          localStorage.setItem(key, JSON.stringify(saved));
+        }
+      } catch {}
+    </script>
+    <script>
+      // Articles store image paths like /images/articles/<slug>/x.webp (correct on the live site).
+      // When the site lives under a sub-path (e.g. henrybash.github.io/roaring-gazette/), Decap
+      // would look for /images/... at the domain root and show broken images. Add the sub-path
+      // to those images in the editor, media library, and preview. On a root domain this does nothing.
+      (function () {
+        const base = location.pathname.replace(/\/admin\/.*$/, '');
+        if (!base) return;
+        const fix = (img) => {
+          const src = img.getAttribute('src');
+          if (src && src.startsWith('/images/')) img.setAttribute('src', base + src);
+        };
+        const watch = (doc) => {
+          doc.querySelectorAll('img').forEach(fix);
+          new MutationObserver((records) => {
+            for (const r of records) {
+              if (r.type === 'attributes') fix(r.target);
+              r.addedNodes.forEach((n) => {
+                if (n.nodeType !== 1) return;
+                if (n.tagName === 'IMG') fix(n);
+                n.querySelectorAll?.('img').forEach(fix);
+                if (n.tagName === 'IFRAME') hookFrame(n);
+                n.querySelectorAll?.('iframe').forEach(hookFrame);
+              });
+            }
+          }).observe(doc, { subtree: true, childList: true, attributes: true, attributeFilter: ['src'] });
+        };
+        const hookFrame = (frame) => {
+          const attach = () => {
+            try {
+              if (frame.contentDocument && !frame.contentDocument.__gazetteHooked) {
+                frame.contentDocument.__gazetteHooked = true;
+                watch(frame.contentDocument);
+              }
+            } catch (e) {}
+          };
+          attach();
+          frame.addEventListener('load', attach);
+        };
+        watch(document);
+      })();
+    </script>
     <!-- Decap CMS: the article editor. Settings live in ./config.yml -->
     <script src="https://unpkg.com/decap-cms@^3.8.3/dist/decap-cms.js"></script>
+    <script src="preview.js"></script>
   </body>
 </html>

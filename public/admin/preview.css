@@ -1,0 +1,21 @@
+/* Styles for the live preview pane in the editor: mirrors the article page on the site. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap');
+
+html { background: #f5f8fd; }
+body { margin: 0; padding: 32px 24px 64px; color: #0f1b33; font-family: 'Source Serif 4', Georgia, serif; }
+.gz { max-width: 680px; margin: 0 auto; }
+.gz-head { text-align: center; }
+.gz-draft { display: inline-block; margin-bottom: 10px; padding: 2px 8px; border-radius: 4px; background: #fde68a; font: 700 11px Inter, sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+.gz-kicker { font: 600 12px Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #1f5bd6; margin: 0; }
+.gz h1 { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px; line-height: 1.1; margin: 10px 0 0; }
+.gz-excerpt { font-style: italic; font-size: 19px; color: rgba(15, 27, 51, .7); margin: 14px 0 0; }
+.gz-byline { margin: 18px 0 0; padding: 10px 0; border-top: 1px solid rgba(15, 27, 51, .1); border-bottom: 1px solid rgba(15, 27, 51, .1); font: 14px Inter, sans-serif; color: rgba(15, 27, 51, .7); }
+.gz-byline strong { color: #0f1b33; }
+.gz-cover { display: block; margin: 28px auto 0; max-width: 100%; max-height: 70vh; border-radius: 16px; box-shadow: 0 10px 25px rgba(27, 54, 109, .12); }
+.gz-body { margin-top: 32px; font-size: 18px; line-height: 1.75; }
+.gz-body h2, .gz-body h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.25; }
+.gz-body a { color: #1a48ad; }
+.gz-body img { display: block; margin: 24px auto; max-width: 100%; height: auto; border-radius: 16px; box-shadow: 0 10px 25px rgba(27, 54, 109, .12); }
+.gz-body blockquote { margin: 24px 0; padding-left: 16px; border-left: 4px solid #3577ef; color: rgba(15, 27, 51, .8); font-style: italic; }
+.gz-foot { margin-top: 40px; padding-top: 12px; border-top: 2px solid #1f5bd6; font: 14px Inter, sans-serif; color: rgba(15, 27, 51, .6); }
+.gz-note { margin: 0 0 20px; padding: 8px 12px; border-radius: 8px; background: #eef5ff; font: 12px Inter, sans-serif; color: #1b3f8a; text-align: center; }

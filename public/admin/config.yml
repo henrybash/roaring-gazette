@@ -34,9 +34,11 @@ logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 #   then open http://localhost:4321/admin/
 local_backend: true
 
-site_url: https://theroaringgazette.net
-display_url: https://theroaringgazette.net
+# Change both to https://theroaringgazette.net after the domain moves to GitHub Pages
+site_url: https://henrybash.github.io/roaring-gazette
+display_url: https://henrybash.github.io/roaring-gazette
 
+# Default image folder (each article below gets its own subfolder)
 media_folder: public/images/articles
 public_folder: /images/articles
 
@@ -51,6 +53,10 @@ collections:
     extension: md
     format: frontmatter
     summary: "{{title}} — {{author}} ({{pubDate | date('MMM D, YYYY')}})"
+    # Each article's images live in public/images/articles/<article>/
+    media_folder: "/public/images/articles/{{filename}}"
+    public_folder: "/images/articles/{{filename}}"
+    # The list opens sorted newest-first (set in admin/index.html); these are the other choices
     sortable_fields: [pubDate, title, author, category]
     view_filters:
       - { label: Drafts, field: draft, pattern: true }
