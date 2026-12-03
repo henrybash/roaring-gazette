@@ -16,6 +16,7 @@ Built with [Astro](https://astro.build) + [Tailwind CSS](https://tailwindcss.com
 | `public/admin/` | The newsroom editor (Decap CMS) and its `config.yml` |
 | `.github/workflows/deploy.yml` | Builds and deploys the site on every push to `main` |
 | `scripts/scrape_wix.py` | One-time migration from the old Wix site |
+| `worker/` | Optional heart-counter API (Cloudflare Worker). See `worker/README.md` |
 
 ---
 
@@ -91,7 +92,12 @@ npm run dev        # terminal 2
 ```
 Then open http://localhost:4321/admin/index.html.
 
-## 4. Re-running the Wix migration
+## 4. Article hearts (optional)
+
+Readers can give articles a heart once the small API in `worker/` is deployed to Cloudflare
+(free, about 10 minutes). Follow [worker/README.md](worker/README.md). Until then the buttons stay hidden.
+
+## 5. Re-running the Wix migration
 
 All 382 Wix posts have already been converted into `src/content/articles/`. To re-import (for example if more
 posts are added on Wix before the switch):

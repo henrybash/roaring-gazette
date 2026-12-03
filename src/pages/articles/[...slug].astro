@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import HeartButton from '../../components/HeartButton.astro';
 import { getPublishedArticles, formatDate, type Article } from '../../lib/articles';
 import { categoryUrl } from '../../lib/categories';
 import { withBase } from '../../lib/url';
@@ -51,9 +52,12 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
       <Content />
     </div>
 
-    <footer class="mx-auto mt-12 max-w-2xl border-t-2 border-roar-600 pt-4 text-sm text-ink/60">
-      Filed under <a href={categoryUrl(category)} class="font-semibold text-roar-700 hover:underline">{category}</a>.
-      Have a story idea? Email <a href="mailto:jwmsnewspaper@gmail.com" class="underline">jwmsnewspaper@gmail.com</a>.
+    <footer class="mx-auto mt-12 flex max-w-2xl items-start justify-between gap-4 border-t-2 border-roar-600 pt-4 text-sm text-ink/60">
+      <p>
+        Filed under <a href={categoryUrl(category)} class="font-semibold text-roar-700 hover:underline">{category}</a>.
+        Have a story idea? Email <a href="mailto:jwmsnewspaper@gmail.com" class="underline">jwmsnewspaper@gmail.com</a>.
+      </p>
+      <HeartButton id={article.id} />
     </footer>
   </article>
 

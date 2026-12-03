@@ -37,6 +37,8 @@ jobs:
           # e.g. https://henrybash.github.io + /roaring-gazette, or https://theroaringgazette.net + "" with a custom domain
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          # Heart counter API (repo Settings → Secrets and variables → Actions → Variables → HEARTS_API_URL)
+          PUBLIC_HEARTS_API: ${{ vars.HEARTS_API_URL }}
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,12 @@
+# Cloudflare Worker for article hearts. Setup steps: see worker/README.md
+name = "gazette-hearts"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Sites allowed to add hearts (comma-separated, no trailing slash)
+ALLOWED_ORIGINS = "https://henrybash.github.io,https://theroaringgazette.net,https://www.theroaringgazette.net,http://localhost:4321"
+
+[[kv_namespaces]]
+binding = "HEARTS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
