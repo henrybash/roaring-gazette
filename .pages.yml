@@ -1,0 +1,76 @@
+# Pages CMS configuration — https://pagescms.org/docs/configuration/
+# Log in at https://app.pagescms.org with GitHub and open this repository to edit articles.
+
+media:
+  input: public/images
+  output: /images
+  categories: [image]
+
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: src/content/articles
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, author, category, pubDate, draft]
+      primary: title
+      sort: [pubDate, title]
+      default:
+        sort: pubDate
+        order: desc
+      search: [title, author, excerpt]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: author
+        label: Author
+        type: string
+        default: JWMS Newspaper Club
+        description: "e.g. Kaia U. — first name and last initial only"
+      - name: pubDate
+        label: Publish date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - JWMS Life
+            - Current Events & Pop Culture
+            - Reviews
+            - Art & Music
+            - Advice & How-To
+            - Science, Technology, & Nature
+            - Health & Wellbeing
+            - Creative Writing
+            - Food & Recipes
+            - Opinion (Op-Ed) Pieces
+            - Comics
+            - Interviews
+            - Sports and Recreation
+            - Games
+            - The Country Series
+            - History
+      - name: coverImage
+        label: Cover image
+        type: image
+      - name: excerpt
+        label: Excerpt
+        type: text
+        description: One or two sentences shown on article cards and in search results.
+      - name: featured
+        label: Feature on homepage
+        type: boolean
+        default: false
+      - name: draft
+        label: Draft (hidden from the live site)
+        type: boolean
+        default: true
+      - name: body
+        label: Article
+        type: rich-text

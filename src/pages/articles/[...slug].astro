@@ -1,0 +1,68 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getPublishedArticles, formatDate, type Article } from '../../lib/articles';
+import { categoryUrl } from '../../lib/categories';
+import { withBase } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const articles = await getPublishedArticles();
+  return articles.map((article) => ({ params: { slug: article.id }, props: { article, articles } }));
+}
+
+interface Props {
+  article: Article;
+  articles: Article[];
+}
+
+const { article, articles } = Astro.props;
+const { title, author, pubDate, category, coverImage, excerpt, draft } = article.data;
+const { Content } = await render(article);
+const related = articles.filter((a) => a.data.category === category && a.id !== article.id).slice(0, 3);
+const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length || 0) / 200));
+---
+
+<BaseLayout title={title} description={excerpt || `${title}, by ${author}`} image={coverImage}>
+  <article class="container-page py-10">
+    <header class="mx-auto max-w-3xl text-center">
+      {draft && <p class="mb-3 inline-block rounded bg-yellow-200 px-2 py-0.5 text-xs font-bold uppercase">Draft</p>}
+      <a href={categoryUrl(category)} class="kicker hover:underline">{category}</a>
+      <h1 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">{title}</h1>
+      {excerpt && <p class="mt-4 font-serif text-xl italic text-ink/70">{excerpt}</p>}
+      <p class="mt-5 border-y border-ink/10 py-3 text-sm text-ink/70">
+        By <span class="font-semibold text-ink">{author}</span>
+        <span class="mx-2" aria-hidden="true">·</span>
+        <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
+        <span class="mx-2" aria-hidden="true">·</span>
+        {minutes} min read
+      </p>
+    </header>
+
+    {coverImage && (
+      <figure class="mx-auto mt-8 max-w-4xl">
+        <img src={withBase(coverImage)} alt="" class="max-h-[70vh] w-full rounded-2xl object-contain shadow-lg shadow-roar-900/10" />
+      </figure>
+    )}
+
+    <div
+      class="prose prose-lg mx-auto mt-10 max-w-2xl font-serif prose-headings:font-display prose-a:text-roar-700 prose-img:mx-auto prose-img:rounded-xl prose-blockquote:border-roar-500 prose-strong:text-ink"
+    >
+      <Content />
+    </div>
+
+    <footer class="mx-auto mt-12 max-w-2xl border-t-2 border-roar-600 pt-4 text-sm text-ink/60">
+      Filed under <a href={categoryUrl(category)} class="font-semibold text-roar-700 hover:underline">{category}</a>.
+      Have a story idea? Email <a href="mailto:jwmsnewspaper@gmail.com" class="underline">jwmsnewspaper@gmail.com</a>.
+    </footer>
+  </article>
+
+  {related.length > 0 && (
+    <section class="container-page" aria-labelledby="more-heading">
+      <div class="rule mb-6 pt-3">
+        <h2 id="more-heading" class="font-display text-2xl font-black">More in {category}</h2>
+      </div>
+      <div class="grid gap-8 sm:grid-cols-3">{related.map((a) => <ArticleCard article={a} />)}</div>
+    </section>
+  )}
+</BaseLayout>

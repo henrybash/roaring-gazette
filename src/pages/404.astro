@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/url';
+---
+<BaseLayout title="Page not found">
+  <div class="container-page py-24 text-center">
+    <p class="kicker">Error 404</p>
+    <h1 class="mt-2 font-display text-5xl font-black">Stop the presses!</h1>
+    <p class="mt-4 font-serif text-lg text-ink/70">We couldn't find that page.</p>
+    <a href={withBase('/articles/')} class="mt-8 inline-block rounded-lg bg-roar-600 px-5 py-2 font-semibold text-white hover:bg-roar-700">Browse all articles</a>
+  </div>
+</BaseLayout>

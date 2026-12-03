@@ -1,0 +1,53 @@
+---
+import type { Article } from '../lib/articles';
+import { articleUrl, formatDate } from '../lib/articles';
+import { categoryUrl } from '../lib/categories';
+import { withBase } from '../lib/url';
+
+interface Props {
+  article: Article;
+  size?: 'lg' | 'md' | 'sm';
+}
+const { article, size = 'md' } = Astro.props;
+const { title, author, pubDate, category, coverImage, excerpt } = article.data;
+const searchText = `${title} ${author} ${category} ${excerpt}`.toLowerCase();
+---
+
+<article
+  class="group flex flex-col"
+  data-article-card
+  data-category={category}
+  data-search={searchText}
+>
+  {coverImage && (
+    <a href={articleUrl(article)} class="block overflow-hidden rounded-xl bg-roar-50 shadow-sm ring-1 ring-ink/5" tabindex="-1" aria-hidden="true">
+      <img
+        src={withBase(coverImage)}
+        alt=""
+        loading={size === 'lg' ? 'eager' : 'lazy'}
+        decoding="async"
+        class:list={[
+          'w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]',
+          size === 'lg' ? 'aspect-[16/10]' : 'aspect-[4/3]',
+        ]}
+      />
+    </a>
+  )}
+  <div class:list={['flex flex-1 flex-col', coverImage && 'pt-3']}>
+    <a href={categoryUrl(category)} class="kicker hover:underline">{category}</a>
+    <h3
+      class:list={[
+        'mt-1 font-display font-bold leading-tight group-hover:text-roar-700',
+        size === 'lg' ? 'text-3xl sm:text-4xl' : size === 'md' ? 'text-xl' : 'text-base',
+      ]}
+    >
+      <a href={articleUrl(article)}>{title}</a>
+    </h3>
+    {excerpt && size !== 'sm' && (
+      <p class:list={['mt-2 font-serif text-ink/75', size === 'lg' ? 'text-lg' : 'line-clamp-3 text-sm']}>{excerpt}</p>
+    )}
+    <p class="mt-2 text-xs text-ink/60">
+      By <span class="font-semibold text-ink/80">{author}</span> · <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
+    </p>
+  </div>
+</article>

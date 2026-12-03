@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import SearchFilter from '../components/SearchFilter.astro';
+import { getPublishedArticles } from '../lib/articles';
+import { withBase } from '../lib/url';
+
+const articles = await getPublishedArticles();
+
+// Featured hero: articles flagged `featured` first, then fill with the newest that have images.
+const featured = [
+  ...articles.filter((a) => a.data.featured),
+  ...articles.filter((a) => !a.data.featured && a.data.coverImage),
+].slice(0, 5);
+const [lead, ...secondary] = featured;
+const featuredIds = new Set(featured.map((a) => a.id));
+const latest = articles.filter((a) => !featuredIds.has(a.id)).slice(0, 9);
+
+---
+
+<BaseLayout>
+  <div class="container-page py-8">
+    {lead ? (
+      <section aria-labelledby="top-stories" class="grid gap-8 lg:grid-cols-3">
+        <h2 id="top-stories" class="sr-only">Top stories</h2>
+        <div class="lg:col-span-2 lg:border-r lg:border-ink/10 lg:pr-8">
+          <ArticleCard article={lead} size="lg" />
+        </div>
+        <div class="flex flex-col gap-6 divide-y divide-ink/10">
+          {secondary.map((a, i) => (
+            <div class:list={[i > 0 && 'pt-6']}><ArticleCard article={a} size="sm" /></div>
+          ))}
+        </div>
+      </section>
+    ) : (
+      <p class="py-16 text-center font-serif text-lg text-ink/60">No articles yet — check back soon!</p>
+    )}
+
+    <section aria-label="Search articles" class="mt-10">
+      <SearchFilter action={withBase('/articles/')} />
+    </section>
+
+    {latest.length > 0 && (
+      <section aria-labelledby="latest-heading" class="mt-12">
+        <div class="rule mb-6 flex items-baseline justify-between pt-3">
+          <h2 id="latest-heading" class="font-display text-2xl font-black">Latest Stories</h2>
+          <a href={withBase('/articles/')} class="text-sm font-semibold text-roar-600 hover:underline">Read all articles →</a>
+        </div>
+        <div class="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          {latest.map((a) => <ArticleCard article={a} />)}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

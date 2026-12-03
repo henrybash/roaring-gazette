@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import SearchFilter from '../../components/SearchFilter.astro';
+import { getPublishedArticles } from '../../lib/articles';
+
+const articles = await getPublishedArticles();
+---
+
+<BaseLayout title="Read the Articles" description="Browse and search every article published in The Roaring Gazette.">
+  <div class="container-page py-10">
+    <header class="mb-6">
+      <p class="kicker">The Archive</p>
+      <h1 class="font-display text-4xl font-black">Read the Articles</h1>
+      <p class="mt-2 font-serif text-ink/70">{articles.length} stories written by Julius West students.</p>
+    </header>
+    <SearchFilter />
+    <div class="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+      {articles.map((a) => <ArticleCard article={a} />)}
+    </div>
+    <p data-empty-state class="hidden py-16 text-center font-serif text-lg text-ink/60">
+      No articles match your search. Try a different word or category.
+    </p>
+  </div>
+</BaseLayout>

@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SocialIcon from '../components/SocialIcon.astro';
+import { SITE } from '../lib/site';
+import { CATEGORIES } from '../lib/categories';
+---
+
+<BaseLayout title="About" description="About the JWMS Newspaper Club and The Roaring Gazette, the student newspaper of Julius West Middle School in Rockville, MD.">
+  <div class="container-page py-10">
+    <header class="mx-auto max-w-3xl text-center">
+      <p class="kicker">About Us</p>
+      <h1 class="mt-2 font-display text-4xl font-black sm:text-5xl">The JWMS Newspaper Club</h1>
+      <p class="mt-4 font-serif text-xl italic text-ink/70">Student voices from Julius West Middle School in Rockville, Maryland.</p>
+    </header>
+
+    <div class="prose prose-lg mx-auto mt-10 max-w-2xl font-serif prose-headings:font-display prose-a:text-roar-700">
+      <p>
+        <strong>The Roaring Gazette</strong> is the student-run newspaper of Julius West Middle School (JWMS) in
+        Rockville, MD. Everything you read here, from school news and interviews to comics, reviews, recipes,
+        and creative writing, is written, illustrated, and edited by members of the JWMS Newspaper Club.
+      </p>
+      <h2>What we do</h2>
+      <p>
+        The club meets to pitch story ideas, report on what's happening around JW and beyond, and help each other
+        become better writers and editors. Members choose what they want to write about, so the Gazette covers a lot of ground:
+      </p>
+      <ul class="columns-2 text-base">
+        {CATEGORIES.map((c) => <li>{c}</li>)}
+      </ul>
+      <h2>Get involved</h2>
+      <p>
+        Any Julius West student is welcome to join the club or send us a submission. Want to write an article, draw a
+        comic, suggest a story, or share feedback? Get in touch. We'd love to hear from you.
+      </p>
+    </div>
+
+    <aside class="mx-auto mt-10 max-w-2xl rounded-2xl border border-roar-100 bg-white p-6 shadow-md shadow-roar-900/5">
+      <h2 class="font-display text-2xl font-black">Contact the newsroom</h2>
+      <p class="mt-2 text-sm text-ink/70">Story ideas, submissions, corrections, and questions are all welcome.</p>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li>
+          <span class="font-semibold">Email:</span>
+          <a href={`mailto:${SITE.email}`} class="text-roar-700 underline">{SITE.email}</a>
+        </li>
+        {SITE.social.map((s) => (
+          <li class="flex items-center gap-2">
+            <SocialIcon name={s.name} class="h-4 w-4" />
+            <span class="font-semibold">{s.name}:</span>
+            <a href={s.href} target="_blank" rel="noopener noreferrer" class="text-roar-700 underline">{s.handle}</a>
+          </li>
+        ))}
+        <li><span class="font-semibold">School:</span> Julius West Middle School, Rockville, Maryland</li>
+      </ul>
+    </aside>
+  </div>
+</BaseLayout>

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getPublishedArticles, type Article } from '../../lib/articles';
+import { CATEGORIES, CATEGORY_ICONS, categorySlug, type Category } from '../../lib/categories';
+
+export async function getStaticPaths() {
+  const articles = await getPublishedArticles();
+  return CATEGORIES.map((category) => ({
+    params: { category: categorySlug(category) },
+    props: { category, articles: articles.filter((a) => a.data.category === category) },
+  }));
+}
+
+interface Props {
+  category: Category;
+  articles: Article[];
+}
+const { category, articles } = Astro.props;
+---
+
+<BaseLayout title={category} description={`${category} articles from The Roaring Gazette.`}>
+  <div class="container-page py-10">
+    <header class="mb-8">
+      <p class="kicker">Section</p>
+      <h1 class="font-display text-4xl font-black"><span aria-hidden="true">{CATEGORY_ICONS[category]}</span> {category}</h1>
+      <p class="mt-2 font-serif text-ink/70">{articles.length} article{articles.length === 1 ? '' : 's'}</p>
+    </header>
+    {articles.length > 0 ? (
+      <div class="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">{articles.map((a) => <ArticleCard article={a} />)}</div>
+    ) : (
+      <p class="py-16 text-center font-serif text-lg text-ink/60">Nothing here yet — maybe you could write the first one?</p>
+    )}
+  </div>
+</BaseLayout>
