@@ -28,7 +28,6 @@ backend:
 logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 
 # Add site links in Decap CMS (optional)
-site_url: https://henrybash.github.io
 
 # Lets you test the editor on your own computer without logging in:
 #   npx decap-server   (in one terminal)   +   npm run dev   (in another)
