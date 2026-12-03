@@ -41,6 +41,20 @@ IMAGES_DIR = ROOT / "public" / "images" / "articles"
 CACHE_DIR = Path(__file__).resolve().parent / ".cache"
 DEFAULT_AUTHOR = "JWMS Newspaper Club"
 FALLBACK_CATEGORY = "JWMS Life"
+# Posts missing from every Wix category page: guess from recurring series in the slug.
+SLUG_RULES: list[tuple[str, str]] = [
+    (r"sandy-comics|red-blue|blue-red|red-and-blue|comic", "Comics"),
+    (r"word-search|crossword|sudoku", "Games"),
+    (r"country-series", "The Country Series"),
+    (r"^(an-)?interview", "Interviews"),
+]
+
+
+def guess_category(slug: str) -> str:
+    for pattern, name in SLUG_RULES:
+        if re.search(pattern, slug):
+            return name
+    return FALLBACK_CATEGORY
 IMAGE_MAX_PX = 1600  # images are resized by Wix's CDN to keep the repo small
 
 # Wix category slug -> official category name (must match src/lib/categories.ts)
@@ -458,7 +472,7 @@ def parse_post(url: str, category_map: dict[str, str], download: bool) -> Post |
         body = re.sub(r"^!\[[^\]]*\]\(" + re.escape(cover) + r"\)\n(\*[^\n]*\*\n)?\n?", "", body, count=1)
 
     desc = meta(soup, "og:description") or meta(soup, "description")
-    category = category_map.get(slug, FALLBACK_CATEGORY)
+    category = category_map.get(slug) or guess_category(slug)
     return Post(slug, title, author, pub_date, category, cover, make_excerpt(desc, body), body)
 
 
