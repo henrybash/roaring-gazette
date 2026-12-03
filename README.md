@@ -15,6 +15,7 @@ Built with [Astro](https://astro.build) + [Tailwind CSS](https://tailwindcss.com
 | `src/lib/site.ts` | Site title, subtitle, contact email, social links, navigation |
 | `public/admin/` | The newsroom editor (Decap CMS) and its `config.yml` |
 | `.github/workflows/deploy.yml` | Builds and deploys the site on every push to `main` |
+| `scripts/make-thumbs.mjs` | Makes small cover thumbnails (`public/thumbs/`, generated, not committed) before every dev/build |
 | `scripts/scrape_wix.py` | One-time migration from the old Wix site |
 | `worker/` | Optional heart-counter API (Cloudflare Worker). See `worker/README.md` |
 

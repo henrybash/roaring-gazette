@@ -6,8 +6,11 @@
   "description": "The Roaring Gazette - Julius West Middle School's student newspaper",
   "scripts": {
     "dev": "astro dev",
+    "predev": "node scripts/make-thumbs.mjs",
     "build": "astro check && astro build",
+    "prebuild": "node scripts/make-thumbs.mjs",
     "preview": "astro preview",
+    "thumbs": "node scripts/make-thumbs.mjs",
     "astro": "astro",
     "scrape": "python scripts/scrape_wix.py"
   },
@@ -20,6 +23,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^22.20.7",
+    "sharp": "^0.34.5",
     "typescript": "^5.9.3"
   }
 }

@@ -1,0 +1,148 @@
+---
+import ArticleCard from './ArticleCard.astro';
+import type { Article } from '../lib/articles';
+
+interface Props {
+  /** Articles, newest first. */
+  articles: Article[];
+  /** How many to show before "See more". Defaults to one page. */
+  initial?: number;
+  /** Articles before this index are "recent"; a "From the archive" divider goes in front of the rest. 0 = no divider. */
+  recentCount?: number;
+  /** How many more each "See more" click reveals. */
+  pageSize?: number;
+}
+const { articles, pageSize = 12, recentCount = 0 } = Astro.props;
+const initial = Math.min(articles.length, Math.max(Astro.props.initial ?? pageSize, 1));
+const shown = articles.slice(0, initial);
+// The rest sit inside a <template>: the browser doesn't lay them out or download their pictures
+// until a reader asks for them (See more) or a search needs them.
+const later = articles.slice(initial);
+---
+
+<div data-article-list data-initial={initial} data-page-size={pageSize} data-recent={recentCount}>
+  <div class="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3" data-grid>
+    {shown.map((a) => <ArticleCard article={a} />)}
+  </div>
+  {later.length > 0 && <template data-later>{later.map((a) => <ArticleCard article={a} />)}</template>}
+
+  <p data-empty-state class="hidden py-16 text-center font-serif text-lg text-ink/60">
+    No articles match your search. Try a different word or category.
+  </p>
+
+  <div class:list={['mt-12 flex flex-col items-center gap-2', later.length === 0 && 'hidden']} data-more-wrap>
+    <button
+      type="button"
+      data-more-button
+      class="group inline-flex items-center gap-2 rounded-full border border-roar-200 bg-white px-6 py-2.5 text-sm font-semibold text-roar-700 shadow-sm transition hover:border-roar-400 hover:bg-roar-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-roar-300"
+    >
+      <span data-more-label>See more articles</span>
+      <svg class="h-4 w-4 transition-transform group-hover:translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    </button>
+    <p class="text-xs text-ink/50" data-more-note aria-live="polite">Showing {initial} of {articles.length}</p>
+  </div>
+</div>
+
+<script>
+  for (const list of document.querySelectorAll<HTMLElement>('[data-article-list]')) {
+    const grid = list.querySelector<HTMLElement>('[data-grid]')!;
+    const template = list.querySelector<HTMLTemplateElement>('template[data-later]');
+    const empty = list.querySelector<HTMLElement>('[data-empty-state]')!;
+    const moreWrap = list.querySelector<HTMLElement>('[data-more-wrap]')!;
+    const moreButton = list.querySelector<HTMLButtonElement>('[data-more-button]')!;
+    const moreLabel = list.querySelector<HTMLElement>('[data-more-label]')!;
+    const moreNote = list.querySelector<HTMLElement>('[data-more-note]')!;
+    const initial = Number(list.dataset.initial);
+    const pageSize = Number(list.dataset.pageSize);
+    const recent = Number(list.dataset.recent);
+
+    // Every card in order: the ones already on the page, then the ones waiting in the template.
+    // (Cards inside a <template> are inert: no layout and no image downloads until they're placed on the page.)
+    const all = [
+      ...grid.querySelectorAll<HTMLElement>('[data-article-card]'),
+      ...(template?.content.querySelectorAll<HTMLElement>('[data-article-card]') ?? []),
+    ];
+
+    const divider = document.createElement('div');
+    divider.className = 'col-span-full card-enter flex items-center gap-4 pt-2';
+    divider.innerHTML =
+      '<span class="kicker whitespace-nowrap text-ink/50">From the archive</span>' +
+      '<span class="h-px flex-1 bg-ink/15"></span>' +
+      '<span class="whitespace-nowrap text-xs text-ink/45">older than 3 months</span>';
+
+    // Search box (only on the "Read the Articles" page).
+    const form = document.querySelector<HTMLFormElement>('[data-search-form][data-mode="filter"]');
+    const input = form?.querySelector<HTMLInputElement>('[data-search-input]');
+    const select = form?.querySelector<HTMLSelectElement>('[data-category-select]');
+    const count = form?.nextElementSibling as HTMLElement | null | undefined;
+
+    let limit = initial;
+    const filters = () => ({
+      terms: (input?.value ?? '').toLowerCase().trim().split(/\s+/).filter(Boolean),
+      cat: select?.value ?? '',
+    });
+
+    const render = () => {
+      const { terms, cat } = filters();
+      const filtering = terms.length > 0 || cat !== '';
+
+      const matches = all.filter((card) => {
+        const hay = card.dataset.search ?? '';
+        return (!cat || (card.dataset.category ?? '').split('|').includes(cat)) && terms.every((t) => hay.includes(t));
+      });
+      const visible = matches.slice(0, limit);
+      const nodes: HTMLElement[] = [...visible];
+      if (!filtering && recent > 0 && recent < visible.length) nodes.splice(recent, 0, divider);
+
+      // Only cards that weren't on screen already get the fade-in, staggered slightly.
+      let fresh = 0;
+      for (const node of nodes) {
+        if (node.isConnected && node.parentElement === grid) {
+          node.classList.remove('card-enter');
+          node.style.animationDelay = '';
+        } else {
+          node.classList.add('card-enter');
+          node.style.animationDelay = `${Math.min(fresh++, 8) * 45}ms`;
+        }
+      }
+      grid.replaceChildren(...nodes);
+
+      empty.classList.toggle('hidden', matches.length > 0);
+      moreWrap.classList.toggle('hidden', matches.length <= visible.length);
+      moreNote.textContent = `Showing ${visible.length} of ${matches.length}`;
+      moreLabel.textContent = !filtering && visible.length <= recent ? 'See older articles' : 'See more articles';
+      if (count) {
+        count.classList.toggle('hidden', !filtering);
+        count.textContent = `${matches.length} article${matches.length === 1 ? '' : 's'} found`;
+      }
+    };
+
+    moreButton.addEventListener('click', () => {
+      limit += pageSize;
+      render();
+    });
+
+    if (form && input && select) {
+      const params = new URLSearchParams(location.search);
+      input.value = params.get('q') ?? '';
+      if (params.get('category')) select.value = params.get('category')!;
+
+      const update = () => {
+        const { terms, cat } = filters();
+        limit = terms.length || cat ? pageSize : initial; // a new search starts from the top
+        render();
+        const url = new URL(location.href);
+        input.value ? url.searchParams.set('q', input.value) : url.searchParams.delete('q');
+        cat ? url.searchParams.set('category', cat) : url.searchParams.delete('category');
+        history.replaceState(null, '', url);
+      };
+      form.addEventListener('submit', (e) => { e.preventDefault(); update(); });
+      input.addEventListener('input', update);
+      select.addEventListener('change', update);
+      if (input.value || select.value) update();
+      else render();
+    } else {
+      render();
+    }
+  }
+</script>

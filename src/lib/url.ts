@@ -7,3 +7,9 @@ export function withBase(path: string): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   return base + path;
 }
+
+/** Small WebP version of an article image, made by scripts/make-thumbs.mjs (same path rule). */
+export function thumbUrl(image: string): string {
+  if (!image.startsWith('/images/')) return withBase(image);
+  return withBase('/thumbs' + image.replace(/^\/images/, '').replace(/\.[^./]+$/, '.webp'));
+}

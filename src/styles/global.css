@@ -12,3 +12,20 @@
   .kicker { @apply font-sans text-xs font-semibold uppercase tracking-[0.14em] text-roar-600; }
   .rule { @apply border-t-2 border-roar-600; }
 }
+
+@layer utilities {
+  /* Pictures fade in once downloaded instead of popping in line by line.
+     The soft blue box behind them (bg-roar-50 on the wrapper) shows while they load. */
+  .fade-img { opacity: 0; transition-property: opacity, transform; transition-duration: 0.4s; }
+  .fade-img.is-loaded { opacity: 1; }
+  /* Cards revealed by "See more" or a search slide up gently, one after another. */
+  .card-enter { animation: card-enter 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes card-enter {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fade-img { transition: none; opacity: 1; }
+    .card-enter { animation: none; }
+  }
+}

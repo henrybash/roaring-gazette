@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
+import ArticleGrid from '../../components/ArticleGrid.astro';
 import { getPublishedArticles, type Article } from '../../lib/articles';
 import { CATEGORIES, CATEGORY_ICONS, categorySlug, type Category } from '../../lib/categories';
 
@@ -27,7 +27,7 @@ const { category, articles } = Astro.props;
       <p class="mt-2 font-serif text-ink/70">{articles.length} article{articles.length === 1 ? '' : 's'}</p>
     </header>
     {articles.length > 0 ? (
-      <div class="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">{articles.map((a) => <ArticleCard article={a} />)}</div>
+      <ArticleGrid articles={articles} />
     ) : (
       <p class="py-16 text-center font-serif text-lg text-ink/60">Nothing here yet — maybe you could write the first one?</p>
     )}

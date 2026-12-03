@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchFilter from '../components/SearchFilter.astro';
 import { getPublishedArticles, articleUrl, formatDate } from '../lib/articles';
 import { categoryUrl } from '../lib/categories';
-import { withBase } from '../lib/url';
+import { thumbUrl, withBase } from '../lib/url';
 
 // Newest first. An article marked "Feature on homepage" takes the lead spot (newest featured wins);
 // everything else follows in publication order.
@@ -35,8 +35,8 @@ const briefs = rest.slice(7, 19); // text-only headlines
               <time datetime={lead.data.pubDate.toISOString()}>{formatDate(lead.data.pubDate)}</time>
             </p>
             {lead.data.coverImage && (
-              <a href={articleUrl(lead)} class="mt-4 block overflow-hidden rounded-lg" tabindex="-1" aria-hidden="true">
-                <img src={withBase(lead.data.coverImage)} alt="" class="aspect-[16/9] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
+              <a href={articleUrl(lead)} class="mt-4 block overflow-hidden rounded-lg bg-roar-50" tabindex="-1" aria-hidden="true">
+                <img src={withBase(lead.data.coverImage)} alt="" fetchpriority="high" onload="this.classList.add('is-loaded')" class="fade-img aspect-[16/9] w-full object-cover group-hover:scale-[1.02]" />
               </a>
             )}
             {lead.data.excerpt && (
@@ -61,7 +61,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
                   </div>
                   {a.data.coverImage && (
                     <a href={articleUrl(a)} class="shrink-0" tabindex="-1" aria-hidden="true">
-                      <img src={withBase(a.data.coverImage)} alt="" loading="lazy" class="h-20 w-20 rounded-md object-cover" />
+                      <img src={thumbUrl(a.data.coverImage)} data-full={withBase(a.data.coverImage)} alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.onerror=null;this.src=this.dataset.full;" class="fade-img h-20 w-20 rounded-md bg-roar-50 object-cover" />
                     </a>
                   )}
                 </li>
@@ -75,8 +75,8 @@ const briefs = rest.slice(7, 19); // text-only headlines
             {secondRow.map((a, i) => (
               <article class:list={['group py-4 sm:py-0', i === 0 ? 'sm:pr-6' : i === 1 ? 'sm:px-6' : 'sm:pl-6']}>
                 {a.data.coverImage && (
-                  <a href={articleUrl(a)} class="mb-3 block overflow-hidden rounded-md" tabindex="-1" aria-hidden="true">
-                    <img src={withBase(a.data.coverImage)} alt="" loading="lazy" class="aspect-[3/2] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+                  <a href={articleUrl(a)} class="mb-3 block overflow-hidden rounded-md bg-roar-50" tabindex="-1" aria-hidden="true">
+                    <img src={thumbUrl(a.data.coverImage)} data-full={withBase(a.data.coverImage)} alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.onerror=null;this.src=this.dataset.full;" class="fade-img aspect-[3/2] w-full object-cover group-hover:scale-[1.03]" />
                   </a>
                 )}
                 <a href={categoryUrl(a.data.category[0]!)} class="kicker text-[10px] hover:underline">{a.data.category[0]}</a>

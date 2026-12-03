@@ -2,7 +2,7 @@
 import type { Article } from '../lib/articles';
 import { articleUrl, formatDate } from '../lib/articles';
 import { categoryUrl } from '../lib/categories';
-import { withBase } from '../lib/url';
+import { thumbUrl, withBase } from '../lib/url';
 
 interface Props {
   article: Article;
@@ -23,12 +23,15 @@ const searchText = `${title} ${author} ${categories.join(' ')} ${excerpt}`.toLow
   {coverImage && (
     <a href={articleUrl(article)} class="block overflow-hidden rounded-xl bg-roar-50 shadow-sm ring-1 ring-ink/5" tabindex="-1" aria-hidden="true">
       <img
-        src={withBase(coverImage)}
+        src={size === 'lg' ? withBase(coverImage) : thumbUrl(coverImage)}
+        data-full={withBase(coverImage)}
         alt=""
         loading={size === 'lg' ? 'eager' : 'lazy'}
         decoding="async"
+        onload="this.classList.add('is-loaded')"
+        onerror="this.onerror=null;this.src=this.dataset.full"
         class:list={[
-          'w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]',
+          'fade-img w-full object-cover group-hover:scale-[1.03]',
           size === 'lg' ? 'aspect-[16/10]' : 'aspect-[4/3]',
         ]}
       />
