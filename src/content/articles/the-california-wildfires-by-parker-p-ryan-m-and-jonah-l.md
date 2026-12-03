@@ -2,7 +2,7 @@
 title: "The California Wildfires"
 author: "Parker P., Ryan M., and Jonah L."
 pubDate: 2025-01-23
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-california-wildfires-by-parker-p-ryan-m-and-jonah-l/fb9f5b_67e7fab45f0b46578ad9bb957f499077.webp"
 excerpt: "There are roaring fires spreading across Los Angeles County, California. These have destroyed nearly 12,000 homes, businesses, and other structures. There are 153 different wildfires in California at this very…"
 draft: false

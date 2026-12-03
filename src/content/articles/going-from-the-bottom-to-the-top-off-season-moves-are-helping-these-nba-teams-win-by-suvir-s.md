@@ -2,7 +2,7 @@
 title: "Going from the bottom to the top: Off-season moves are helping these NBA teams win"
 author: "Suvir S."
 pubDate: 2021-12-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/going-from-the-bottom-to-the-top-off-season-moves-are-helping-these-nba-teams-win-by-suvir-s/fb9f5b_260ff8629ed54d66aded5b4ff73740af.webp"
 excerpt: "The only predictable thing so far about the NBA has been its unpredictability. To put in perspective how crazy the first month of the NBA has been: last year only 26 percent of NBA teams varied from their win-loss…"
 draft: false

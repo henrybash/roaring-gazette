@@ -2,7 +2,7 @@
 title: "Finance Park at Thomas Edison High School"
 author: "Daniel K."
 pubDate: 2022-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/finance-park-at-thomas-edison-high-school-by-daniel-k/fb9f5b_0a14a786029a492b8040f4243759f655.webp"
 excerpt: "When you finish your schooling, you might think you’d be well-educated about finance, but the harsh truth is that many adults do not know how to create budgets or fill out tax forms. Many people will not learn about…"
 draft: false

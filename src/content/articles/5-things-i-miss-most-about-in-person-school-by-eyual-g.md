@@ -2,7 +2,7 @@
 title: "5 Things I Miss Most About In-Person School"
 author: "Eyual G."
 pubDate: 2021-03-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/5-things-i-miss-most-about-in-person-school-by-eyual-g/fb9f5b_46bfd1165a25425b89ef74c0d46ededf.webp"
 excerpt: "March 13, 2020 was our last day in the school building due to COVID-19, and it’s been over a year now of virtual learning. As I think about this past year, it has been challenging, and these are the top five things I…"
 draft: false

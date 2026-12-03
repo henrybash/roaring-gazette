@@ -2,7 +2,7 @@
 title: "My Final Four Prediction for the 2021 NCAA Women's Volleyball Championship"
 author: "Ema D."
 pubDate: 2021-04-16
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/my-final-four-prediction-for-the-2021-ncaa-women-s-volleyball-championship-by-ema-d/fb9f5b_ea6b823f2ee346429dc6432344d35f20.webp"
 excerpt: "After the 2020 season was postponed due to obvious COVID reasons, NCAA Women’s Volleyball has started up again, with the regular season that began January 22, 2021. Now that the regular season has ended, the NCAA…"
 draft: false

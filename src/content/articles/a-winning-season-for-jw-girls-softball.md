@@ -2,7 +2,7 @@
 title: "A Great Season for JW Girls Softball"
 author: "Raha M."
 pubDate: 2019-11-21
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/a-winning-season-for-jw-girls-softball/dd6996_f253028e5acf4564bc88fed12015e48c.webp"
 excerpt: "A couple of weeks ago, the Julius West girls softball team played their final match against Robert Frost Middle School, when they scored seven runs in the last inning. They ended the year with three wins, one tie and…"
 draft: false

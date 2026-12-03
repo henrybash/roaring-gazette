@@ -2,7 +2,7 @@
 title: "Detective Frenchado: THE BOOK BURGLARY"
 author: "Aiyla S."
 pubDate: 2020-10-21
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/detective-frenchado-the-book-burglary-by-aiyla-s/35303efe4ef046afac780ccd44124c47.webp"
 excerpt: "On one crisp October day, Detective Lucille Frenchado was walking briskly through the raucous town of Dalesburg. Her brown boots, which she had strapped on earlier that morning, clacked against the stone grounds.…"
 draft: false

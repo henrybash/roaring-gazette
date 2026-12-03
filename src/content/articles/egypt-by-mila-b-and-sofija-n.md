@@ -2,7 +2,7 @@
 title: "Egypt"
 author: "Mila B. and Sofija N."
 pubDate: 2025-03-27
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/egypt-by-mila-b-and-sofija-n/fb9f5b_3e15476fb9434f9695ca54665d5796e8.webp"
 excerpt: "Egypt is a country in the northwest corner of Africa. It borders Sudan, Libya, Israel, Jordan, and the Mediterranean Sea. The capital is Cairo. In Egyptian culture, greeting someone you see everyday is always…"
 draft: false

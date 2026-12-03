@@ -2,7 +2,7 @@
 title: "Perspectives on Celebrating Thanksgiving"
 author: "Megan T."
 pubDate: 2020-11-27
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/perspectives-on-celebrating-thanksgiving-by-megan-t/fb9f5b_1fcdd89470fb49af9172cf6aecdb2a77.webp"
 excerpt: "Many people around the world celebrate holidays differently. In particular, people from different cultural backgrounds have unique ways of getting festive for Thanksgiving. You can’t say that all cultures do the same…"
 draft: false

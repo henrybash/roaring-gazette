@@ -2,7 +2,7 @@
 title: "Book Review: Deep Water"
 author: "Shoshana P."
 pubDate: 2020-02-20
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/book-review-deep-water-by-shoshana-p/fb9f5b_401bb045215d430a82360164528fea66.webp"
 excerpt: "Reading is for escaping our world and experiencing a whole new one. The world of Deep Water by Watt Key is one of basic survival. Julie’s father runs a scuba diving business, but when he is unable to lead due to…"
 draft: false

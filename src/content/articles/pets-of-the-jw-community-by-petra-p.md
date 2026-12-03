@@ -2,7 +2,7 @@
 title: "Pets of the JW Community"
 author: "Petra P."
 pubDate: 2020-12-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/pets-of-the-jw-community-by-petra-p/fb9f5b_e16d080bd88a48e49b3a41c9cf2fb003.webp"
 excerpt: "During the pandemic, we haven’t been able to see each other face to face, nor have we been able to see each other’s pets! Every pet is special, and they deserve some recognition in the JW community! We’ve interviewed…"
 draft: false

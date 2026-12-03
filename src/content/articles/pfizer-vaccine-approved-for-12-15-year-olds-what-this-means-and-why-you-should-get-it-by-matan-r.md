@@ -2,7 +2,7 @@
 title: "Pfizer Vaccine Approved for 12-15 Year Olds: What This Means and Why You Should Get It"
 author: "Matan R."
 pubDate: 2021-05-26
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/pfizer-vaccine-approved-for-12-15-year-olds-what-this-means-and-why-you-should-get-it-by-matan-r/fb9f5b_cdc3709dbe634babaaf051bf6e39904a.webp"
 excerpt: "Coronavirus struck the world hard last year. It felt like life as it had been just stopped. Schools were forced to begin online and the cases spiked. Luckily, many companies immediately started working on coronavirus…"
 draft: false

@@ -2,7 +2,7 @@
 title: "The Rise & Inspiration of Women’s Soccer"
 author: "Megan T."
 pubDate: 2021-03-18
-category: "JWMS Life"
+category: ["JWMS Life", "Sports and Recreation"]
 coverImage: "/images/articles/the-rise-inspiration-of-women-s-soccer-by-megan-t/fb9f5b_7c39f3f685ff4460a58854b3ac853781.webp"
 excerpt: "Over the years, soccer has become one of the most popular sports around the world. For a long time, women have experienced an immense amount of gender discrimination. They have been underestimated, paid less, and…"
 draft: false

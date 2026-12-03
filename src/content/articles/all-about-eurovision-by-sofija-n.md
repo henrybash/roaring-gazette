@@ -2,7 +2,7 @@
 title: "All About Eurovision"
 author: "Sofija N."
 pubDate: 2025-05-14
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/all-about-eurovision-by-sofija-n/fb9f5b_f8210480dab147d096e2e93a0dffbb9e.webp"
 excerpt: "The Eurovision Song Contest: With about 163 million viewers last year, it is the largest music contest in the world. Yet so many Americans have not heard of it. This will hopefully teach you more about the contest or…"
 draft: false

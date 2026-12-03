@@ -2,7 +2,7 @@
 title: "The Fight is Finished, But What's Next For The Nationals"
 author: "Ari F."
 pubDate: 2019-11-21
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/copy-of-the-fight-is-finished-but-what-s-next-for-the-nationals/fb9f5b_8c9ee17224b44a49992a093149d4a3ee.webp"
 excerpt: "“Swing and a miss, swing and a miss, swing and a miss, and a World Series Curly W is in the books.” The Nats season was over, and one that will live forever in the hearts of Nationals fans. After a 19-31 start to the…"
 draft: false

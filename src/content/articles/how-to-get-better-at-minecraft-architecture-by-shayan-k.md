@@ -2,7 +2,7 @@
 title: "How to Get Better at Minecraft Architecture"
 author: "Shayan K."
 pubDate: 2022-03-25
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/how-to-get-better-at-minecraft-architecture-by-shayan-k/fb9f5b_2d520bcc59414b41982ac7195b3d4b91.webp"
 excerpt: "Have you ever started a Minecraft world and built a house? Maybe you tried to make it look cool and fancy, but you just couldn't find a way to do it? This article will definitely help you! Here are some examples of…"
 draft: false

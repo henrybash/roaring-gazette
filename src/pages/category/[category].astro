@@ -8,7 +8,7 @@ export async function getStaticPaths() {
   const articles = await getPublishedArticles();
   return CATEGORIES.map((category) => ({
     params: { category: categorySlug(category) },
-    props: { category, articles: articles.filter((a) => a.data.category === category) },
+    props: { category, articles: articles.filter((a) => a.data.category.includes(category)) },
   }));
 }
 

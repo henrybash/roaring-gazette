@@ -2,7 +2,7 @@
 title: "Online Safety Tips"
 author: "Brice Y."
 pubDate: 2020-10-21
-category: "Advice & How-To"
+category: ["Advice & How-To", "Science, Technology, & Nature"]
 coverImage: "/images/articles/online-safety-tips-by-brice-y/fb9f5b_ea454863a7244a9da28c049051e11c3c.webp"
 excerpt: "You might be thinking, “I’m not well known on the internet, why would anyone want to hijack any of my accounts or find personal information on me?” The reality is there are multiple reasons why! Some people hold your…"
 draft: false

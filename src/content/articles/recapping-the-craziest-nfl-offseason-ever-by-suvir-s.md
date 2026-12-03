@@ -2,7 +2,7 @@
 title: "Recapping the Craziest NFL offseason ever!"
 author: "Suvir. S."
 pubDate: 2022-04-21
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/recapping-the-craziest-nfl-offseason-ever-by-suvir-s/fb9f5b_0d55466928294145a04ec2d64b1fd7f0.webp"
 excerpt: "As the NFL draft approaches, we look back on the madness known as the NFL offseason. Many teams moved on to new eras while others bolstered their already stacked teams. The 2022 NFL season looks to be wild, but let’s…"
 draft: false

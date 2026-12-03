@@ -2,7 +2,7 @@
 title: "The Legend of the Easter Bunny"
 author: "Laleh M."
 pubDate: 2025-03-27
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-legend-of-the-easter-bunny-by-laleh-m/fb9f5b_0d82ef6c23754b2aa753f2242db2f546.webp"
 excerpt: "The Easter Bunny is a magical bunny that delivers goodies and treats for kids and families all around the world on Sunday, April 20, also known as Easter Sunday. The Easter Bunny, who was originally called “Oschter…"
 draft: false

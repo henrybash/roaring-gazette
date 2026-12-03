@@ -2,7 +2,7 @@
 title: "Justice Stephen Breyer Stepping Down"
 author: "Isabel S."
 pubDate: 2022-03-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/justice-stephen-breyer-stepping-down-by-isabel-s/fb9f5b_14b39ae21abb4336a5a6e1c57a0c63a7.webp"
 excerpt: "Justice Stephen Breyer will step down from the Supreme Court at the end of the current term. He has served the high court for nearly three decades and, at 83, is the oldest court member. His announced retirement has…"
 draft: false

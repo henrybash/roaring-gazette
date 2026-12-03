@@ -2,7 +2,7 @@
 title: "The Science Behind Bubbles"
 author: "Aiyla S."
 pubDate: 2021-01-27
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/the-science-behind-bubbles-by-aiyla-s/fb9f5b_fc3fa666db9d4b56b23b0d8e787e676d.webp"
 excerpt: "A bubble floats past your face. Your eyes are instantly drawn to the marvelous sight of the iridescent light cavorting across the surface of such a stunning, frangible figment of science. The science behind bubbles…"
 draft: false

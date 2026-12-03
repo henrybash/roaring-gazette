@@ -2,7 +2,7 @@
 title: "8 Crafty Holiday Gift Ideas"
 author: "Nuala G."
 pubDate: 2020-12-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/8-crafty-holiday-gift-ideas-by-nuala-g/fb9f5b_01978c3d967e4276a6c67d52e54bc368.webp"
 excerpt: "Gifts are fun to give, but there’s something extra-special about giving something that was made by you. Making your own gift may sound intimidating, but the truth is you don’t have to be an amazing artist to craft…"
 draft: false

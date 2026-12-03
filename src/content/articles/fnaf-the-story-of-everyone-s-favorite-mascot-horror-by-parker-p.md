@@ -2,7 +2,7 @@
 title: "FNAF: The Story of Everyone’s Favorite Mascot Horror"
 author: "Parker P."
 pubDate: 2024-12-19
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/fnaf-the-story-of-everyone-s-favorite-mascot-horror-by-parker-p/fb9f5b_153085f9e4b541699303a8ed4e02a8ae.webp"
 excerpt: "Chances are, you’ve heard of the popular horror franchise Five Nights at Freddy’s (FNAF for short). It is no doubt one of the most popular horror franchises, and probably one of the most beloved. To the surprise of…"
 draft: false

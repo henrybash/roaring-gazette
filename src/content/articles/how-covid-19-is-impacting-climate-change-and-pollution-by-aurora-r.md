@@ -2,7 +2,7 @@
 title: "How COVID-19 is Impacting Climate Change and Pollution"
 author: "Aurora R."
 pubDate: 2020-05-26
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Science, Technology, & Nature"]
 coverImage: "/images/articles/how-covid-19-is-impacting-climate-change-and-pollution-by-aurora-r/fb9f5b_cde9886c74f1427885b3e4a839e048e1.webp"
 excerpt: "COVID-19 has been impacting all of us, but did you know that it is impacting climate change too? First off, what is climate change? Climate change is a change in the average conditions of land over a long period of…"
 draft: false

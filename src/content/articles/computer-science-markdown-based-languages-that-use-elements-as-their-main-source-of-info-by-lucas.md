@@ -2,7 +2,7 @@
 title: "Computer Science: Markdown Based Languages that Use Elements as Their Main Source of Info"
 author: "Lucas W."
 pubDate: 2025-03-05
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/computer-science-markdown-based-languages-that-use-elements-as-their-main-source-of-info-by-lucas/fb9f5b_e917674557524819b33337b3bb652bf2.webp"
 excerpt: "XML/XSL is a pair of languages used to store information. In XML, everything is stored in elements, with the format <elementnameelementvalue</elementname. Most XML files have an <xml unclosed-element (<elementname…"
 draft: false

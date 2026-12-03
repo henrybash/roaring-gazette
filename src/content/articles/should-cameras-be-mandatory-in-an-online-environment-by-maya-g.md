@@ -2,7 +2,7 @@
 title: "Should Cameras be Mandatory in an Online Environment?"
 author: "Maya G."
 pubDate: 2021-02-03
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/should-cameras-be-mandatory-in-an-online-environment-by-maya-g/fb9f5b_2f798b14d7e3405fb9ddda96fdb8fc64.webp"
 excerpt: "During distance learning, many people have been debating whether schools should require students to turn on their cameras in a virtual environment. Some people feel that having cameras on will help people connect and…"
 draft: false

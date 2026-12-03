@@ -2,7 +2,7 @@
 title: "Interview with Ms. Choi"
 author: "Calvin C."
 pubDate: 2024-10-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/interview-with-ms-choi-by-calvin-c/fb9f5b_b4f5af77579c49bb86c574ce308fa117.webp"
 excerpt: "Why did you decide to become an educator? Well, first I really liked performing, and taught private lessons in high school, and I enjoyed doing both and sharing knowledge with others. I was still learning but I liked…"
 draft: false

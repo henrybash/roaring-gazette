@@ -2,7 +2,7 @@
 title: "RBG Creating Her Legal Landscape"
 author: "Nuala G."
 pubDate: 2021-01-20
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/rbg-creating-her-legal-landscape-by-nuala-g/fb9f5b_661ecb77037a440396ddeb46875e3d3a.webp"
 excerpt: "Many people know about Ruth Bader Ginsburg who was appointed to the Supreme Court in 1993 and was involved in many important cases during her time in office. Most, however, are not familiar with how she became a…"
 draft: false

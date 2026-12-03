@@ -2,7 +2,7 @@
 title: "Global Warming: How is it affecting our earth?by Brooke B."
 author: "JWMS Newspaper Club"
 pubDate: 2022-03-10
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/global-warming-how-is-it-affecting-our-earth-by-brooke-b/fb9f5b_89dc836a95ed476caf79a4b4a0bab19a.webp"
 excerpt: "Climate change refers to long-term shifts in temperature and weather patterns. Human activities are the main drive of climate change, primarily due to burning fossil fuels.\\ Global warming affects every single person…"
 draft: false

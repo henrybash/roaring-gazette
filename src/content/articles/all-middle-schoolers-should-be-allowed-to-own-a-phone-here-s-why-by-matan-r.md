@@ -2,7 +2,7 @@
 title: "All Middle Schoolers Should be Allowed to Own a Phone - Here’s Why"
 author: "Matan R."
 pubDate: 2021-12-09
-category: "Opinion (Op-Ed) Pieces"
+category: ["Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/all-middle-schoolers-should-be-allowed-to-own-a-phone-here-s-why-by-matan-r/fb9f5b_c68f180ff618436fbf6c22c77162fcd4.webp"
 excerpt: "I strongly believe that all middle school students should be allowed to own a phone. I was not allowed to own a phone until April last year. Frankly, during last year when everyone was virtual, there was less need…"
 draft: false

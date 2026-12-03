@@ -2,7 +2,7 @@
 title: "Interview with Ms. Vicente"
 author: "Tasneem K. and Nia S."
 pubDate: 2026-02-25
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/interview-with-ms-vicente-by-tasneem-k-and-nia-s/fb9f5b_8a12c71d41134913800144d1f78e1210.webp"
 excerpt: "Q: What did you major in and what university did you go to? “My bachelor’s is in English Language and Literature and my master’s is in Education. I went to the University of Maryland for both.” Q: What motivated you…"
 draft: false

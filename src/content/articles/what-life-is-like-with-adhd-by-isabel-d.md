@@ -2,7 +2,7 @@
 title: "What Life is Like with ADHD"
 author: "Isabel D."
 pubDate: 2022-05-26
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/what-life-is-like-with-adhd-by-isabel-d/fb9f5b_890c148027e74583aedcd5ef0da50602.webp"
 excerpt: "Note: If you have been diagnosed with ADHD by a medical professional and feel that this does not represent your own experience, remember everyone's life with ADHD is different. Someone once told me they thought ADHD…"
 draft: false

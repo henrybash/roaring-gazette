@@ -2,7 +2,7 @@
 title: "Carbon Monoxide Leak at JW"
 author: "Stepan G."
 pubDate: 2024-11-14
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/carbon-monoxide-leak-at-jw-by-stepan-g/fb9f5b_211c4d2b55b14100a4b99725f0c3d9bd.webp"
 excerpt: "No one expected the cold morning of Monday, October 28th to bring anything unusual. However, at 11:30 AM, the school’s carbon monoxide detector sounded which forced students to evacuate onto the upper field. The…"
 draft: false

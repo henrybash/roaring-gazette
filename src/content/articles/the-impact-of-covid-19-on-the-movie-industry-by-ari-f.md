@@ -2,7 +2,7 @@
 title: "The Impact of Covid-19 on the Movie Industry"
 author: "Ari F."
 pubDate: 2020-12-21
-category: "Art & Music"
+category: ["Art & Music"]
 coverImage: "/images/articles/the-impact-of-covid-19-on-the-movie-industry-by-ari-f/fb9f5b_25b1a145d3754a84a2eb4105ba6f96e7.webp"
 excerpt: "This year has brought tears, grief, and sadness throughout the entire country. We are almost a year into the Covid-19 pandemic, and in every corner of the United States, this terrible virus has affected someone.…"
 draft: false

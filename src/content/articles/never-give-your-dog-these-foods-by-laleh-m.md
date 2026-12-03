@@ -2,7 +2,7 @@
 title: "Never Give Your Dog These Foods"
 author: "Laleh M."
 pubDate: 2025-01-17
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/never-give-your-dog-these-foods-by-laleh-m/fb9f5b_0c3df091381b4910ac977821e1c52caf.webp"
 excerpt: "Xylitol can be found in gum, candy, toothpaste, mouthwash, baked goods, ice cream, protein bars, powders, and some diet foods are sweetened with xylitol. Xylitol can also be found in some peanut and nut butter…"
 draft: false

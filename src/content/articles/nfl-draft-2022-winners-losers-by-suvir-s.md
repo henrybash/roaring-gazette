@@ -2,7 +2,7 @@
 title: "NFL DRAFT 2022: Winners & Losers"
 author: "Suvir S."
 pubDate: 2022-05-05
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/nfl-draft-2022-winners-losers-by-suvir-s/fb9f5b_5ebb21ca08a1487b975b0386ea0a5e3c.webp"
 excerpt: "As the NFL Draft wraps up, we can look back at the winners and losers. This draft could impact franchises for decades to come, and for some organizations, this could be the turning point. So many teams did amazing…"
 draft: false

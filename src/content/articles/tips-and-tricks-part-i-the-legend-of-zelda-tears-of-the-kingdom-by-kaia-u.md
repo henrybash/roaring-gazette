@@ -2,7 +2,7 @@
 title: "Tips and Tricks Part I: The Legend of Zelda: Tears of the Kingdom"
 author: "Kaia U."
 pubDate: 2026-06-10
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/tips-and-tricks-part-i-the-legend-of-zelda-tears-of-the-kingdom-by-kaia-u/fb9f5b_240fcdc5bb0a4de4a2882ed48723bf0e.webp"
 excerpt: "Whether you are new to Zelda or already an expert, hopefully this guide will help you find all the necessary armor sets. Armour: There is a lot of armor in this game. I will list all the armors, what they do, and…"
 draft: false

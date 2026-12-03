@@ -2,7 +2,7 @@
 title: "Adopting a Pet during COVID-19"
 author: "Petra P."
 pubDate: 2020-11-04
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Advice & How-To"]
 coverImage: "/images/articles/adopting-a-pet-during-covid-19-by-petra-p/fb9f5b_13eb0444b3a44f8ab5cfa32223da5508.webp"
 excerpt: "Adopting a pet can be confusing and concerning, especially during COVID-19. Having pets in your life is amazing, and some people decided to adopt pets of their own during quarantine. Why is that? Well, here are some…"
 draft: false

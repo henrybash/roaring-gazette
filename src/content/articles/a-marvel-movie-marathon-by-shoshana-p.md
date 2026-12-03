@@ -2,7 +2,7 @@
 title: "A Marvel Movie Marathon"
 author: "Shoshana P."
 pubDate: 2020-05-19
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Reviews"]
 coverImage: "/images/articles/a-marvel-movie-marathon-by-shoshana-p/fb9f5b_2eb523d192444035b9048fc6eff3c62f.webp"
 excerpt: "We’ve been in quarantine for a while, and it’s becoming a struggle to find something the whole family can watch. So if you’re like my family and just haven’t had the chance to keep up with the franchise, this is your…"
 draft: false

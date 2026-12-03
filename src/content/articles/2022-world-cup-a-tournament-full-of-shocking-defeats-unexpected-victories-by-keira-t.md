@@ -2,7 +2,7 @@
 title: "2022 World Cup: A Tournament Full of Shocking Defeats & Unexpected Victories"
 author: "Keira T."
 pubDate: 2022-12-16
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/2022-world-cup-a-tournament-full-of-shocking-defeats-unexpected-victories-by-keira-t/fb9f5b_1bc7861849ed4784933139bd5be1c16f.webp"
 excerpt: "FIFA’s 2022 World Cup, being held in Qatar, is doing great! The World Cup, held every four years, is a time for everyone to cheer on their home teams and their favorite teams, or just have fun watching the games. The…"
 draft: false

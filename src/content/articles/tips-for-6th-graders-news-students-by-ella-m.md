@@ -2,7 +2,7 @@
 title: "Tips for 6th Graders & New Students"
 author: "Ella M."
 pubDate: 2019-11-22
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/tips-for-6th-graders-news-students-by-ella-m/00116259500842c2b4f6706598c6efa2.webp"
 excerpt: "You hopefully know that homework is ten percent of your grade. This may not sound like a lot, but it can save your grade or destroy it. Also, teachers generally give homework that is meant to be practice for upcoming…"
 draft: false

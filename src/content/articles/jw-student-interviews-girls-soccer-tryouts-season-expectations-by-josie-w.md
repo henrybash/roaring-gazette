@@ -2,7 +2,7 @@
 title: "JW Student Interviews: Girls’ Soccer Tryouts & Season Expectations"
 author: "Josie W."
 pubDate: 2022-04-08
-category: "JWMS Life"
+category: ["JWMS Life", "Sports and Recreation"]
 coverImage: "/images/articles/jw-student-interviews-girls-soccer-tryouts-season-expectations-by-josie-w/fb9f5b_cd6891d9166042d2899b82d3fb6f22a5.webp"
 excerpt: "Now that COVID-19 has dissipated, school sports have been active for quite a while. Julius West’s soccer season is the most current, as their first couple of games have already gone by. We wish both boys’ and girls’…"
 draft: false

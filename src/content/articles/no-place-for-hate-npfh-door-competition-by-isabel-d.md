@@ -2,7 +2,7 @@
 title: "No Place for Hate (NPFH) Door Competition"
 author: "Isabel D."
 pubDate: 2021-12-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/no-place-for-hate-npfh-door-competition-by-isabel-d/fb9f5b_2c0690636db74b9cab440c2741f9c445.webp"
 excerpt: "Our school, Julius West MS, had an identity door competition recently. Every first period class decorated their class door to represent their class identity. The majority of students participated and included a part…"
 draft: false

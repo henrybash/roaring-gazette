@@ -2,7 +2,7 @@
 title: "Advice to an Incoming 6th Grader"
 author: "Daniel K."
 pubDate: 2022-05-26
-category: "JWMS Life"
+category: ["JWMS Life", "Advice & How-To"]
 coverImage: "/images/articles/advice-to-an-incoming-6th-grader-by-daniel-k/fb9f5b_53a8f915f7c44871926d4e081a9da57f.webp"
 excerpt: "This article is for incoming 6th grade JW students. Entering middle school for the first time can feel overwhelming, so here's what to expect and some advice based my own experience. First Day! For me, the first day…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Snacks Unwrapped: Cheetos"
 author: "Henry W."
 pubDate: 2026-01-21
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/snacks-unwrapped-cheetos-by-henry-w/fb9f5b_8df3abc31cde44b59d7aaec6b2e02385.webp"
 excerpt: "Cheetos were invented in 1948 by the creator of Fritos, Charles Elmer Doolin. He cooked testing batches in Fritos’ research and development kitchen in Dallas, Texas. Doolin ended up partnering with a potato chip…"
 draft: false

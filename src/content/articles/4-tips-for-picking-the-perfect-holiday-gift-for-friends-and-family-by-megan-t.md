@@ -2,7 +2,7 @@
 title: "4 Tips for Picking the Perfect Holiday Gift for Friends and Family"
 author: "Megan T."
 pubDate: 2020-12-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/4-tips-for-picking-the-perfect-holiday-gift-for-friends-and-family-by-megan-t/fb9f5b_c1078d21eb30405f80f8d6909849d59d.webp"
 excerpt: "December is often considered a season of giving, and a number of holidays are getting closer and closer. Although the idea of presents and gift-giving is supposed to be enjoyable, the reality is that shopping can be…"
 draft: false

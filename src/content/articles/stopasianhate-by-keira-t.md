@@ -2,7 +2,7 @@
 title: "#StopAsianHate"
 author: "Keira T."
 pubDate: 2021-05-12
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/stopasianhate-by-keira-t/fb9f5b_ffeab60d51bc453291cda864502b4f96.webp"
 excerpt: "Diversity should be celebrated, but unfortunately, many people are discriminated against because of differences, such as race, religion, and ethnicity. But why do we treat others differently? People are not born…"
 draft: false

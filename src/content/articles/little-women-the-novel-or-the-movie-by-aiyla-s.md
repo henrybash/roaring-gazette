@@ -2,7 +2,7 @@
 title: "Little Women: The Novel or the Movie?"
 author: "Aiyla S."
 pubDate: 2021-03-26
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/little-women-the-novel-or-the-movie-by-aiyla-s/fb9f5b_a7f1576cd82346bd9a2a3705aebeb548.webp"
 excerpt: "When prolific author Louisa May Alcott’s Little Women was first published in 1868, realms of fervid readers were absorbed by the book. Since then, there have been several films based upon the widely popular novel…"
 draft: false

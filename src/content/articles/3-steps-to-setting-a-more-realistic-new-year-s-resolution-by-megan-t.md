@@ -2,7 +2,7 @@
 title: "3 Steps to Setting a More Realistic New Year's Resolution"
 author: "Megan T."
 pubDate: 2021-01-06
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/3-steps-to-setting-a-more-realistic-new-year-s-resolution-by-megan-t/fb9f5b_4525662dba24439caefada9b118d5217.webp"
 excerpt: "Do you remember New Year’s Resolutions? I am sure you do. It is currently the first week of 2021 and you might have a specific goal for the new year. Even if you didn't make your resolution on January 1st…"
 draft: false

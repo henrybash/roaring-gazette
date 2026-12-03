@@ -2,7 +2,7 @@
 title: "Pizza and Burger DebateBy: Vicktoria R. and Valentina M. -------------------------------------"
 author: "JWMS Newspaper Club"
 pubDate: 2023-11-08
-category: "Opinion (Op-Ed) Pieces"
+category: ["Opinion (Op-Ed) Pieces"]
 excerpt: "As we were sitting down to decide what we were going to have for dinner, we were expecting a nice and delicious meal. Then came the conflict, which one: pizza or burgers? Pizza is Italian and has a very crusty crust…"
 draft: false
 ---

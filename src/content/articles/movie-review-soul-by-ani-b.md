@@ -2,7 +2,7 @@
 title: "Movie Review: Soul"
 author: "Ani B."
 pubDate: 2021-01-13
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/movie-review-soul-by-ani-b/fb9f5b_f62bcb3dc86a4a76a46ca43162a4ebb7.webp"
 excerpt: "Pixar Animation Studios has produced a lot of wonderful movies--Onward, Coco, Toy Story, and more. Released on Christmas Day through Disney+, Soul is Pixar's brand new heartwarming movie that is entertaining for all…"
 draft: false

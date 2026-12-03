@@ -2,7 +2,7 @@
 title: "First Nasal Vaccine for Alzheimer’s Disease"
 author: "Isabel S."
 pubDate: 2022-02-03
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/first-nasal-vaccine-for-alzheimer-s-disease-by-isabel-s/fb9f5b_ab669045018144e59324dfe5fca53c34.webp"
 excerpt: "What is Alzheimer’s disease? How does it affect humans? Alzheimer’s disease is the most common form of dementia. It is a progressive disease that damages memory and basic brain functions, worsening over time. Brain…"
 draft: false

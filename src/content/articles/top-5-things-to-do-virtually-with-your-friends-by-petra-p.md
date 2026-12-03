@@ -2,7 +2,7 @@
 title: "Top 5 Things To Do Virtually With Your Friends"
 author: "Petra P."
 pubDate: 2020-05-19
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/top-5-things-to-do-virtually-with-your-friends-by-petra-p/fb9f5b_0fb4baaa1d894fffa375e56e6b1ff5f1.webp"
 excerpt: "Are you tired of just calling, FaceTiming, and Zoom-ing your friends? Need some ideas to mix things up? Here are five games you can play virtually with your friends. It’s trivia time! Get your game face on because…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Three Love Poems"
 author: "Ivy C."
 pubDate: 2022-02-18
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/three-love-poems-by-ivy-c/a2b05ca374cf40f7819122dd7d8c40ab.webp"
 excerpt: "As the love of my life drove away Goodbye sweet Mark I will never love again For your move, truly broke my heart My best friend said to me You will love again, just you wait and see, I believed her every word And one…"
 draft: false

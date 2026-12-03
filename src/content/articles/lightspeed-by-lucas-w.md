@@ -2,7 +2,7 @@
 title: "Lightspeed"
 author: "Lucas W."
 pubDate: 2024-10-23
-category: "JWMS Life"
+category: ["JWMS Life", "Science, Technology, & Nature"]
 coverImage: "/images/articles/lightspeed-by-lucas-w/fb9f5b_0057f6db6c32484e873383d92ec49cfe.webp"
 excerpt: "Lightspeed Classroom, MCPS’ latest replacement for GoGuardian, is slowly being used more and more by teachers. They are beginning to warm up to it, and some have claimed to be heavily using it already. However, there…"
 draft: false

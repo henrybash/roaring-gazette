@@ -2,7 +2,7 @@
 title: "Meet Our New Administrator, Ms. Torres"
 author: "Vicky R."
 pubDate: 2023-11-29
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/meet-our-new-administrator-ms-torres-by-vicky-r/fb9f5b_a052d45965ac4c958707cdb541bd559a.webp"
 excerpt: "- Where did you work before JW? She worked at Watkins Mill High School in Gaithersburg. - How long have you been in education? She has been in education for 15 years. - Why did you decide to become an assistant…"
 draft: false

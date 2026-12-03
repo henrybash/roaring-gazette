@@ -2,7 +2,7 @@
 title: "The UEFA Qualifiers first round is over. Here's everything you need to know"
 author: "Sachin S."
 pubDate: 2021-12-09
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-uefa-qualifiers-first-round-is-over-here-s-everything-you-need-to-know-by-sachin-s/fb9f5b_d37e0493d63c44868702eb57fb869032.webp"
 excerpt: "Twelve teams heard music in just three days. One team for the first time in quite a while. All of these teams are going to the World Cup, and there are still some slots open. Germany, Denmark, France, Belgium…"
 draft: false

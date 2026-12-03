@@ -2,7 +2,7 @@
 title: "Life Lessons From Calvin & Hobbes"
 author: "Nuala G."
 pubDate: 2021-06-08
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/life-lessons-from-calvin-hobbes-by-nuala-g/fb9f5b_3ae1b36f4c584e9180f917b48ed46c3c.webp"
 excerpt: "Calvin & Hobbes by Bill Watterson is a classic comic strip that appeared in newspapers from 1985-1995. Known for their simplicity, humor, and light-heartedness, the comics are about a troublemaking 6-year-old and his…"
 draft: false

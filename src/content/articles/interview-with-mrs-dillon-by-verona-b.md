@@ -2,7 +2,7 @@
 title: "Interview with Mrs. Dillon"
 author: "Verona B."
 pubDate: 2025-03-20
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/interview-with-mrs-dillon-by-verona-b/fb9f5b_a604439bb81c458b8166f1230215d993.webp"
 excerpt: "How long have you been working here? It’ll be 27 years in March. Why did you choose this job? I was applying for secretary, and no slots were available, so I applied for media assistant. I would’ve been secretary…"
 draft: false

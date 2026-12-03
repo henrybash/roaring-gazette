@@ -2,7 +2,7 @@
 title: "OPINION: \"Bunk'd\": The Best Show of All Time"
 author: "Laleh M."
 pubDate: 2025-02-07
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/opinion-bunk-d-the-best-show-of-all-time-by-laleh-m/fb9f5b_1b00395079c04e4a82f0effcfc320a4d.webp"
 excerpt: "Bunk’d is a funny and adventurous TV show with many fun characters and hilarious comedy. It is about people who come to an overnight summer camp called Camp Kikiwaka. During their time at Camp Kikiwaka, they discover…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Where Did the Teachers Go? Do We Need 4 Day Weeks? By:Tessa K. and Josephine P."
 author: "JWMS Newspaper Club"
 pubDate: 2023-11-08
-category: "Opinion (Op-Ed) Pieces"
+category: ["Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/where-did-the-teachers-go-do-we-need-4-day-weeks-by-tessa-k-and-josephine-p/fb9f5b_b119560996634d06a1f89cc5e88ec26e.webp"
 excerpt: "Teachers around the world have quit and retired since 2015 and the amount has grown. Now there is a shortage of teachers. What would this mean for your school and for you? Studies show that one of the main reasons…"
 draft: false

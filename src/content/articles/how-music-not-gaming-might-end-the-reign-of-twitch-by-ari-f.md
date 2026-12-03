@@ -2,7 +2,7 @@
 title: "How Music, Not Gaming Might End the Reign of Twitch"
 author: "Ari F."
 pubDate: 2021-02-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/how-music-not-gaming-might-end-the-reign-of-twitch-by-ari-f/fb9f5b_36a23c17ce3f489e89088afd92a9330f.webp"
 excerpt: "Over the past few years, Twitch has grown massively and is now the biggest streaming platform in the world. Anyone can start streaming and even make a career out of it. Music can be important while streaming, as it…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Russian Invasion of Ukraine"
 author: "Keira T."
 pubDate: 2022-04-07
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/russian-invasion-of-ukraine-by-keira-t/fb9f5b_10b228a9f2604515918cebdd90431df0.webp"
 excerpt: "Most of the news and current events around the world are about the Russian and Ukrainian war. Almost everyone has heard about Russia’s invasion. For many years, the United States has been an ally of Ukraine.…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Mental Health Awareness Week"
 author: "Aurora R. and Luciana M."
 pubDate: 2021-12-03
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/mental-health-awareness-week-by-aurora-r-and-luciana-m/fb9f5b_cb0177e835eb437e9aca6398d6359626.webp"
 excerpt: "Mental Health Awareness Week recently ended at Julius West, and we’re here to sum it up. Through interactive slides, activities, and raffles, our school demonstrated how important mental health and being aware of it…"
 draft: false

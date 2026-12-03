@@ -2,7 +2,7 @@
 title: "Reflecting on the 8th Grade Lunch Reset"
 author: "Shoshana P."
 pubDate: 2020-02-20
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/reflecting-on-the-8th-grade-lunch-reset-by-shoshana-p/fb9f5b_ce7d3d10a01e46ae889702f192671033.webp"
 excerpt: "The first time we all stepped into the Julius West cafeteria, we had some stereotypical ideas of what it would be like. There would be cliques, food fights, drama, and who knew what else. Yet while some of us decided…"
 draft: false

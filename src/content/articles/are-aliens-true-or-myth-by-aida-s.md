@@ -2,7 +2,7 @@
 title: "Are Aliens True or Myth?"
 author: "Aida S."
 pubDate: 2025-10-29
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/are-aliens-true-or-myth-by-aida-s/fb9f5b_88091b008d984b6a91a0edf6992ecdfc.webp"
 excerpt: "Aliens are a phenomenon that has taken the world by storm for years. And is a topic that scientists are still scratching their heads about. But what is their secret and how have they hidden so well? And if they are…"
 draft: false

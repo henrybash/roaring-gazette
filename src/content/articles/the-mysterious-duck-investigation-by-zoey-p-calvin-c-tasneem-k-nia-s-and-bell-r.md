@@ -2,7 +2,7 @@
 title: "The Mysterious Duck Investigation"
 author: "Zoey P., Calvin C., Tasneem K., Nia S., and Bell R."
 pubDate: 2024-12-04
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/the-mysterious-duck-investigation-by-zoey-p-calvin-c-tasneem-k-nia-s-and-bell-r/fb9f5b_8f0be61e5d0943978d50c657692cacd1.webp"
 excerpt: "Today, we interviewed Ms. Grigsby and Mr. Staton regarding the collection of ducks that have amassed in Ms. Grigsby’s office. Ms. Grigsby: What’s your opinion of the ducks? I love the ducks because I think someone’s…"
 draft: false

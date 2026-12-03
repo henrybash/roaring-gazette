@@ -2,7 +2,7 @@
 title: "Top 5 Netflix Teen Shows Today"
 author: "Matan R."
 pubDate: 2021-12-23
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/top-5-netflix-teen-shows-today-by-matan-r/fb9f5b_f4c032cae45f4c66b1d0c59c28fcdd48.webp"
 excerpt: "Watching TV and discussing the shows you like is a great way to bond with other people. I’ve binged a number of great shows on Netflix, and it is loads of fun, especially if you watch them with your friends and…"
 draft: false

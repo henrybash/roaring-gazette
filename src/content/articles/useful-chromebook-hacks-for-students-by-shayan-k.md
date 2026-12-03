@@ -2,7 +2,7 @@
 title: "Useful Chromebook Hacks for Students"
 author: "Shayan K."
 pubDate: 2023-02-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/useful-chromebook-hacks-for-students-by-shayan-k/fb9f5b_640372f7bdb9475dbb4e34c3e9b0c0c1.webp"
 excerpt: "With school Chromebooks being used a lot nowadays, most people need to know some of these useful shortcuts, which could help them in school, homework, and even in everyday life. So here are some useful Chromebook…"
 draft: false

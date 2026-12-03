@@ -2,7 +2,7 @@
 title: "Interview with Sra. Flores"
 author: "Calvin C."
 pubDate: 2024-11-28
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/interview-with-sra-flores-by-calvin-c/fb9f5b_65b95f8aee204930b449ae0b2d89000a.webp"
 excerpt: "How long have you been at JW? This is my 5th year. What was your first impression of JW? Wow. It was the first year of the pandemic, and I needed to do all my classes online for the first time, but I can say that my…"
 draft: false

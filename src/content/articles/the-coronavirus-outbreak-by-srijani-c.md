@@ -2,7 +2,7 @@
 title: "The Coronavirus Outbreak"
 author: "Srijani C."
 pubDate: 2020-03-06
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/the-coronavirus-outbreak-by-srijani-c/fb9f5b_7d68fc6ac8234e97a1d285a570aadf0f.webp"
 excerpt: "The current outbreak of the Coronavirus (COVID-19), was first reported from Wuhan, China on December 31st, 2019. It is a respiratory disease that spreads from person to person. The risk of infection with COVID-19 is…"
 draft: false

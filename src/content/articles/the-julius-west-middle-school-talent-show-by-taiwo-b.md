@@ -2,7 +2,7 @@
 title: "The Julius West Middle School Talent Show"
 author: "Taiwo B."
 pubDate: 2021-12-10
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-julius-west-middle-school-talent-show-by-taiwo-b/fb9f5b_f27f2b7945b04ae4bd041564d77491a7.webp"
 excerpt: "Did you know that the Julius West Talent Show is tonight, Friday, December 10th?! The show will be held in the cafeteria at 7:00 pm. It’s an opportunity for students throughout JW to express their unique talents to a…"
 draft: false

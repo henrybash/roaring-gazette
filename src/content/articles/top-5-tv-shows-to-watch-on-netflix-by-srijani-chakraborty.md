@@ -2,7 +2,7 @@
 title: "Top 5 Netflix TV Shows to Watch"
 author: "Srijani C."
 pubDate: 2020-05-19
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Reviews"]
 coverImage: "/images/articles/top-5-tv-shows-to-watch-on-netflix-by-srijani-chakraborty/fb9f5b_fbf0cffa51d949368f63bc10b66a26a1.webp"
 excerpt: "We are in quarantine, which means that we have a lot of free time on our hands. After spending the majority of your time being productive, or just sleeping for a few hours straight, why not use your time to catch up…"
 draft: false

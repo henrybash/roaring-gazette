@@ -2,7 +2,7 @@
 title: "The Positives of Quarantine"
 author: "Ema D."
 pubDate: 2020-05-26
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Health & Wellbeing"]
 coverImage: "/images/articles/the-positives-of-quarantine-by-ema-d/fb9f5b_05f61f2f056643a2b8c4a82bb54a9515.webp"
 excerpt: "Disclaimer: This article is meant to shine some light and hopefully offer a positive outlook for the reader, not to glamorize a heavy subject. Recently, times have been tough and difficult to handle. I think people…"
 draft: false

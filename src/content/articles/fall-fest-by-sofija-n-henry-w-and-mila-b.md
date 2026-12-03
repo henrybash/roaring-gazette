@@ -2,7 +2,7 @@
 title: "Fall Fest"
 author: "Sofija N., Henry W., and Mila B."
 pubDate: 2024-10-31
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/fall-fest-by-sofija-n-henry-w-and-mila-b/fb9f5b_aa76c1c888704cdd952aa5c33712e664.webp"
 excerpt: "The Fall Fest was a community event to celebrate the beginning of fall, hosted at the Julius West turf soccer fields. What were some activities available at the fall fest? There were several options at the Fall Fest.…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Underrated Animals: The Anteater"
 author: "Verona B."
 pubDate: 2025-03-20
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/underrated-animals-the-anteater-by-verona-b/fb9f5b_1970759a85454dbb92f029503e6f18f6.webp"
 excerpt: "Underrated Animals intends to explore unheard and unknown animals around the world, aiming to broaden an understanding of the animals we share a planet with! What would you get if you could have any pet in the world?…"
 draft: false

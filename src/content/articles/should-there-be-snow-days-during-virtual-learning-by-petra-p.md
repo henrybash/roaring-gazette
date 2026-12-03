@@ -2,7 +2,7 @@
 title: "Should There Be Snow Days During Virtual Learning?"
 author: "Petra P."
 pubDate: 2021-02-17
-category: "JWMS Life"
+category: ["JWMS Life", "Current Events & Pop Culture"]
 coverImage: "/images/articles/should-there-be-snow-days-during-virtual-learning-by-petra-p/fb9f5b_217cf839615c49a78da78b3c4676b278.webp"
 excerpt: "Students used to love snow days! It was a day off from all the work at school, and students were able to enjoy some time in the snow with their friends and family, or stay warm near the fireplace with a good book.…"
 draft: false

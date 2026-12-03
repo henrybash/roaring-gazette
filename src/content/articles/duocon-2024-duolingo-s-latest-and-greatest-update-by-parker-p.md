@@ -2,7 +2,7 @@
 title: "Duocon 2024-- Duolingo's Latest and Greatest Update"
 author: "Parker P."
 pubDate: 2024-10-09
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/duocon-2024-duolingo-s-latest-and-greatest-update-by-parker-p/fb9f5b_5f25cc1f6d4a46e89f3b773e7b4ab2ee.webp"
 excerpt: "For those of you who haven’t heard of Duolingo, it is a popular language-learning app that has stood the test of time since its official release to the internet in 2012. The CEO of Duolingo, Luis Von Ahn, a…"
 draft: false

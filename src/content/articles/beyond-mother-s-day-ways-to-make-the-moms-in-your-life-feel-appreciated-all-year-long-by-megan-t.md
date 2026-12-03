@@ -2,7 +2,7 @@
 title: "Beyond Mother’s Day: Ways To Make the Moms in Your Life Feel Appreciated All Year Long!"
 author: "Megan T."
 pubDate: 2021-05-19
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/beyond-mother-s-day-ways-to-make-the-moms-in-your-life-feel-appreciated-all-year-long-by-megan-t/fb9f5b_d9c76767f8354495be586d083259959f.webp"
 excerpt: "Can you believe Mother’s Day has already passed? Mother’s Day is a broadly celebrated holiday. Whether it's your biological mom or a motherly figure in your life, you can always appreciate someone who treats you with…"
 draft: false

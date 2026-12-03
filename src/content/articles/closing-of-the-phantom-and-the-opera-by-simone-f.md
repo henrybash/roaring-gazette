@@ -2,7 +2,7 @@
 title: "Closing of the Phantom and the Opera"
 author: "Simone F."
 pubDate: 2023-03-31
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/closing-of-the-phantom-and-the-opera-by-simone-f/fb9f5b_9df7b3ac4bfa4d0b92fc66963cbb8c2a.webp"
 excerpt: "The Phantom of the Opera is a horror novel romance. The novel is inspired by historical events during the 19th century. Unfortunately, \"The Phantom of the Opera\" Broadway show has decided to close. This is surprising…"
 draft: false

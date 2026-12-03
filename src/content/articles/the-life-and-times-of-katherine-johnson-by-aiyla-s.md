@@ -2,7 +2,7 @@
 title: "The Life and Times of Katherine Johnson"
 author: "Aiyla S."
 pubDate: 2021-02-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-life-and-times-of-katherine-johnson-by-aiyla-s/fb9f5b_f71da79be54e442089c048f79e61b940.webp"
 excerpt: "Katherine Johnson was born in White Sulphur Springs, West Virginia, on August 26th, 1918. Even as a juvenile, mathematics came as a natural expertise of hers, and she was intrigued by these studies. However, to…"
 draft: false

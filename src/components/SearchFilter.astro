@@ -72,7 +72,7 @@ const { action, initialCategory = '' } = Astro.props;
       let shown = 0;
       for (const card of cards) {
         const hay = card.dataset.search ?? '';
-        const match = (!cat || card.dataset.category === cat) && terms.every((t) => hay.includes(t));
+        const match = (!cat || (card.dataset.category ?? '').split('|').includes(cat)) && terms.every((t) => hay.includes(t));
         card.classList.toggle('hidden', !match); // the `hidden` attribute loses to the card's `flex` class
         if (match) shown++;
       }

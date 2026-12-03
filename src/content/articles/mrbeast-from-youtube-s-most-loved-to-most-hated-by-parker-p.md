@@ -2,7 +2,7 @@
 title: "MrBeast-- From YouTube's Most Loved, to Most Hated"
 author: "Parker P."
 pubDate: 2024-11-14
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/mrbeast-from-youtube-s-most-loved-to-most-hated-by-parker-p/fb9f5b_0abf6f252ae1433aa81db7fcf25b0331.webp"
 excerpt: "If you ask someone who MrBeast is, most people will know. For those who don’t know, Jimmy Donaldson, referred to as MrBeast, is a popular YouTube star, who has claimed to have helped many people in various ways. This…"
 draft: false

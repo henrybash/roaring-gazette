@@ -2,7 +2,7 @@
 title: "Book Review: I Will Always Write Back by: Brooke B."
 author: "JWMS Newspaper Club"
 pubDate: 2020-12-14
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/book-review-i-will-always-write-back-by-brooke-b/fb9f5b_7de3aaf6ae8b4205894c6a64dc8e5e8f.webp"
 excerpt: "I Will Always Write Back by Caitlin Alifirenka and Martin Ganda is a heartwarming non-fiction story about a girl from Pennsylvania and a boy from Zimbabwe who become best friends over pen-pal letters. This…"
 draft: false

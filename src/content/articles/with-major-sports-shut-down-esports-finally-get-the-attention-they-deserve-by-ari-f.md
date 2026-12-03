@@ -2,7 +2,7 @@
 title: "With Major Sports Shut Down, eSports Finally Get The Attention They Deserve"
 author: "Ari F."
 pubDate: 2020-05-13
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/with-major-sports-shut-down-esports-finally-get-the-attention-they-deserve-by-ari-f/fb9f5b_f7bb77674c54405e902ed5de673924dc.webp"
 excerpt: "As the novel coronavirus has shut down every major sporting league, many sports fans are wondering how they can fill the massive gap in their daily lives. March Madness, the Kentucky Derby, and the NBA playoffs are…"
 draft: false

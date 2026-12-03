@@ -2,7 +2,7 @@
 title: "WILDLIFE: A Fictional Story"
 author: "Aiyla S."
 pubDate: 2021-04-21
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/wildlife-a-fictional-story-by-aiyla-s/fb9f5b_c3512890569643dab839b12f0993a123.webp"
 excerpt: "Cienne’s and Flince’s footsteps pounded against the sepia dirt of the naturally molded forest path. They jetted through the forest at stunning speeds, wind whistling by their ears. Cienne’s short russet hair flew…"
 draft: false

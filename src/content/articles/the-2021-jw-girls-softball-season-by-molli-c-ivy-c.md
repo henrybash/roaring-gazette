@@ -2,7 +2,7 @@
 title: "The 2021 JW Girls' Softball Season"
 author: "Molli C. & Ivy C."
 pubDate: 2021-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-2021-jw-girls-softball-season-by-molli-c-ivy-c/f603716654f4459eafd2d66a6b7f648c.webp"
 excerpt: "Undefeated. The best word to describe the 2021 Julius West Girls’ Softball team. The season started off with two-day tryouts from the days of September 14th and 15th and ended the first week of November. The team won…"
 draft: false

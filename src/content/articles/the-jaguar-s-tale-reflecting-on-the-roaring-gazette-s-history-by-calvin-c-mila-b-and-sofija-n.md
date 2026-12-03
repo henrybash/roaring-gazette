@@ -2,7 +2,7 @@
 title: "The Jaguar's Tale: Reflecting on the Roaring Gazette's History"
 author: "Calvin C., Mila B., and Sofija N."
 pubDate: 2024-11-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-jaguar-s-tale-reflecting-on-the-roaring-gazette-s-history-by-calvin-c-mila-b-and-sofija-n/fb9f5b_ae4604836f0744e9be03a30bffae468c.webp"
 excerpt: "Back in the 1970s, Julius West Junior High School (what JW was called at the time), had a school newspaper like the one you are reading right now, but it was printed on paper. It was also called by a different name…"
 draft: false

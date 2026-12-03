@@ -2,7 +2,7 @@
 title: "NBA Trade Deadline 2022: One of the greatest ever?"
 author: "Suvir S."
 pubDate: 2022-02-17
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/nba-trade-deadline-2022-one-of-the-greatest-ever-by-suvir-s/fb9f5b_45a750c7201b41019d7ccc77f5bdfcf1.webp"
 excerpt: "The NBA trade deadline has wrapped up, and some of the most eventful deadline deals have happened. The Sacramento Kings, Los Angeles Clippers, Milwaukee Bucks, and Detroit Pistons started the morning with a bang…"
 draft: false

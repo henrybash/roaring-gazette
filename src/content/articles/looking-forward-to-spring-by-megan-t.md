@@ -2,7 +2,7 @@
 title: "Looking Forward to Spring"
 author: "Megan T."
 pubDate: 2021-04-07
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/looking-forward-to-spring-by-megan-t/fb9f5b_11519e45b57344a68000b11b3e9f56d2.webp"
 excerpt: "It is finally spring, the time of year many people have all been waiting for. The cold, icy weather has finally gone, but what is there to look forward to? Even with all of the warm weather coming up, what activities…"
 draft: false

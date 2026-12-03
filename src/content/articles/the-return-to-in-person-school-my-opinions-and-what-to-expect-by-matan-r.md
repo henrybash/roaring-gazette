@@ -2,7 +2,7 @@
 title: "The Return to In-Person School: My Opinions and What to Expect"
 author: "Matan R."
 pubDate: 2021-04-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-return-to-in-person-school-my-opinions-and-what-to-expect-by-matan-r/fb9f5b_0521a19151b64dba8122d32f15b4a10c.webp"
 excerpt: "Because of the Covid-19 pandemic, school this year looks very different from previous years. For the first time ever, teachers and staff had to run school online using platforms such as Zoom, Canvas, and Nearpod. The…"
 draft: false

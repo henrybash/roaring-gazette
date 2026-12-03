@@ -2,7 +2,7 @@
 title: "4 Taylor Swift Songs That Have An Important Message"
 author: "Nuala G."
 pubDate: 2020-12-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/4-taylor-swift-songs-that-have-an-important-message-by-nuala-g/fb9f5b_8334b9a17fde43cfbf492f1ab96a6657.webp"
 excerpt: "Taylor Swift is one of the most well-known singers in the world. She started her singing career in 2006 when she was 14. Swift has written 173 songs in total, but I picked four songs that share a deeper message for…"
 draft: false

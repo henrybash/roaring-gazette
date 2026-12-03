@@ -2,7 +2,7 @@
 title: "Ukraine War Rages On, Foreign Countries Support"
 author: "Daniel K."
 pubDate: 2023-03-23
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/ukraine-war-rages-on-foreign-countries-support-by-daniel-k/fb9f5b_38fcc5c7efbb412e99a9586ed3e78e62.webp"
 excerpt: "The year-old war in Ukraine and devastating news on what has struck their nation continues. This is the latest update and information on what is happening as of this month. According to CNBC News on March 1, 2023…"
 draft: false

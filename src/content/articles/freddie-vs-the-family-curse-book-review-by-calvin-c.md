@@ -2,7 +2,7 @@
 title: "Freddie vs. The Family Curse - Book Review"
 author: "Calvin C."
 pubDate: 2023-02-05
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/freddie-vs-the-family-curse-book-review-by-calvin-c/fb9f5b_660ad16a72f34402ac965939e72718f6.webp"
 excerpt: "Have you ever dealt with the supernatural? Middle schooler Freddie Ruiz has. Freddie vs. The Family Curse by Tracy Badua follows the adventures of Freddie, his cousin Sharkey, and an old amulet from the Philippines…"
 draft: false

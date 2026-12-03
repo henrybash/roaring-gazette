@@ -2,7 +2,7 @@
 title: "Outdoor Education: Interviewing Mrs. Serna"
 author: "Bell R., Nia S., Rhys M., and Verona B."
 pubDate: 2024-11-21
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/outdoor-education-interviewing-mrs-serna-by-bell-r-nia-s-rhys-m-and-verona-b/fb9f5b_5b59369657094b738864b8e6051dfa5d.webp"
 excerpt: "Last week, we interviewed the 6th grade OEE’s coordinator and 6th grade history teacher, Mrs. Serna on this year’s sessions! Would you say that this year’s Outdoor Education session was better than last year? I would…"
 draft: false

@@ -2,7 +2,7 @@
 title: "An Interview with Ms. Walker"
 author: "Mila B. and Sofija N."
 pubDate: 2024-11-14
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-ms-walker-by-mila-b-and-sofija-n/fb9f5b_589c6be9b1bf4ff99e254b341a2ba54e.webp"
 excerpt: "Where did you go to college? For undergraduate I went to the University of Delaware. I studied Elementary and Special Education. For my masters, I went to Johns Hopkins in School Counseling, and a post-masters degree…"
 draft: false

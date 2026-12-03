@@ -2,7 +2,7 @@
 title: "Oldest Dog in the World Dies"
 author: "Elisa B."
 pubDate: 2023-11-29
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/oldest-dog-in-the-world-dies-by-elisa-b/fb9f5b_a047ad6d12364c3f9de38a84c5c4f4c5.webp"
 excerpt: "Bodi, the world's oldest dog passed away in an animal hospital on October 29, 2023 at the age of 31 years. That's about 217 in dog years! You might ask, “How did the dog do it?” Well, the owner, Leonel Costa, says…"
 draft: false

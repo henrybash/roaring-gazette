@@ -2,7 +2,7 @@
 title: "Teachers' Takes"
 author: "Nia S., Tasneem K., and Rhys M."
 pubDate: 2024-11-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/teachers-takes-by-nia-s-tasneem-k-and-rhys-m/fb9f5b_a79cac9948b542ddb26614c644f7bfa3.webp"
 excerpt: "Over the past couple of weeks, we asked various teachers for their opinions on popular internet debates. Here’s how they responded: Is it pronounced gif or jif? Ms. Martinez-Mack: You pronounce it like “gif.” (She…"
 draft: false

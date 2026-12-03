@@ -2,7 +2,7 @@
 title: "SGA Elections"
 author: "Ema D."
 pubDate: 2020-11-11
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/sga-elections-by-ema-d/fb9f5b_3a28896e628746a8ba1aa51d7ed7696e.webp"
 excerpt: "With the real elections coming to an end, the SGA elections have just begun! SGA is our Student Government Association here at JW, with students dedicated to making the community a better place from all grade levels!…"
 draft: false

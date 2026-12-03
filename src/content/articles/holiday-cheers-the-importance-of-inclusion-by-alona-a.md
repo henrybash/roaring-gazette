@@ -2,7 +2,7 @@
 title: "Holiday Cheers! The Importance of Inclusion"
 author: "Alona A."
 pubDate: 2022-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/holiday-cheers-the-importance-of-inclusion-by-alona-a/fb9f5b_95f93b1a36794402b37422701e331a74.webp"
 excerpt: "The winter holidays are right around the corner, and so many people around the world are getting ready for Hanukkah, St. Nicholas Day/Christmas, Kwanzaa, New Year, and other winter celebrations, so let’s take a…"
 draft: false

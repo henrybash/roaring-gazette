@@ -2,7 +2,7 @@
 title: "Best Pottery Wheels"
 author: "Robby C."
 pubDate: 2025-12-10
-category: "Reviews"
+category: ["Reviews", "Art & Music"]
 coverImage: "/images/articles/best-pottery-wheels-by-robby-c/fb9f5b_031bb03c75ea4998a268707d40f7c203.webp"
 excerpt: "Did you know that you can make your own cups and dinnerware at home? There are many pottery wheels for sale, but not all of them are the best. This overview of pottery wheels will discuss the myriad of pottery wheels…"
 draft: false

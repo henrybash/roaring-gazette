@@ -2,7 +2,7 @@
 title: "Pros and Cons of the 2021 Summer Olympics"
 author: "Megan T."
 pubDate: 2021-06-16
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/pros-and-cons-of-the-2021-summer-olympics-by-megan-t/fb9f5b_9bfef8e70dd744f0bbe769110cc39b9c.webp"
 excerpt: "With COVID hitting, life has been quite complicated, especially since the 2021 Summer Olympics got delayed. The Summer Olympics is a very popular event that the Greeks created. There have been many sports added over…"
 draft: false

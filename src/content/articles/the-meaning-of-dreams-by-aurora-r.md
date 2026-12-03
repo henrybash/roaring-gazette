@@ -2,7 +2,7 @@
 title: "The Meaning of Dreams"
 author: "Aurora R."
 pubDate: 2020-06-02
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/the-meaning-of-dreams-by-aurora-r/fb9f5b_a3696059a683480e8237662d00f7f3b5.webp"
 excerpt: "Source: National Geographic Kids - May 2019 Did you ever think that there was a meaning behind your dreams? Did you ever think your brain was trying to tell you something? Or that dreams represented your challenges…"
 draft: false

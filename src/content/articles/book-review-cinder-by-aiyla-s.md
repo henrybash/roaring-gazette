@@ -2,7 +2,7 @@
 title: "Book Review: Cinder"
 author: "Aiyla S."
 pubDate: 2021-01-20
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/book-review-cinder-by-aiyla-s/fb9f5b_a3fbe140956d43b5b88ee1f7e1269c2a.webp"
 excerpt: "Marissa Meyer’s Cinder, the first book in the New York Times #1 Bestselling series The Lunar Chronicles, is a riveting and fascinating science fiction novel recounting the fictitious tale of a sixteen-year-old cyborg…"
 draft: false

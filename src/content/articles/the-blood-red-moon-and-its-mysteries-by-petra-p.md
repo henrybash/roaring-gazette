@@ -2,7 +2,7 @@
 title: "The Blood-Red Moon and Its Mysteries"
 author: "Petra P."
 pubDate: 2020-06-09
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/the-blood-red-moon-and-its-mysteries-by-petra-p/fb9f5b_e488b43aac464291865e30514f658bca.webp"
 excerpt: "A blood-red Moon usually occurs during the third phase of a Lunar Eclipse or during a SuperMoon. The blood-red Moon got its name from its blood-red copper color, as well as the few specks seen on the blood-red Moon…"
 draft: false

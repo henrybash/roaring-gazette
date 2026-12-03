@@ -2,7 +2,7 @@
 title: "Our SGA Launches Spirit Week"
 author: "Matthew J."
 pubDate: 2021-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/our-sga-launches-spirit-week-by-matthew-j/fb9f5b_4756480c5b9a4c9d8fe21afd311b402d.webp"
 excerpt: "Spirit Week is next week! Time to show off your school spirit and have fun while doing it. Each day brings a new fun experience. Monday is Pajama Day, isn’t that convenient? Just roll out of bed, get on the bus, and…"
 draft: false

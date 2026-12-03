@@ -2,7 +2,7 @@
 title: "What is Music? Does it Benefit us? How Does it Affect the Brain?"
 author: "Brooke B."
 pubDate: 2022-05-05
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/what-is-music-does-it-benefit-us-how-does-it-affect-the-brain-by-brooke-b/fb9f5b_f8e95a576087417d907746bc8cd99a87.webp"
 excerpt: "Have you ever wondered if music can help our well-being? Before we start, what is music? The definition of music according to Dictionary.com: an art of sound in time that expresses ideas and emotions in significant…"
 draft: false

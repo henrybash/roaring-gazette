@@ -2,7 +2,7 @@
 title: "Meet Our First Female Vice President: Kamala Harris"
 author: "Ani B."
 pubDate: 2021-02-03
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/meet-our-first-female-vice-president-kamala-harris-by-ani-b/fb9f5b_b8b02d336ff041e1b4c0fa8dacede872.webp"
 excerpt: "One hundred years ago, females were treated differently than men--women didn’t have the same right to vote as men. They didn’t have the right to become president, hold office, and so much more. But one hundred years…"
 draft: false

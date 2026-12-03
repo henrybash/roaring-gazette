@@ -2,7 +2,7 @@
 title: "Top 5 Easter Chocolates to Satisfy Your Cravings"
 author: "Megan T."
 pubDate: 2021-04-20
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/top-5-easter-chocolates-to-satisfy-your-cravings-by-megan-t/fb9f5b_fa75c16c710449bb88738aa2ae45350b.webp"
 excerpt: "CAUTION: Reading this may make you hungry and crave the sweet indulgences within this article!\\ There are a variety of holidays that have their own unique twist to them. One of those holidays is Easter. You can NEVER…"
 draft: false

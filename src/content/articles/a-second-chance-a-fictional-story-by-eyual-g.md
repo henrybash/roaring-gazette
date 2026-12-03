@@ -2,7 +2,7 @@
 title: "A Second Chance: A Fictional Story"
 author: "Eyual G."
 pubDate: 2021-02-03
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/a-second-chance-a-fictional-story-by-eyual-g/fb9f5b_f81df844e89c4204a565a05dc1949575.webp"
 excerpt: "Rivas Jackson was walking his dog when he was suddenly struck on the back of his neck. When he finally woke up, he was in the back of a van with a masked man staring at him. His kidnapper wanted ransom from Rivas'…"
 draft: false

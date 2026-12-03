@@ -2,7 +2,7 @@
 title: "Book Review: Scythe"
 author: "Ella M."
 pubDate: 2020-02-06
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/book-review-scythe-by-ella-m/fb9f5b_3b333482ee9b4ed9888e6e24cf4e0b02.webp"
 excerpt: "Need a great book to read? Then grab Scythe, a dystopian fiction novel by Neal Shusterman. In the story, there is no such thing as “death” since humans can live forever due to nanite technology. In order to prevent…"
 draft: false

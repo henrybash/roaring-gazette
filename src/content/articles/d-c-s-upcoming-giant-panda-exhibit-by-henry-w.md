@@ -2,7 +2,7 @@
 title: "D.C.'s Upcoming Giant Panda Exhibit"
 author: "Henry W."
 pubDate: 2024-10-16
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/d-c-s-upcoming-giant-panda-exhibit-by-henry-w/fb9f5b_fc9bf55940e44798887de433316bedd5.webp"
 excerpt: "Giant pandas Bao Li and Qing Bao, from China, were recently shipped to Maryland and touched down about 28 hours ago as of writing this post. Here’s what you need to know. The pandas have come from China, which as you…"
 draft: false

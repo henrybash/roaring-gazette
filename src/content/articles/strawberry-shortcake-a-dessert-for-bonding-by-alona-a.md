@@ -2,7 +2,7 @@
 title: "Strawberry Shortcake: A Dessert For Bonding"
 author: "Alona A."
 pubDate: 2023-02-04
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/strawberry-shortcake-a-dessert-for-bonding-by-alona-a/fb9f5b_d37d0809f9584a3094361d5838ac342e.webp"
 excerpt: "Lots of people know Strawberry Shortcake from the hit tv show, Strawberry Shortcake. I loved watching this TV show when I was little with my older sister, and we would always make up our own little stories. People…"
 draft: false

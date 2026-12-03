@@ -2,7 +2,7 @@
 title: "What is NJHS?"
 author: "Aurora R."
 pubDate: 2020-12-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/what-is-njhs-by-aurora-r/fb9f5b_4fd9cd5a563b4287991a9b0e18a92766.webp"
 excerpt: "The National Junior Honor Society (NJHS) of Julius West recently opened candidate forms to 7th and 8th graders, and the deadline to submit was December 7th. But what is NJHS? What do you do in this society? What are…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Centaury-1: A Science-Fiction Short Story"
 author: "Daniel K."
 pubDate: 2023-11-29
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature", "Creative Writing"]
 coverImage: "/images/articles/centaury-1-a-science-fiction-short-story-by-daniel-k/fb9f5b_5936eda4bd31401a8123d3c69aceaa6f.webp"
 excerpt: "This is a complete narrative and auditive log of the mission throughout its last stretch of the Centaury’s trajectory. The Centaury program is a special engineered rocket program. The journey from our home planet to…"
 draft: false

@@ -2,7 +2,7 @@
 title: "New Club Announcement"
 author: "Kaia U."
 pubDate: 2026-06-12
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/new-club-announcement-by-kaia-u/fb9f5b_a78e4679726249d185fcc2526abe35b9.webp"
 excerpt: "I am honored to announce that a D&D club is coming to Julius West Middle School in the fall of 2026! D&D is a role playing adventure game, also known as an RPG. If you like video games where you are fighting monsters…"
 draft: false

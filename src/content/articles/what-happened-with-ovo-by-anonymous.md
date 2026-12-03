@@ -2,7 +2,7 @@
 title: "What happened with OvO?"
 author: "Anonymous"
 pubDate: 2025-10-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/what-happened-with-ovo-by-anonymous/fb9f5b_6e25bb705b404bf2bde7ede849312062.webp"
 excerpt: "Everyone is familiar with this screen. Ever since it was discovered, almost all 6th graders have been playing it. Named OvO, it is found on the seemingly innocent website “Mortgage Calculator,” which is a real…"
 draft: false

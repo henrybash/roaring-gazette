@@ -2,7 +2,7 @@
 title: "The Grand Accusation: The \"Kidnapping\" of Lord Valen"
 author: "Verona B. with Ms. Vicente"
 pubDate: 2025-05-14
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-grand-accusation-the-kidnapping-of-lord-valen-by-verona-b-with-ms-vicente/fb9f5b_58145e80dc93472f81636acf6e49ac13.webp"
 excerpt: "Newspaper club’s longstanding feud with JW MAC is well-documented. It all began in November, when JW MAC viciously ding-dong ditched us and deposited a witch named Merdith in front of our door. But that wasn’t all…"
 draft: false

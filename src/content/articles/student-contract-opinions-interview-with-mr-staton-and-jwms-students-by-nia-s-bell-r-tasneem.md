@@ -2,7 +2,7 @@
 title: "Student Contract Opinions: Interview with Mr. Staton and JWMS Students"
 author: "Nia S., Bell R., Tasneem K., and Rhys M."
 pubDate: 2025-03-27
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/student-contract-opinions-interview-with-mr-staton-and-jwms-students-by-nia-s-bell-r-tasneem/fb9f5b_fcf7bd98ca34408f9be3d2eb8714dd88.webp"
 excerpt: "JW has implemented a new contract earlier this month. The contract consists of points that students can earn for following ROAR values and showing good performance, although they can lose points from doing the…"
 draft: false

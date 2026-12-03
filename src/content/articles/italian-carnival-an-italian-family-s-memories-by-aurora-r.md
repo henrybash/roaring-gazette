@@ -2,7 +2,7 @@
 title: "Italian Carnival: An Italian Family's Memories"
 author: "Aurora R."
 pubDate: 2022-05-28
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/italian-carnival-an-italian-family-s-memories-by-aurora-r/fb9f5b_a8d56ceb56e345118bd81b53503267bf.webp"
 excerpt: "Italian Carnival--or, as it's known there, Carnevale--is a tradition beloved by Italian families. It's an opportunity to have fun with friends and family while upholding the tradition that started in 1094. It's…"
 draft: false

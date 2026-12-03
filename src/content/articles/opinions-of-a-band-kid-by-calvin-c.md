@@ -2,7 +2,7 @@
 title: "Opinions of a Band Kid"
 author: "Calvin C."
 pubDate: 2024-11-21
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/opinions-of-a-band-kid-by-calvin-c/fb9f5b_d96c5bd24ba245e6894f0e61b6e56f4a.webp"
 excerpt: "Today, I encountered a band kid in the hallway. I proceeded to interview them and shed some light on their experiences: What band are you in? I’m in Band 3. What do you play? The oboe. Why did you choose it? I chose…"
 draft: false

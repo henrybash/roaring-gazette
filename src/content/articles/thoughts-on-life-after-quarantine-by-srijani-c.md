@@ -2,7 +2,7 @@
 title: "Thoughts on Life after Quarantine"
 author: "Srijani C."
 pubDate: 2020-06-02
-category: "JWMS Life"
+category: ["JWMS Life", "Current Events & Pop Culture"]
 coverImage: "/images/articles/thoughts-on-life-after-quarantine-by-srijani-c/fb9f5b_19eec51bc24e41aeb0953a67fa2f57cd.webp"
 excerpt: "Currently, you are reading an article from Julius West’s school newspaper, The Roaring Gazette. Many people I know have begun to read a lot more now that quarantine has started. Perhaps that is the case for you. I am…"
 draft: false

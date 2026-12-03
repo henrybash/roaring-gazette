@@ -2,7 +2,7 @@
 title: "Top 5 Things To Do With Your Dog"
 author: "Petra P."
 pubDate: 2020-05-13
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/top-5-things-to-do-with-your-dog-by-petra-p/fb9f5b_bcfc61959e114f4f9f92ee44013a205d.webp"
 excerpt: "#1 Teach your dog tricks! Dogs naturally love to please their owners, and giving them a treat, praise, or scratch under the ear is just the type of reward they love. Some tricks to make your friends jealous are: paw…"
 draft: false

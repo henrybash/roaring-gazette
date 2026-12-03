@@ -2,7 +2,7 @@
 title: "5 Facts About Antarctica You Probably Didn’t Know"
 author: "Petra P."
 pubDate: 2020-12-22
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/5-facts-about-antarctica-you-probably-didn-t-know-by-petra-p/fb9f5b_bc3664a27bf3433683bb74a0ba02aa23.webp"
 excerpt: "Antarctica: the one continent that scientists are still puzzling so much over. The one continent that never ceases to amaze. But what’s so special about it? What makes it so different, so unique? Antarctica, contrary…"
 draft: false

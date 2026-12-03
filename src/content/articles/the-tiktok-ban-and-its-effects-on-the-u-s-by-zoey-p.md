@@ -2,7 +2,7 @@
 title: "The TikTok Ban and Its Effects on the U.S."
 author: "Zoey P."
 pubDate: 2025-01-21
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-tiktok-ban-and-its-effects-on-the-u-s-by-zoey-p/fb9f5b_85fc6e5c99a84ad081451d24ff6d7c8f.webp"
 excerpt: "TikTok has inspired countless numbers of people to explore the more creative side of life. Through making videos, posting content, and promoting small businesses, TikTok has provided the perfect opportunity to…"
 draft: false

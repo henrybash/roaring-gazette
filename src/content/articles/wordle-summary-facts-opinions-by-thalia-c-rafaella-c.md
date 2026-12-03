@@ -2,7 +2,7 @@
 title: "Wordle: Summary, Facts, & Opinions"
 author: "Thalia C. & Rafaella C."
 pubDate: 2022-03-03
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/wordle-summary-facts-opinions-by-thalia-c-rafaella-c/fb9f5b_e6cad52738ee4c508e05e3d8f5e2f1ed.webp"
 excerpt: "Wordle has been all the rage lately with a varying audience of both young and old, but let’s look further into exactly what it is. Essentially, Wordle is a game where you must guess a five-letter word in six tries or…"
 draft: false

@@ -2,7 +2,7 @@
 title: "An Interview with Mr. Wehr"
 author: "Calvin C."
 pubDate: 2024-11-21
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-mr-wehr-by-calvin-c/fb9f5b_bf80aca2598f44ca8861fe1831f620a0.webp"
 excerpt: "How long have you been at Julius West? 19 years. Do you have beef with Mr. Wheeler and Social Studies? No. I used to joke with a previous World Studies teacher about how math is more important than world studies. Now…"
 draft: false

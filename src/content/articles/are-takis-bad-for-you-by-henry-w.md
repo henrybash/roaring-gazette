@@ -2,7 +2,7 @@
 title: "Are Takis Bad for You?"
 author: "Henry W."
 pubDate: 2025-02-21
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Health & Wellbeing"]
 coverImage: "/images/articles/are-takis-bad-for-you-by-henry-w/fb9f5b_daffe0260d4f431dbc63d293284702da.webp"
 excerpt: "The popular snack, Takis, have been all around school recently, and I’ve decided to dive deeper into them. Takis are enticing with their bright red colors and tortilla-like shape, which are sometimes rolled up to…"
 draft: false

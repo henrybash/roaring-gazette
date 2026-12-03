@@ -2,7 +2,7 @@
 title: "Some People Positively Respond to Quarantine"
 author: "Megan T."
 pubDate: 2020-10-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/some-people-positively-respond-to-quarantine-by-megan-t/fb9f5b_2cc4da7f8d7d4107b80c5a09cbdb98ef.webp"
 excerpt: "We all remember when quarantine started eight months ago and we were sent home from school. We thought we would be back in a couple of weeks. Little did we know this was going to last many months. For many of us…"
 draft: false

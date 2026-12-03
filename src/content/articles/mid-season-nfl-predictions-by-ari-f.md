@@ -2,7 +2,7 @@
 title: "Mid-Season NFL Predictions"
 author: "Ari F."
 pubDate: 2020-11-27
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/mid-season-nfl-predictions-by-ari-f/fb9f5b_778aeca2d6f24ccfb65f223156479d26.webp"
 excerpt: "Already nine weeks into the season, there have been some wild surprises and unexpected turns for the worst for some teams. Big names have already gone down early in the season, and many fantasy football owners are…"
 draft: false

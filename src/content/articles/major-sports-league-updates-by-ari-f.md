@@ -2,7 +2,7 @@
 title: "Major Sports League Updates"
 author: "Ari F."
 pubDate: 2020-06-02
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Sports and Recreation"]
 coverImage: "/images/articles/major-sports-league-updates-by-ari-f/fb9f5b_e5b23acd7bd04491ae7124628a57b58a.webp"
 excerpt: "Since all sports leagues shut down in early March, there has been much anticipation surrounding when they will restart. Sports fans are checking every alert on their phone, hoping it says, ”NBA season starting June…"
 draft: false

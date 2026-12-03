@@ -2,7 +2,7 @@
 title: "Counting"
 author: "7s Book Review by Nuala G."
 pubDate: 2021-06-02
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/counting-by-7s-book-review-by-nuala-g/fb9f5b_0185a0bf87b641bfa42427d5ccb629bb.webp"
 excerpt: "Counting by 7s, written by Holly Goldberg Sloan, is about change, the importance of family, and friendship. It made me laugh, cry, and feel gratitude for the life I have, even in light of the pandemic. Counting by 7s…"
 draft: false

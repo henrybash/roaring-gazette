@@ -2,7 +2,7 @@
 title: "Thoughts on the 2019-2020 School Year"
 author: "Aurora R."
 pubDate: 2020-06-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/thoughts-on-the-2019-2020-school-year-by-aurora-r/fb9f5b_4ed2c0c1f0884e248716293363bbbbfe.webp"
 excerpt: "This has been a hard school year for all of us, but we managed to get through it. Even though we didn’t get to have the in-person experiences, it was still a great year. I interviewed a few willing students and…"
 draft: false

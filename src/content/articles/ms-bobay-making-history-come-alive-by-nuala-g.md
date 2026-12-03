@@ -2,7 +2,7 @@
 title: "Ms. Bobay: Making History Come Alive"
 author: "Nuala G."
 pubDate: 2021-06-02
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/ms-bobay-making-history-come-alive-by-nuala-g/fb9f5b_e5f675be412f4757afbab3c0e0ba2f2a.webp"
 excerpt: "Mrs. Bobay is a 6th-grade history teacher. She has made learning fun and interesting for all of her students. She also loves to grow her students' passion for history through fun and engaging activities. Not being…"
 draft: false

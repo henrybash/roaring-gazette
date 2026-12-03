@@ -2,7 +2,7 @@
 title: "Milunka Savić - Serbia’s Mulan"
 author: "Sofija N."
 pubDate: 2025-05-14
-category: "History"
+category: ["History"]
 coverImage: "/images/articles/milunka-savić-serbia-s-mulan-by-sofija-n/fb9f5b_9718afd6c1d6400f9b7c355ea0bc6ded.webp"
 excerpt: "Many people would have heard of Disney’s Mulan. It’s about a girl in China fighting enemies in her father’s place. Many people might not have heard of Milunka Savić, but she is very famous in her home country of…"
 draft: false

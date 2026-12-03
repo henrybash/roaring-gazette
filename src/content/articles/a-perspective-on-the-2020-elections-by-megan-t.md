@@ -2,7 +2,7 @@
 title: "A Perspective on the Elections"
 author: "Megan T."
 pubDate: 2020-11-03
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/a-perspective-on-the-2020-elections-by-megan-t/fb9f5b_64e7589f336744c89ea4c70f1f226e1c.webp"
 excerpt: "Today is November 3, Election Day! Believe it or not, some people who can vote, don’t. Although not everyone will use their opportunity to vote, there is still a powerful history behind Election Day. There are many…"
 draft: false

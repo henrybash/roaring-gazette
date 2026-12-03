@@ -2,7 +2,7 @@
 title: "Movie Review: WW84"
 author: "Keira T."
 pubDate: 2021-01-20
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/movie-review-ww84-by-keira-t/fb9f5b_2e46ab27fae74595a2fb4643b703a1c3.webp"
 excerpt: "As the second movie following a wonderful character, Wonder Woman 1984 is an astonishing film. Released on Christmas Day, this movie has such twisting scenes that will stun you for ages. The theme portrayed…"
 draft: false

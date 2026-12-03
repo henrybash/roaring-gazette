@@ -2,7 +2,7 @@
 title: "Teenage girls found 750 miles away from home to meet k-pop group BTS"
 author: "Simone F."
 pubDate: 2023-02-05
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/teenage-girls-found-750-miles-away-from-home-to-meet-k-pop-group-bts-by-simone-f/fb9f5b_f013295b00064213a0f9bd6cc8ebfc5c.webp"
 excerpt: "How far would you go to meet your idol? South Korean police stated that two teenage girls, reported missing in Pakistan on January 11, have been found more than 750 miles from home after attempting to travel to South…"
 draft: false

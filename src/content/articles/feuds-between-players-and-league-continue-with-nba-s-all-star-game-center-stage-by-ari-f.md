@@ -2,7 +2,7 @@
 title: "Feuds Between Players and League Continue With NBA’s All-Star Game Center Stage"
 author: "Ari F."
 pubDate: 2021-02-27
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Sports and Recreation"]
 coverImage: "/images/articles/feuds-between-players-and-league-continue-with-nba-s-all-star-game-center-stage-by-ari-f/fb9f5b_d31cfb86ef4d498e94819a35a65c5ac0.webp"
 excerpt: "Money runs everything, and that is the lesson NBA players have to understand. After a successful NBA playoffs in the Disney Bubble last summer, this season hasn’t gone as well. There have been many COVID-19 outbreaks…"
 draft: false

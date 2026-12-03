@@ -2,7 +2,7 @@
 title: "Top 3 PC Games to Play"
 author: "Brice Y."
 pubDate: 2020-12-13
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/top-3-pc-games-to-play-by-brice-y/fb9f5b_dbeda36d02e645ccaaaf4fc3043ede1c.webp"
 excerpt: "Lately, the release of the Xbox Series X and PlayStation 5 has gotten all the attention. Wondering what other options are out there for those of us who don't have the latest gaming console? While some of these games…"
 draft: false

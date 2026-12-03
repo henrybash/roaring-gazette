@@ -2,7 +2,7 @@
 title: "Benefits of Gaming & How to Make Successful Content"
 author: "Brice Y."
 pubDate: 2021-01-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/benefits-of-gaming-how-to-make-successful-content-by-brice-y/fb9f5b_b343bf62204f4d7c8a8b01caf1b2fda0.webp"
 excerpt: "Ever wondered how you could make money from playing video games? While some grown-ups might say that video games are useless and they’ll never get you anywhere in life. I am here to say otherwise. There are many…"
 draft: false

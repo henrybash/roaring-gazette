@@ -2,7 +2,7 @@
 title: "How to Maintain Good Grades during Second Semester"
 author: "Megan T."
 pubDate: 2021-02-03
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/how-to-maintain-good-grades-during-second-semester-by-megan-t/fb9f5b_ca39ad9bc9db48dfade6956cc60c208a.webp"
 excerpt: "The 2020-2021 school year has been very stressful because we've had to deal with distance learning. Most students at home are either extremely panicked or relaxed, depending on how tough online school is for them.…"
 draft: false

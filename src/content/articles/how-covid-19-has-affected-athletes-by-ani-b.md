@@ -2,7 +2,7 @@
 title: "How Covid-19 Has Affected Athletes"
 author: "Ani B."
 pubDate: 2020-11-02
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/how-covid-19-has-affected-athletes-by-ani-b/fb9f5b_4a769daece99489a857c97d34f1c38a7.webp"
 excerpt: "Imagine being an athlete during this pandemic. How would you feel? A professional British soccer team called Liverpool won the Premier League trophy (Premier League is the top level of the English football league…"
 draft: false

@@ -2,7 +2,7 @@
 title: "A Guide to Among Us"
 author: "Aurora R."
 pubDate: 2020-12-23
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/a-guide-to-among-us-by-aurora-r/fb9f5b_a6f2fc4bf14449efabd542d052821ded.webp"
 excerpt: "Many people know about the newly popular game Among Us, a fun online multiplayer game, but for newcomers, here’s a guide and review to Among Us—just don’t forget to look out for any sus behavior. Among Us, as I…"
 draft: false

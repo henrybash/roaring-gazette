@@ -2,7 +2,7 @@
 title: "Interview with Ms. Robinson: Her (Strong) Opinions on Soup, and Other Things"
 author: "Sofija N. and Mila B."
 pubDate: 2024-10-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/interview-with-ms-robinson-her-strong-opinions-on-soup-and-other-things-by-sofija-n-and-mila/fb9f5b_08bd4f83e80e4e4d92c3128c21e108c4.webp"
 excerpt: "Where did you go to college? “I went to Spelman College.” Where did you work before? “I worked at Hallie Wells Middle School.” Why did you decide to become a teacher? “I found something when I was in 4th grade that…"
 draft: false

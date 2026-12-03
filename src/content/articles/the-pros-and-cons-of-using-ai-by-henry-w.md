@@ -2,7 +2,7 @@
 title: "The Pros and Cons of Using AI"
 author: "Henry W."
 pubDate: 2024-12-05
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/the-pros-and-cons-of-using-ai-by-henry-w/fb9f5b_69583b5d979b499d9c60f2fae94026ac.webp"
 excerpt: "AI, or Artificial Intelligence, is a relatively new way of doing things like writing and revising documents, revising or creating code, and generating images. There are obviously a million different ways you can use…"
 draft: false

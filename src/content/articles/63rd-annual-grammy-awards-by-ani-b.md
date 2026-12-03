@@ -2,7 +2,7 @@
 title: "63rd Annual Grammy Awards"
 author: "Ani B."
 pubDate: 2021-03-24
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/63rd-annual-grammy-awards-by-ani-b/fb9f5b_a0e0a0843b1f4ae0877361e2c61dd031.webp"
 excerpt: "2020 has been quite the year. Many tragic things have happened, and the COVID-19 pandemic has impacted so many careers, such as the entertainment and music industries. Artists have struggled to record songs and…"
 draft: false

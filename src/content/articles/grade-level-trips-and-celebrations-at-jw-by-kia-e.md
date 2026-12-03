@@ -2,7 +2,7 @@
 title: "Grade Level Trips and Celebrations at JW"
 author: "Kia E."
 pubDate: 2026-05-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/grade-level-trips-and-celebrations-at-jw-by-kia-e/fb9f5b_c3e3a71e45724be6ba23855c345d105f.webp"
 excerpt: "The 6th grade celebration is a day of many station rotations for students to have fun with many activities to do at each one! This event will take place on June 3rd (Wednesday) at Julius West for the whole day. Each…"
 draft: false

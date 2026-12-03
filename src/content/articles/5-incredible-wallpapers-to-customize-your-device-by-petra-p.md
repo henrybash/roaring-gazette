@@ -2,7 +2,7 @@
 title: "5 Incredible Wallpapers to Customize your Device"
 author: "Petra P."
 pubDate: 2021-02-24
-category: "Art & Music"
+category: ["Art & Music", "Science, Technology, & Nature"]
 coverImage: "/images/articles/5-incredible-wallpapers-to-customize-your-device-by-petra-p/fb9f5b_922c364db0bf4d6398b482bef0bfd7df.webp"
 excerpt: "Even before the pandemic began, we used our devices all the time. It’s been a while since most of us have changed our wallpapers or desktop backgrounds, so why not mix it up a little? Image Source I’ve created a few…"
 draft: false

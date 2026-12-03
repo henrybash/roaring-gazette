@@ -2,7 +2,7 @@
 title: "Brynn's Weekly View: Take 1"
 author: "JWMS Newspaper Club"
 pubDate: 2022-03-10
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/brynn-s-weekly-view-take-1/11062b_6a09c86d3a3840748e45c0a87f1d5de3.webp"
 excerpt: "Hey JW, this is Brynn’s Weekly View! Mr. Edwards’ classroom continues to be a hideout for lost souls looking for candy and a place to eat. While some seek refuge from the cafeteria, others hide in the halls, waiting…"
 draft: false

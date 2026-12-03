@@ -2,7 +2,7 @@
 title: "Top 80’s Bands"
 author: "Brynn J."
 pubDate: 2022-02-10
-category: "Art & Music"
+category: ["Art & Music"]
 coverImage: "/images/articles/top-80-s-bands-by-brynn-johnson/fb9f5b_86fc3b254e58483c87fb63d7b9435583.webp"
 excerpt: "The 80’s gave us technological breakthroughs like walkmans and gameboys along with progressive TV shows and video games, but possibly one of the greatest inventions of the decade was music. The 70’s were filled with…"
 draft: false

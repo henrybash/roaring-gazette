@@ -2,7 +2,7 @@
 title: "The Pinnida: A Fictional Story"
 author: "Aiyla S. & Keira T."
 pubDate: 2021-06-02
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/the-pinnida-a-fictional-story-by-aiyla-s-keira-t/fb9f5b_7c257e70d67348df9ea4b3c36c5f535d.webp"
 excerpt: "Amy called for Natalie, astounded by the sight before her. It was---it was--- Actually, she didn’t know. The top of it was a meaty bird with thick, coffee-colored plumage, but from the waist down, it grew lean and…"
 draft: false

@@ -2,7 +2,7 @@
 title: "A Different Night of Firsts for Baylor and Gonzaga"
 author: "Ari F."
 pubDate: 2021-04-15
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/a-different-night-of-firsts-for-baylor-and-gonzaga-by-ari-f/fb9f5b_7f83d650df974cd2a6d790b15a65ab52.webp"
 excerpt: "This March Madness was worth the wait for many basketball fans. After a one-year hiatus, March Madness returned in an exciting fashion. Top teams were upset early in the tournament, and there were some incredible…"
 draft: false

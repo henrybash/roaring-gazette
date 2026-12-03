@@ -2,7 +2,7 @@
 title: "MOCO Pride Meeting"
 author: "Zoey P."
 pubDate: 2024-11-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/moco-pride-meeting-by-zoey-p/fb9f5b_af22e33618e84b2faba3954df01d82cd.webp"
 excerpt: "During the afternoon of October 18, our school hosted one of many MOCO Pride Craft Events. Among the people in attendance were our awesome GSA (Genders and Sexualities Alliance) sponsors, Ms. Vicente & Mr. Dechter as…"
 draft: false

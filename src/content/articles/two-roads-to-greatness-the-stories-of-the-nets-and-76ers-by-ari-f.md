@@ -2,7 +2,7 @@
 title: "Two Roads to Greatness: The Stories of the Nets and 76ers"
 author: "Ari F."
 pubDate: 2021-06-17
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/two-roads-to-greatness-the-stories-of-the-nets-and-76ers-by-ari-f/fb9f5b_854a4b0d9bb148f0a3900609858b40cf.webp"
 excerpt: "The long journey to be at the top of the league again has ended for the Nets and 76ers. After years of being at the bottom, being made fun of, and never making the playoffs, the Nets and 76ers were the two best teams…"
 draft: false

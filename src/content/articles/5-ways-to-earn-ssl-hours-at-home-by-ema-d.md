@@ -2,7 +2,7 @@
 title: "5 Ways to Earn SSL Hours At Home"
 author: "Ema D."
 pubDate: 2021-01-21
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/5-ways-to-earn-ssl-hours-at-home-by-ema-d/fb9f5b_d72f506649cc4b0aae542a4f7515c841.webp"
 excerpt: "Did you know that you can still earn Student Service Learning (SSL) hours even while being stuck at home? Being in a pandemic is no excuse to not perform some easy community service actions! Here are 5 things you can…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Gamers Unplugged"
 author: "Robby C."
 pubDate: 2026-02-18
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/gamers-unplugged-by-robby-c/fb9f5b_6c17afc0000345b59935306f8886e0a3.webp"
 excerpt: "We play board games, like Monopoly, Catan, Bannanagrams, Connect 4, Clue, Jenga, Scrabble, and more. Do you like the club? I really like the club, it's really fun, a good way to have fun without screens. The people…"
 draft: false

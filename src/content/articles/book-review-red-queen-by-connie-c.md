@@ -2,7 +2,7 @@
 title: "Book Review: Red Queen"
 author: "Connie C."
 pubDate: 2022-03-18
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/book-review-red-queen-by-connie-c/fb9f5b_2ba6dcc4f6ab4c36a0385d03b26d7d33.webp"
 excerpt: "Are you looking for a book to read that has romance, suspense, and huge plot twists? Then you should consider reading Red Queen. Red Queen is a book that has all of those factors, and more. There are five books to…"
 draft: false

@@ -2,7 +2,7 @@
 title: "SGA’s Hopes and Plans for the School Year"
 author: "Aurora R."
 pubDate: 2020-11-27
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/sga-s-hopes-and-plans-for-the-school-year-by-aurora-r/fb9f5b_40927af7e33840a9bcfa7bdf0c81bed5.webp"
 excerpt: "The Student Government Association (SGA) Elections presented a number of impressive candidates, making it a tough decision to know how to vote. Now that the Jaguars have voiced their opinions for our new president…"
 draft: false

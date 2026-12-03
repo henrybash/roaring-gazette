@@ -2,7 +2,7 @@
 title: "Encanto - The New Disney Soundtrack"
 author: "Matan R."
 pubDate: 2022-02-17
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/encanto-the-new-disney-soundtrack-by-matan-r/fb9f5b_d449e29b5cec4c30a070f755f27629b0.webp"
 excerpt: "Encanto was a fantastic movie made by Disney. It is now streaming on Disney+, and it has become very well known for its music. The basic plot is that the main character, Mirabel Madrigal, has a magical family. Their…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Old Memories"
 author: "Daniel K."
 pubDate: 2024-03-13
-category: "Creative Writing"
+category: ["Creative Writing"]
 excerpt: "Old Memories ‘A Not So Sort of Dark Poem’ By Daniel K. Peaceful days make everyone at ease and comforted. Comfort makes people full of bliss and happiness. Except, for Mrs. ‘Old Windrole. An old-aged pensioner…"
 draft: false
 ---

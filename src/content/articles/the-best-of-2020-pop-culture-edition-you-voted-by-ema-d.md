@@ -2,7 +2,7 @@
 title: "The Best of 2020: Pop Culture Edition (You Voted!)"
 author: "Ema D."
 pubDate: 2021-02-26
-category: "JWMS Life"
+category: ["JWMS Life", "Current Events & Pop Culture"]
 coverImage: "/images/articles/the-best-of-2020-pop-culture-edition-you-voted-by-ema-d/fb9f5b_dac5bfa791ae4ae3b53cf90a26661a10.webp"
 excerpt: "2020 was quite the year. Many devastating and horrible events took place, yet we survived! Since there are countless unfortunate stories people can talk about, why not find a silver lining and focus on a few…"
 draft: false

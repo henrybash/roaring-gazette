@@ -2,7 +2,7 @@
 title: "A Hunger Games Prequel? Here's What to Expect"
 author: "Ella M."
 pubDate: 2020-05-13
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Reviews"]
 coverImage: "/images/articles/a-hunger-games-prequel-here-s-what-to-expect-by-ella-m/fb9f5b_41fe6e26aded4223af139e67133ebbbf.webp"
 excerpt: "The beloved author Suzanne Collins is releasing a prequel to her famous trilogy called The Ballad of Songbirds and Snakes. While we don't know much about the new book besides the short excerpt she’s released, the…"
 draft: false

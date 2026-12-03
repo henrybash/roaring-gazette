@@ -2,7 +2,7 @@
 title: "Brynn’s Weekly View: Take 2"
 author: "JWMS Newspaper Club"
 pubDate: 2022-05-26
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/brynn-s-weekly-view-take-2/fb9f5b_a835b524b26c44c39838d46af123297c.webp"
 excerpt: "Hey JW, this is Brynn’s Weekly View! Skydiving Salamanders Have you ever seen a flying squirrel? Well, now you can think lizard too. Salamanders living in Redwoods, the world’s tallest trees, have adapted to the over…"
 draft: false

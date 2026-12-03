@@ -2,7 +2,7 @@
 title: "Australian Bushfires"
 author: "Raha M."
 pubDate: 2020-02-20
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/australian-bushfires-by-raha-m/fb9f5b_07ba5c6699c4458aa0019054141bc28d.webp"
 excerpt: "This year, the Australian bushfires have ravaged through central Australia, destroying homes and killing humans and animals alike. So what’s causing these fires? Australia is known for having hot and dry summers…"
 draft: false

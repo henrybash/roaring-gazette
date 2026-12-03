@@ -2,7 +2,7 @@
 title: "Upcoming Fall Fest: October 15th"
 author: "Kezia M., Evan M., and Bailey M."
 pubDate: 2025-10-10
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/upcoming-fall-fest-october-15th-by-kezia-m-evan-m-and-bailey-m/fb9f5b_e55e60f5aebf449f9badca7d45773fd7.webp"
 excerpt: "The fall festival is a community event hosted at Julius West Middle School to celebrate the beginning of fall. What are some of the activities available at the fall fest? There are many options at the Fall Fest.…"
 draft: false

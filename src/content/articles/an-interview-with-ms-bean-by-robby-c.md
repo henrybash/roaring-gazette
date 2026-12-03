@@ -2,7 +2,7 @@
 title: "An Interview with Ms. Bean"
 author: "Robby C."
 pubDate: 2025-10-22
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-ms-bean-by-robby-c/fb9f5b_c9e59211b790471b97be3dd2c45be551.webp"
 excerpt: "What college did you go to? What did you major in? I went to college at University of Maryland, and my primary major was mathematics, and my second major was in secondary mathematics education. I went to graduate…"
 draft: false

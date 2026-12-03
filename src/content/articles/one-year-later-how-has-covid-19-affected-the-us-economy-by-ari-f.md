@@ -2,7 +2,7 @@
 title: "One Year Later, How Has Covid-19 Affected the US Economy?"
 author: "Ari F."
 pubDate: 2021-06-02
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/one-year-later-how-has-covid-19-affected-the-us-economy-by-ari-f/fb9f5b_d60d0e66397a4d2da08ddc837980bb53.webp"
 excerpt: "The United States economy consists of many aspects: the stock market, different businesses, consumer spending, the unemployment rate and many other components, and each has been affected by COVID-19. The stock market…"
 draft: false

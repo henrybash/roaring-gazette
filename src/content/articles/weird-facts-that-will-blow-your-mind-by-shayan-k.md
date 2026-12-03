@@ -2,7 +2,7 @@
 title: "Weird facts that will blow your mind! by: Shayan K."
 author: "JWMS Newspaper Club"
 pubDate: 2022-03-10
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/weird-facts-that-will-blow-your-mind-by-shayan-k/fb9f5b_900b718b8c0c433daefe8c63876e070d.webp"
 excerpt: "In this article, you will find facts that you probably didn't know, but they will certainly blow your mind. I hope this topic interests you like it did me. Count how many facts you didn't know and how many surprised…"
 draft: false

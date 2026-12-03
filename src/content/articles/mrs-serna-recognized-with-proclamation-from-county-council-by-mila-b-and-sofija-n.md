@@ -2,7 +2,7 @@
 title: "Mrs. Serna Recognized with Proclamation from County Council"
 author: "Mila B. and Sofija N."
 pubDate: 2024-12-19
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/mrs-serna-recognized-with-proclamation-from-county-council-by-mila-b-and-sofija-n/fb9f5b_117ad25f5bdb43e2ba1ebe453d008534.webp"
 excerpt: "On December 3rd, Mrs Serna earned a Proclamation by the City Council awarding her for her commitment to Outdoor Environmental Education (aka OEE). At the OEE chaperone appreciation night, Mrs. Serna was surprised to…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Halloween with a Twist"
 author: "Brooke B."
 pubDate: 2020-10-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/halloween-with-a-twist-by-brooke-b/fb9f5b_2a01627822164133bab27147afd976bc.webp"
 excerpt: "Halloween is a fun holiday for all ages, the day where we get to dress up and go from door to door asking for candy. Then we count and trade candy with our friends and family. One Reese's for two Hershey Kisses, two…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Drama Club Prepares to Take the Zoom Stage: A Behind-the-Scenes Interview"
 author: "Petra P."
 pubDate: 2021-03-26
-category: "JWMS Life"
+category: ["JWMS Life", "Art & Music"]
 coverImage: "/images/articles/drama-club-prepares-to-take-the-zoom-stage-a-behind-the-scenes-interview-by-petra-p/fb9f5b_dc5f4356e0f645e4ae55a80c3f14fad8.webp"
 excerpt: "This year’s drama club play“Virtually Ever After” is going to be performed in an entirely new and innovative way--virtually. This will surely be a challenge, but nothing that the JW community can’t overcome! I…"
 draft: false

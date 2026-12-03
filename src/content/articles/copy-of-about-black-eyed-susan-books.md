@@ -2,7 +2,7 @@
 title: "About Black-Eyed Susan Books"
 author: "Shoshana P."
 pubDate: 2019-11-21
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/copy-of-about-black-eyed-susan-books/fb9f5b_66608293737b43c5854cda5f11941a50.webp"
 excerpt: "The Black Eyed Susan Book Award is a children’s book award in Maryland. Named after the state flower of Maryland, ten books are nominated in each category. Julius West has multiple copies of all ten of the nominees…"
 draft: false

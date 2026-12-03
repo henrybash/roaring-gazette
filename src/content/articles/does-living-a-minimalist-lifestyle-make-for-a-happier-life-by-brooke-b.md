@@ -2,7 +2,7 @@
 title: "Does Living a Minimalist Lifestyle Make for a Happier Life?"
 author: "Brooke B."
 pubDate: 2021-01-27
-category: "Advice & How-To"
+category: ["Advice & How-To", "Health & Wellbeing"]
 coverImage: "/images/articles/does-living-a-minimalist-lifestyle-make-for-a-happier-life-by-brooke-b/fb9f5b_8b793e64c4ea443ebf228b2580e3b59b.webp"
 excerpt: "Minimalists are individuals who only live with the things they need and don't worry about all the extra things people might want. This world is full of products and gadgets that may bring “joy” to life; however…"
 draft: false

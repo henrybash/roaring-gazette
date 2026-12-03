@@ -2,7 +2,7 @@
 title: "Shattered: A Fictional Story"
 author: "Taiwo B. & Matthew J."
 pubDate: 2022-04-08
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/shattered-a-fictional-story-by-taiwo-b-matthew-j/fb9f5b_7ac3235fa8e445f48f9bfb59d195d2a7.webp"
 excerpt: "Two worlds, one ancient and one new, are separated by a single mirror. One named Athens and the other named Lucios. One carrying the secrets of mankind, the other carrying the secrets of destruction. Athenia rules…"
 draft: false

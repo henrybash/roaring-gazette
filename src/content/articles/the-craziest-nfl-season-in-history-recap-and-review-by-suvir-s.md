@@ -2,7 +2,7 @@
 title: "The Craziest NFL Season in History: Recap and Review"
 author: "Suvir S."
 pubDate: 2023-01-12
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/the-craziest-nfl-season-in-history-recap-and-review-by-suvir-s/fb9f5b_b8ddb222119946d2a181844088a28e97.webp"
 excerpt: "As the NFL postseason begins and the NFL regular season wraps up, many teams have had surprising seasons. Whether they came as a positive or a negative, so many have defied expectations. Image Source Philadelphia…"
 draft: false

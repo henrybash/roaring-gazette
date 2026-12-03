@@ -2,7 +2,7 @@
 title: "I Took a “Trip” to the Farm"
 author: "Nuala G."
 pubDate: 2021-04-07
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing", "Food & Recipes"]
 coverImage: "/images/articles/i-took-a-trip-to-the-farm-by-nuala-g/fb9f5b_3bd4c49f5d6145c4822caaded5082d3f.webp"
 excerpt: "Last summer and fall, I volunteered most Thursdays at my friend Maya’s dad’s CSA pickup in the College Gardens neighborhood in Rockville. He owns The Farm at Our House with Maya’s mom. Have you ever heard of a CSA?…"
 draft: false

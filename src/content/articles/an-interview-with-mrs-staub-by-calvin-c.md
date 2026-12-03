@@ -2,7 +2,7 @@
 title: "An Interview with Mrs. Staub"
 author: "Calvin C."
 pubDate: 2024-10-31
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-mrs-staub-by-calvin-c/fb9f5b_3d1ac01230bd48c49c55b12d7b96077d.webp"
 excerpt: "56. Old enough to be stubborn. Why did you become an educator? I just couldn’t imagine doing anything else. Where did you go to college/university? Towson University; I graduated in May of 1981. How long have you…"
 draft: false

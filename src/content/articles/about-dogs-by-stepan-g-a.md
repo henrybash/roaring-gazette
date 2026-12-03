@@ -2,7 +2,7 @@
 title: "About Dogs"
 author: "Stepan G.A."
 pubDate: 2025-01-22
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/about-dogs-by-stepan-g-a/fb9f5b_8a48d47e049848db8c57baffa8f45718.webp"
 excerpt: "Modern dogs belong to the species Canis Lupus Familiaris. They are part of the Canid family, a group that includes foxes, wolves, and jackals. Dogs have been evolving for thousands of years from their wolf ancestors.…"
 draft: false

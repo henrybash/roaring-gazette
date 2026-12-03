@@ -2,7 +2,7 @@
 title: "Stranger Things Season 4 Countdown"
 author: "Connie C."
 pubDate: 2022-05-26
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/stranger-things-season-4-countdown-by-connie-c/fb9f5b_c89b0b3e4ae447768ab1f47072956787.webp"
 excerpt: "By now, you have probably heard of the hit series, Stranger Things, at least once. In 2019, Stranger Things Season 3 came out, and it made the series a lot more well-known. Ever since then, people have been counting…"
 draft: false

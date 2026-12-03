@@ -2,7 +2,7 @@
 title: "Four Day School Week Petitions in Great Britain"
 author: "Stepan G."
 pubDate: 2025-02-27
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/four-day-school-week-petitions-in-great-britain-by-stepan-g/fb9f5b_69c9bc2baa814b1aa8b9cb5ffdf3565c.webp"
 excerpt: "More than 200 companies in the United Kingdom have administered a four-day work week, from Monday through Thursday, fully paid. Along with that, a few private schools in London have also been experimenting with the…"
 draft: false

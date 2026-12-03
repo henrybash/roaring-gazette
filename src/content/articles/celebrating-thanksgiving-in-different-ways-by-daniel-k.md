@@ -2,7 +2,7 @@
 title: "Celebrating Thanksgiving in Different Ways"
 author: "Daniel K."
 pubDate: 2021-12-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/celebrating-thanksgiving-in-different-ways-by-daniel-k/fb9f5b_483b59e226ba4ac488d86b7420788140.webp"
 excerpt: "You might know Thanksgiving as celebrating by eating a feast or visiting friends and family, but there’s another meaning to it. Thanksgiving is about giving thanks for people, being grateful for what you have, and…"
 draft: false

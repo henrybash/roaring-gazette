@@ -2,7 +2,7 @@
 title: "Should We Go Back To In-Person Learning?"
 author: "Aurora R. & Petra P."
 pubDate: 2021-02-10
-category: "JWMS Life"
+category: ["JWMS Life", "Current Events & Pop Culture"]
 coverImage: "/images/articles/should-we-go-back-to-in-person-learning-by-aurora-r-petra-p/fb9f5b_f95b2bf015174240b53203dda33868b2.webp"
 excerpt: "The COVID-19 pandemic has been going on for over a year now, and we’ve been in quarantine for almost as long. We haven’t been able to see our friends and family because of this pandemic—for our safety of course. So…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Has the New G.O.A.T. Arrived?"
 author: "Luka M.W."
 pubDate: 2023-02-23
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/has-the-new-g-o-a-t-arrived-by-luka-m-w/fb9f5b_4766ace8ba30468fb5c2260bb12a9e1c.webp"
 excerpt: "Do you watch sports? Basketball perhaps? Whether you watch it or not, you should know that Lebron James has broken a record that was once thought to be unbreakable and inconceivable. According to PBS NewsHour, “With…"
 draft: false

@@ -2,7 +2,7 @@
 title: "The Debate About Advisory"
 author: "Ilana M."
 pubDate: 2024-01-03
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-debate-about-advisory-by-ilana-m/fb9f5b_f0a914da27404ac98a9791e4ec10e45b.webp"
 excerpt: "Many students have made it clear that they don’t like advisory, and Julius West has done work to change it over the years, but students are still upset. In the 2021-2022 school year, advisory was called JAG and was a…"
 draft: false

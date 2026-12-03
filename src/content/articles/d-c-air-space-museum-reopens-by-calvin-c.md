@@ -2,7 +2,7 @@
 title: "D.C. Air & Space Museum Reopens"
 author: "Calvin C."
 pubDate: 2022-11-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/d-c-air-space-museum-reopens-by-calvin-c/fb9f5b_f96e3c6ec5554a0d9350186cd36279ba.webp"
 excerpt: "After a long four years, on October 14, the National Air and Space Museum finally opened, to the relief of all the airplane and space geeks in our school (and everywhere). To be fair, you don’t have to be an air or…"
 draft: false

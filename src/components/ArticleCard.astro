@@ -9,14 +9,15 @@ interface Props {
   size?: 'lg' | 'md' | 'sm';
 }
 const { article, size = 'md' } = Astro.props;
-const { title, author, pubDate, category, coverImage, excerpt } = article.data;
-const searchText = `${title} ${author} ${category} ${excerpt}`.toLowerCase();
+const { title, author, pubDate, category: categories, coverImage, excerpt } = article.data;
+const category = categories[0]!;
+const searchText = `${title} ${author} ${categories.join(' ')} ${excerpt}`.toLowerCase();
 ---
 
 <article
   class="group flex flex-col"
   data-article-card
-  data-category={category}
+  data-category={categories.join('|')}
   data-search={searchText}
 >
   {coverImage && (

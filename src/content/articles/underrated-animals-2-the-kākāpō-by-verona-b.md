@@ -2,7 +2,7 @@
 title: "Underrated Animals 2: the Kākāpō"
 author: "Verona. B."
 pubDate: 2025-05-14
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/underrated-animals-2-the-kākāpō-by-verona-b/fb9f5b_a77f275680cb422595ac2e4138259b62.webp"
 excerpt: "What if a parrot and an owl had a kid? But- what if it couldn’t fly? And what if it was green?! This article isn’t about a language learning mascot... It's about: The Kākāpō! (What… is it?) Green, flightless…"
 draft: false

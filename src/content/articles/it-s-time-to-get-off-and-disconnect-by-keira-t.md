@@ -2,7 +2,7 @@
 title: "It’s Time to Get Off And Disconnect!"
 author: "Keira T."
 pubDate: 2020-12-13
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/it-s-time-to-get-off-and-disconnect-by-keira-t/fb9f5b_bea767d8e92d4f06af9b30f089fab958.webp"
 excerpt: "School is virtual. Talking with friends and family is virtual. Clubs are virtual. Everything is virtual because of the pandemic! However, with all that screen time, one thing you need to remember is the importance of…"
 draft: false

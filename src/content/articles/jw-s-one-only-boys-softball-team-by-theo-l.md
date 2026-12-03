@@ -2,7 +2,7 @@
 title: "JW's One & Only Boys' Softball Team"
 author: "Theo L."
 pubDate: 2021-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/jw-s-one-only-boys-softball-team-by-theo-l/fb9f5b_2e1675d872784239aa60948b797e98f5.webp"
 excerpt: "The boys' softball season was a shocker. At tryouts, the boys didn’t even have enough players to field a team, but they powered through and were able to fill all the positions. The roster consisted of William B.…"
 draft: false

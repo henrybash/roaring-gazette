@@ -2,7 +2,7 @@
 title: "Slang Words Around the Globe"
 author: "Zoey P."
 pubDate: 2024-12-19
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/slang-words-around-the-globe-by-zoey-p/fb9f5b_bdebc4f68251466ca1ba1a7f9ad40690.webp"
 excerpt: "Slang words in the United States have become increasingly popular throughout the past few decades. What are some of the major differences between our words and other global slang words? Slang is a type of language…"
 draft: false

@@ -8,7 +8,11 @@ const articles = defineCollection({
     title: z.string(),
     author: z.string().default('JWMS Newspaper Club'),
     pubDate: z.coerce.date(),
-    category: z.enum(CATEGORIES),
+    // One or more categories; the first is the main one shown on cards.
+    // A single string (older files) is accepted and turned into a one-item list.
+    category: z
+      .union([z.enum(CATEGORIES), z.array(z.enum(CATEGORIES)).min(1)])
+      .transform((v) => (Array.isArray(v) ? [...new Set(v)] : [v])),
     coverImage: z.string().optional(),
     excerpt: z.string().default(''),
     draft: z.boolean().default(false),

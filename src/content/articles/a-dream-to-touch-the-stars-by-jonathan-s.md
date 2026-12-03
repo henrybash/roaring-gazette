@@ -2,7 +2,7 @@
 title: "A Dream to Touch the Stars"
 author: "Jonathan S."
 pubDate: 2023-05-25
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/a-dream-to-touch-the-stars-by-jonathan-s/fb9f5b_7d0434eabb5c412e9b183b010fca6753.webp"
 excerpt: "Have you ever wished for a lightspeed engine like in Star Wars or Star Trek, where you can travel to any part of the universe in a matter of minutes, but assumed that it was too advanced? Well, this invention might…"
 draft: false

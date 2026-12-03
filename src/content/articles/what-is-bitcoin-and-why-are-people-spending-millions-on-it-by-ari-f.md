@@ -2,7 +2,7 @@
 title: "What Is Bitcoin and Why Are People Spending Millions On It"
 author: "Ari F."
 pubDate: 2021-04-14
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/what-is-bitcoin-and-why-are-people-spending-millions-on-it-by-ari-f/fb9f5b_b5d78141adb5419daf4219ade6ff8df8.webp"
 excerpt: "Bitcoin is growing rapidly around the world, billionaires are buying it, selling it, mining it, and many people are wondering why. Bitcoin is a cryptocurrency, a digital coin that can be used to buy something or…"
 draft: false

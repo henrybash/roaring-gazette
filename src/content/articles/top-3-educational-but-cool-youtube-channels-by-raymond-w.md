@@ -2,7 +2,7 @@
 title: "Top 3 Educational But Cool YouTube Channels"
 author: "Raymond W."
 pubDate: 2023-02-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/top-3-educational-but-cool-youtube-channels-by-raymond-w/fb9f5b_a715968742224cbe93984da7af88741c.webp"
 excerpt: "Many people think YouTube is a place for nothing but low quality entertainment. However, if you look carefully, you can find very intriguing YouTube channels that can teach you about many topics. Some of them can…"
 draft: false

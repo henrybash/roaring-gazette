@@ -2,7 +2,7 @@
 title: "The Country Series: Nepal"
 author: "Mila B."
 pubDate: 2025-02-07
-category: "The Country Series"
+category: ["The Country Series"]
 coverImage: "/images/articles/the-country-series-nepal-by-mila-b/fb9f5b_d0d9de26de764ac9b93d12aaccf75a54.webp"
 excerpt: "Nepal is a country in South Asia, sharing territorial boundaries with India and China. Nepal almost touches a part of Bhutan and Bangladesh. Nepal’s religion is mostly focused on Buddhism but some people in Nepal may…"
 draft: false

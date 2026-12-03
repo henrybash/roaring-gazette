@@ -2,7 +2,7 @@
 title: "Top 5 Throwback Movies You Should Watch With Your Family And Friends"
 author: "Ani B."
 pubDate: 2021-05-19
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/top-5-throwback-movies-you-should-watch-with-your-family-and-friends-by-ani-b/fb9f5b_5c12f1c8f2c242ddb547b5b5dbceb647.webp"
 excerpt: "Quarantine allowed us to spend so much free time in our homes getting cozy and watching TV. The entertainment industry has changed so much throughout the years. Now there is more advanced technology that makes…"
 draft: false

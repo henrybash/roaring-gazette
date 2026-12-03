@@ -2,7 +2,7 @@
 title: "Teachers' and Students' Perspectives on the Hybrid Model"
 author: "Aiyla S."
 pubDate: 2021-04-21
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/teachers-and-students-perspectives-on-the-hybrid-model-by-aiyla-s/fb9f5b_111e0eaefb7b49658435b45abc7db4ac.webp"
 excerpt: "Throughout the past couple of weeks, teachers and certain students have gradually and cautiously phased back into teaching and/or learning inside of the school. Many of the now in-person students are glad to have…"
 draft: false

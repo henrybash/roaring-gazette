@@ -2,7 +2,7 @@
 title: "Comics"
 author: "Ani B."
 pubDate: 2020-11-03
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/comics-by-ani-b/a27d24_801b94c0e51c4812941af6256b128b9c.webp"
 excerpt: ""
 draft: false

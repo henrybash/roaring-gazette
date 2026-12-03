@@ -2,7 +2,7 @@
 title: "Super Bowl 54"
 author: "Ari F."
 pubDate: 2020-02-20
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/super-bowl-54-by-ari-f/fb9f5b_5b6e8391f945415f96cbf150bd6bfab1.webp"
 excerpt: "On February 2, Andy Reid finally got what he wanted, a Super Bowl win. The Kansas City Chiefs defeated the San Francisco 49ers 31-20, in a comeback win by the Chiefs. After going down 20-10 with 8:50 to go, Patrick…"
 draft: false

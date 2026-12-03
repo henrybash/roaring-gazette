@@ -2,7 +2,7 @@
 title: "The Washington Capitals and Their Surprising Season"
 author: "Jonah L."
 pubDate: 2025-02-07
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/the-washington-capitals-and-their-surprising-season-by-jonah-l/fb9f5b_80984b289c7e4aa8bc58df4b5b9c7db3.webp"
 excerpt: "Last season the Washington Capitals ended their season with a 40 and 31 record, barely making the playoffs being the last seed. They were unfortunately swept by the first seed New York Rangers in the first round. But…"
 draft: false

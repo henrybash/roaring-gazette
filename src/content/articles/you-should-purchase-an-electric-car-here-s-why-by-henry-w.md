@@ -2,7 +2,7 @@
 title: "You Should Purchase an Electric Car: Here's Why"
 author: "Henry W."
 pubDate: 2024-10-31
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/you-should-purchase-an-electric-car-here-s-why-by-henry-w/fb9f5b_3682889ba55a4bdd957ba781e6633b99.webp"
 excerpt: "The demand for Electric Vehicles (EVs) is rising as the concerns about air pollution and the awareness of the cons of driving gasoline-powered vehicles, such as toxic fumes from the discharge of the exhaust, or the…"
 draft: false

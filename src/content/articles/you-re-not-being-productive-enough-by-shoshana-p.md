@@ -2,7 +2,7 @@
 title: "You're Not Being Productive Enough"
 author: "Shoshana P."
 pubDate: 2020-05-13
-category: "JWMS Life"
+category: ["JWMS Life", "Advice & How-To"]
 coverImage: "/images/articles/you-re-not-being-productive-enough-by-shoshana-p/a27d24_318db78725f14f1ab52902a77c0e44ec.webp"
 excerpt: "I was supposed to write this article by the weekend. But I’m sitting here on Monday night because no matter how much time we have in quarantine, it feels impossible to get anything done. You probably haven’t done all…"
 draft: false

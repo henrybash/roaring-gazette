@@ -2,7 +2,7 @@
 title: "Old Spongebob vs New Spongebob: Why is old considered better?"
 author: "Parker P."
 pubDate: 2024-10-16
-category: "Reviews"
+category: ["Reviews", "Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/old-spongebob-vs-new-spongebob-why-is-old-considered-better-by-parker-p/fb9f5b_b3cb4e6cb8ca495d8a7727a015580630.webp"
 excerpt: "As a fan of the show “SpongeBob Squarepants,” something I hear a lot is that old SpongeBob seasons will always be better than the new ones because all the new SpongeBob episodes are bad. Saying something is bad just…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Mars Rover Makes Discoveries!"
 author: "Alona A."
 pubDate: 2022-11-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/mars-rover-makes-discoveries-by-alona-a/fb9f5b_773001c8c0a94c81827a9ada66f87933.webp"
 excerpt: "Eighty-three million miles away from Earth, the Mars rover has made a huge discovery about Mars. After ten years, the rover has finally discovered a salty region on the planet and how Mars shifted from Earth-like…"
 draft: false

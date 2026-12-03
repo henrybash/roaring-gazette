@@ -2,7 +2,7 @@
 title: "Their School, or Our School?"
 author: "Laleh M. and Alisa F."
 pubDate: 2025-05-23
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 excerpt: "Here is a video that Laleh M. and Alisa F. created. We asked some teachers at Julius West what it was like at their middle school. While watching the video, compare and contrast the similar and different things about…"
 draft: false
 ---

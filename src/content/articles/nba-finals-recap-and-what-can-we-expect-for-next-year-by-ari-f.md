@@ -2,7 +2,7 @@
 title: "NBA Finals Recap and What Can We Expect For Next Year"
 author: "Ari F."
 pubDate: 2020-10-21
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Sports and Recreation"]
 coverImage: "/images/articles/nba-finals-recap-and-what-can-we-expect-for-next-year-by-ari-f/fb9f5b_25c499dbc42649b9a7098d52a5756c00.webp"
 excerpt: "The Lakers are finally on top of the NBA, and so is Lebron James. The Lakers defeated the Miami Heat on Sunday, October 11 to take home their 17th championship, tying the Celtics with the most championships in NBA…"
 draft: false

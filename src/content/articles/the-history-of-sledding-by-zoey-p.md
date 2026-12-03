@@ -2,7 +2,7 @@
 title: "The History of Sledding"
 author: "Zoey P."
 pubDate: 2024-12-11
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/the-history-of-sledding-by-zoey-p/fb9f5b_336fdea68aa345e6a6220e56f0c13905.webp"
 excerpt: "Sledding has been a tradition among kids during the winter season for ages, but how far back does sledding actually go? History of Sledding Although historians can’t find a specific year when sleds were first…"
 draft: false

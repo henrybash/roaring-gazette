@@ -2,7 +2,7 @@
 title: "5 Dos and Don'ts to Improve Your Grades"
 author: "Daniel K."
 pubDate: 2022-03-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/5-dos-and-don-ts-to-improve-your-grades-by-daniel-k/fb9f5b_cff6c56f6e7343a68b9ac8d52b4d3607.webp"
 excerpt: "Have you ever been stressed that you are not getting good grades in school and you want to improve? Well, in this article, you will find some interesting advice on how to improve those grades to reach an A.…"
 draft: false

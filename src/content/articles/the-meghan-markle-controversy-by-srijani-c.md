@@ -2,7 +2,7 @@
 title: "The Meghan Markle Controversy"
 author: "Srijani C."
 pubDate: 2020-02-06
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-meghan-markle-controversy-by-srijani-c/fb9f5b_cb6e9ec5733745c8a105ba4e6b17c7cf.webp"
 excerpt: "Recently, fans were astounded when former actress Meghan Markle and her husband Prince Harry, the Duke and Duchess of Sussex, announced that they and their 9-month-old son would be leaving their royal duties and…"
 draft: false

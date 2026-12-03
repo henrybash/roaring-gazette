@@ -2,7 +2,7 @@
 title: "Top Five PlayStation Games To Get"
 author: "Jonah L., Parker P., and Ryan M."
 pubDate: 2025-03-20
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/top-five-playstation-games-to-get-by-jonah-l-parker-p-and-ryan-m/fb9f5b_826e8d6a6547440687e728bea97214c9.webp"
 excerpt: "Madden 25 is a sports game based on the NFL where you can play friends in friendly matches, become a coach for your favorite team, build your team, and play for your team. Game-wise, it's a little laggy at times, but…"
 draft: false

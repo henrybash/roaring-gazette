@@ -2,7 +2,7 @@
 title: "Thoughts on Summer"
 author: "Layla A."
 pubDate: 2020-05-26
-category: "JWMS Life"
+category: ["JWMS Life", "Current Events & Pop Culture"]
 coverImage: "/images/articles/thoughts-on-summer-by-layla-a/a27d24_7757ea40f05f4988ab2a15b1b7ae3525.webp"
 excerpt: "With everything going on in the world, summer is starting to look much different than our usual vacation. Normally, when the summer starts, we are ready to go to the pool or go to summer camp, but this year is going…"
 draft: false

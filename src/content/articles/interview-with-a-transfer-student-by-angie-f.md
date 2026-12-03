@@ -2,7 +2,7 @@
 title: "Interview with a Transfer Student"
 author: "Angie F."
 pubDate: 2023-02-06
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/interview-with-a-transfer-student-by-angie-f/fb9f5b_ed5e718cfbfa421a9aedc651c8381daa.webp"
 excerpt: "Imagine moving from Iowa to Maryland with no idea about what you might find. Well, that is precisely what my friend Nigel had to go through. In this article, we are going to dive deep into Nigel’s personality…"
 draft: false

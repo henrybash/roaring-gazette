@@ -2,7 +2,7 @@
 title: "The Oscars Make History"
 author: "Raha M."
 pubDate: 2020-04-23
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-oscars-make-history-by-raha-m/fb9f5b_f1fe1259c1264a4c8609742c2802bc1f.webp"
 excerpt: "This year’s Oscars on February 9th at 8:00 focused more on the female and minority actors and directors than previous years. Parasite won the Best Picture of the Year, making history as the first best picture that…"
 draft: false

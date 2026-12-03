@@ -2,7 +2,7 @@
 title: "The Loss of a Legend"
 author: "Ema D."
 pubDate: 2020-02-06
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-loss-of-a-legend-by-ema-d/fb9f5b_e39d19215c244bc68afdeac4d818178b.webp"
 excerpt: "On January 26, 2020, one of the biggest legends in the name of basketball, Kobe Bryant, died. Due to a devastating helicopter crash, this basketball legend, his daughter, and seven others lost their lives. Kobe…"
 draft: false

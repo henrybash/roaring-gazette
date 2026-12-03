@@ -2,7 +2,7 @@
 title: "the Art of Problem Solving"
 author: "Lucas W."
 pubDate: 2025-05-14
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature", "Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/the-art-of-problem-solving-by-lucas-w/fb9f5b_5b5bec098a3a4eccbdc9c2b9a26b0738.webp"
 excerpt: "Take a geometry problem. Given congruent tangent circles O and P and a line segment tangent to O with length 15, one end on point P and the other on circle O, what is the radius of O? This problem is not solvable…"
 draft: false

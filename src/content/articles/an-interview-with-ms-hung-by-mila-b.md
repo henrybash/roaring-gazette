@@ -2,7 +2,7 @@
 title: "An Interview with Ms. Hung"
 author: "Mila B."
 pubDate: 2024-10-23
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/an-interview-with-ms-hung-by-mila-b/fb9f5b_dc93dd98a21a4202a854f275346b1f06.webp"
 excerpt: "Today I interviewed Ms. Hung, who is a JW math teacher who teaches in room A101. Here’s the Q & A : Where did you go to college? “I went to the University of Maryland, College Park.” Where did you work before? “I…"
 draft: false

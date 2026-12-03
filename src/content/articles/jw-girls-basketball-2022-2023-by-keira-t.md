@@ -2,7 +2,7 @@
 title: "JW Girls Basketball 2022-2023"
 author: "Keira T."
 pubDate: 2023-02-06
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/jw-girls-basketball-2022-2023-by-keira-t/fb9f5b_6c78cbe147bb455380596fea1a6ddf90.webp"
 excerpt: "The Julius West girls basketball season is off to a great start! They have had a few games already, and they are all coming together as a team really well. They practice three times a week, with a game almost every…"
 draft: false

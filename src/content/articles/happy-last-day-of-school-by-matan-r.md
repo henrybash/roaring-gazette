@@ -2,7 +2,7 @@
 title: "Happy Last Day of School!"
 author: "Matan R."
 pubDate: 2021-06-15
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/happy-last-day-of-school-by-matan-r/fb9f5b_4e2ee4f685204dc6af4cb3027d85f382.webp"
 excerpt: "Happy last day of school! What a long, crazy year it has been. For most of the school year, we were learning fully online using Canvas and Zoom. Then, in March, schools reopened in person, and by mid-April all the…"
 draft: false

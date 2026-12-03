@@ -2,7 +2,7 @@
 title: "Lunar Ice"
 author: "Aiyla S."
 pubDate: 2020-12-13
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/lunar-ice-by-aiyla-s/fb9f5b_3cc3665adb714d9fb97768445df75eba.webp"
 excerpt: "What is lunar ice? Two to five lunar eclipses happen every year. However, while a lunar eclipse---whether it is a penumbral, total, or partial eclipse---may appear to be an impossibly mesmerizing sight, it simply…"
 draft: false

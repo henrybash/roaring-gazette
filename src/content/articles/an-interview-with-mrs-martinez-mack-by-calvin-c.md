@@ -2,7 +2,7 @@
 title: "An Interview with Mrs. Martinez-Mack"
 author: "Calvin C."
 pubDate: 2025-01-23
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-mrs-martinez-mack-by-calvin-c/fb9f5b_065caef260ef4b3cbcaa5c829e536843.webp"
 excerpt: "Because of my middle school science teacher. He made science really interesting and enjoyable. As a result, I took way more science courses than necessary in high school. I especially liked environmental science. Why…"
 draft: false

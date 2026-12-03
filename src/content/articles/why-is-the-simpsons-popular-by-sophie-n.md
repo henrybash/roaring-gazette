@@ -2,7 +2,7 @@
 title: "Why is The Simpsons Popular?"
 author: "Sophie N."
 pubDate: 2021-01-20
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/why-is-the-simpsons-popular-by-sophie-n/fb9f5b_23110b2135f1452e8ec18a0447232c90.webp"
 excerpt: "With 32 seasons, The Simpsons has been around since 1989 and ended in May of 2020. There are many characters, but the main characters are Lisa, Maggie, Bart, Homer, and Marge. Whether you're an avid fan or unfamiliar…"
 draft: false

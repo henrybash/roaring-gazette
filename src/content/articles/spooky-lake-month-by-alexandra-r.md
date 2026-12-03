@@ -2,7 +2,7 @@
 title: "Spooky Lake Month"
 author: "Alexandra R."
 pubDate: 2025-10-29
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Science, Technology, & Nature"]
 coverImage: "/images/articles/spooky-lake-month-by-alexandra-r/fb9f5b_db7356557d474d4eb254cb3fa91bbf01.webp"
 excerpt: "Um yes, hello! It’s spooky lake month. And this is the article on spooky lakes. In this article we will be highlighting the coolest spooky lakes in the series. In this series Geo Rutherford talks about the most…"
 draft: false

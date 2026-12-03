@@ -2,7 +2,7 @@
 title: "Avian Flu"
 author: "Zoey P."
 pubDate: 2025-02-27
-category: "Health & Wellbeing"
+category: ["Health & Wellbeing"]
 coverImage: "/images/articles/avian-flu-by-zoey-p/fb9f5b_59adb1747b6e4be786af83318e5aca99.webp"
 excerpt: "Avian Flu (also known as bird flu) is sweeping through many different species across the nation, causing widespread panic specifically in the agriculture industry, skyrocketing chicken meat, turkey meat, and egg…"
 draft: false

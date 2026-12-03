@@ -2,7 +2,7 @@
 title: "Book Review: Benchwarmers"
 author: "Megan T."
 pubDate: 2021-01-27
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/book-review-benchwarmers-by-megan-t/fb9f5b_b410ba9b31f5416e80742ae5fc85af23.webp"
 excerpt: "Benchwarmers by John Feinstein is a terrific book about how two soccer teammates build a strong relationship, trying to get themselves off the sidelines. This story starts off with just two ordinary teenagers, Jeff…"
 draft: false

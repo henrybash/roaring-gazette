@@ -2,7 +2,7 @@
 title: "Roaring Gazette VS JW Mac: Our Growing Conflict"
 author: "the Roaring Gazette Staff"
 pubDate: 2024-12-19
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/roaring-gazette-vs-jw-mac-our-growing-conflict-by-the-roaring-gazette-staff/fb9f5b_5687d6fc0e7f4b3da01e37379f6dadc3.webp"
 excerpt: "On December 4th, around 3:50PM, the newspaper club got a knock on the door. A couple members answered, and they saw an ominous scarecrow lying against the wall. The scarecrow slowly gathered a crowd, as nearly every…"
 draft: false

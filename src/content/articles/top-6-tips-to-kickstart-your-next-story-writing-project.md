@@ -2,7 +2,7 @@
 title: Top 6 Tips to Kickstart Your Next Story Writing Project, by Ben D.
 author: JWMS Newspaper Club
 pubDate: 2026-11-19
-category: Science, Technology, & Nature
+category: ["Science, Technology, & Nature"]
 coverImage: /images/articles/top-6-tips-to-kickstart-your-next-story-writing-project/pexels-cottonbro-6830862.jpg
 excerpt: Have you ever had an idea that you think would make a great story?
   Perhaps you have a seed of a plot, an original character outline, an exotic

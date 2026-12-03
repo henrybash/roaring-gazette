@@ -2,7 +2,7 @@
 title: "Tears of the Kingdom: What to Expect"
 author: "Juno S. and Raymond W."
 pubDate: 2023-06-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/tears-of-the-kingdom-what-to-expect-by-juno-s-and-raymond-w/fb9f5b_03b9b8c2616b438faa2f44cf32c1a074.webp"
 excerpt: "Tears of the Kingdom is the newest feature in the Zelda series as the sequel to Breath of the Wild. If you feel like Tears of the Kingdom will be too similar to Breath of the Wild and feel like there will only be a…"
 draft: false

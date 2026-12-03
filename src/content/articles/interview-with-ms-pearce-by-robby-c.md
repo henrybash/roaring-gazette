@@ -2,7 +2,7 @@
 title: "Interview with Ms. Pearce"
 author: "Robby C."
 pubDate: 2026-02-04
-category: "Interviews"
+category: ["Interviews"]
 coverImage: "/images/articles/interview-with-ms-pearce-by-robby-c/fb9f5b_2887e71ce23c4bd485475ca60b1c862b.webp"
 excerpt: "Did you have any teaching experience before coming here? I do. I taught 4 years of elementary special education, then I was also a math teacher here at JW, and also at Parkland Middle School. What do you think of JW?…"
 draft: false

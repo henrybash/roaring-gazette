@@ -2,7 +2,7 @@
 title: "The Newfound Popularity of Axolotls"
 author: "Juno S."
 pubDate: 2022-11-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/the-newfound-popularity-of-axolotls-by-juno-s/fb9f5b_ca3a95a257a34f9584489405d0334a5b.webp"
 excerpt: "Have you ever seen an axolotl (pronounced ACK-suh-LAH-tuhl) in a game or real life? It has become more and more common to see these little salamanders around, on social media, in pet stores, and games. Ever since…"
 draft: false

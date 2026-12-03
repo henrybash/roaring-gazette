@@ -2,7 +2,7 @@
 title: "Faction Aptitude Test"
 author: "Kaia U."
 pubDate: 2026-05-13
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/faction-aptitude-test-by-kaia-u/fb9f5b_51a21302b4584b998073219f548b38ed.webp"
 excerpt: "If you like dystopian fiction, the series Divergent is just for you! Please comment your answers below! Question One: What word do you think best describes you as a person? 1. Kind 2. Helping 3. Honest 4. Brave 5.…"
 draft: false

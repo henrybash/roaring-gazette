@@ -2,7 +2,7 @@
 title: "LGBTQIA+ Teens in a Pandemic"
 author: "JWMS Newspaper Club"
 pubDate: 2020-06-16
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Health & Wellbeing"]
 coverImage: "/images/articles/lgbtqia-teens-in-a-pandemic/fb9f5b_b9f254c6a9f1408b8bda50d1a8ba56a0.webp"
 excerpt: "The world has become an apocalyptic dystopia, and everyone is struggling. For LGBTQIA+ teens, the pandemic has exacerbated struggles they already face. Social distancing separates teens from their friends, which can…"
 draft: false

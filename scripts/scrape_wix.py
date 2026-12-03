@@ -166,9 +166,9 @@ def list_post_urls() -> list[str]:
     return re.findall(r"<loc>(https://[^<]+/post/[^<]+)</loc>", xml)
 
 
-def build_category_map() -> dict[str, str]:
+def build_category_map() -> dict[str, list[str]]:
     """Map post slug -> category by crawling each category listing (and its /page/N pages)."""
-    mapping: dict[str, str] = {}
+    mapping: dict[str, list[str]] = {}
     for wix_slug, name in WIX_CATEGORIES.items():
         seen: set[str] = set()
         page = 1
@@ -191,9 +191,11 @@ def build_category_map() -> dict[str, str]:
             if page > 60:
                 break
         for post_slug in seen:
-            mapping.setdefault(post_slug, name)
+            mapping.setdefault(post_slug, []).append(name)  # a post can be in several categories
         print(f"  {name:<32} {len(seen):>4} posts")
-    return mapping
+    # Wix shows its newest posts on every category page, so a post listed under more than
+    # three categories is noise: keep only the first.
+    return {slug: cats if len(cats) <= 3 else cats[:1] for slug, cats in mapping.items()}
 
 
 # --------------------------------------------------------------------------- HTML -> Markdown
@@ -379,7 +381,7 @@ class Post:
     title: str
     author: str
     pub_date: str
-    category: str
+    categories: list[str]
     cover: str | None
     excerpt: str
     body: str
@@ -434,7 +436,7 @@ def make_excerpt(desc: str, body_md: str) -> str:
     return text
 
 
-def parse_post(url: str, category_map: dict[str, str], download: bool) -> Post | None:
+def parse_post(url: str, category_map: dict[str, list[str]], download: bool) -> Post | None:
     html = fetch(url)
     if not html:
         print(f"  ! could not fetch {url}", file=sys.stderr)
@@ -472,8 +474,8 @@ def parse_post(url: str, category_map: dict[str, str], download: bool) -> Post |
         body = re.sub(r"^!\[[^\]]*\]\(" + re.escape(cover) + r"\)\n(\*[^\n]*\*\n)?\n?", "", body, count=1)
 
     desc = meta(soup, "og:description") or meta(soup, "description")
-    category = category_map.get(slug) or guess_category(slug)
-    return Post(slug, title, author, pub_date, category, cover, make_excerpt(desc, body), body)
+    categories = category_map.get(slug) or [guess_category(slug)]
+    return Post(slug, title, author, pub_date, categories, cover, make_excerpt(desc, body), body)
 
 
 def yaml_str(value: str) -> str:
@@ -487,7 +489,7 @@ def write_post(post: Post) -> Path:
         f"title: {yaml_str(post.title)}",
         f"author: {yaml_str(post.author)}",
         f"pubDate: {post.pub_date}",
-        f"category: {yaml_str(post.category)}",
+        f"category: {json.dumps(post.categories, ensure_ascii=False)}",  # list; the first is the main one
     ]
     if post.cover:
         lines.append(f"coverImage: {yaml_str(post.cover)}")

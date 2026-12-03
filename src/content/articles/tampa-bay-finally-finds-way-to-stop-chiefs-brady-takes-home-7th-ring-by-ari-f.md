@@ -2,7 +2,7 @@
 title: "Tampa Bay Finally Finds Way to Stop Chiefs, Brady Takes Home 7th Ring"
 author: "Ari F."
 pubDate: 2021-02-11
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/tampa-bay-finally-finds-way-to-stop-chiefs-brady-takes-home-7th-ring-by-ari-f/fb9f5b_379b764c528f4dc690ba7e8a041b45f1.webp"
 excerpt: "Everyone has finally learned never to bet against Tom Brady. This past Sunday, Tom Brady took down Patrick Mahomes and the defending champion Chiefs to bring home Tampa Bay’s first Super Bowl in 18 years. A game that…"
 draft: false

@@ -2,7 +2,7 @@
 title: "TV Show Review: The Queen's Gambit"
 author: "Taiwo B."
 pubDate: 2022-04-07
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/tv-show-review-the-queen-s-gambit-by-taiwo-b/fb9f5b_64e90e2faa6449ae9a96b3c8f0ba465a.webp"
 excerpt: "The Queen's Gambit is an original Netflix show released October 23, 2020. The Queen's Gambit is about abandoned orphan Beth Harmon. Beth has dreams of becoming a chess master. Throughout her journey, she suffers from…"
 draft: false

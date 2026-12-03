@@ -2,7 +2,7 @@
 title: "March Madness Predictions"
 author: "Ari F."
 pubDate: 2020-03-06
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/march-madness-predictions-by-ari-f/fb9f5b_0e4f9ca728e648348cd7c31e7814be55.webp"
 excerpt: "This year's college basketball season has had many upsets, surprising victories, and sudden dropouts. As the end of this thrilling college basketball season is coming to an end, many teams are sitting at the edges of…"
 draft: false

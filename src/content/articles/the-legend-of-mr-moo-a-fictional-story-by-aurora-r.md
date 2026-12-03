@@ -2,7 +2,7 @@
 title: "The Legend of Mr. Moo: A Fictional Story"
 author: "Aurora R."
 pubDate: 2021-04-07
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/the-legend-of-mr-moo-a-fictional-story-by-aurora-r/fb9f5b_25794a384d1548b294c976e86452ef5f.webp"
 excerpt: "“Gather around, children!” Leona said merrily. She watched as her six wonderful grandchildren huddled around her, watching in awe. “Are you going to tell us another story today, Granny?” one of her grandchildren…"
 draft: false

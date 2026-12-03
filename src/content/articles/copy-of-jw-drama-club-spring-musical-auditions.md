@@ -2,7 +2,7 @@
 title: "JW Drama Club: Spring Musical Auditions"
 author: "Ema D."
 pubDate: 2019-12-05
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/copy-of-jw-drama-club-spring-musical-auditions/fb9f5b_047a4745e8df4ed087b62c743fb30b3c.webp"
 excerpt: "Grab your scripts and get your lines memorized! The JW Spring Musical auditions are coming up fast. Last year, our own drama club had an outstanding performance last year with “Once Upon a Mattress,” and this year…"
 draft: false

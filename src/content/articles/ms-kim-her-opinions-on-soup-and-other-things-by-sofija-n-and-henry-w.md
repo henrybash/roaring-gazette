@@ -2,7 +2,7 @@
 title: "Ms. Kim: Her Opinions on Soup, and Other Things"
 author: "Sofija N. and Henry W."
 pubDate: 2024-10-02
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/ms-kim-her-opinions-on-soup-and-other-things-by-sofija-n-and-henry-w/fb9f5b_31353710a6cc4c309c88a810c3684108.webp"
 excerpt: "What made you decide to be an educator? Mrs. Kim was in college studying for a high-paying job in 2001, but after the effects of 9/11, she rethought her decisions. As she thought this, she was working with a program…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Chat GPT: Helpful or Harmful? And Implications on the Future of AI"
 author: "Raymond W."
 pubDate: 2023-05-18
-category: "Opinion (Op-Ed) Pieces"
+category: ["Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/chat-gpt-helpful-or-harmful-and-implications-on-the-future-of-ai-by-raymond-w/fb9f5b_35965aef74d946b288e1ae0b7d86f918.webp"
 excerpt: "Many people have heard of the new Chat GPT, but is it useful? Has Artificial Intelligence (AI) advanced to the point where it is a reliable tool, or is it still unintelligent and invasive? Does Chat GPT help you, or…"
 draft: false

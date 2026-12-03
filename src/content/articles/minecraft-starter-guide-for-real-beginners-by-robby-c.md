@@ -2,7 +2,7 @@
 title: "Minecraft Starter Guide (For Real Beginners)"
 author: "Robby C."
 pubDate: 2026-05-19
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/minecraft-starter-guide-for-real-beginners-by-robby-c/fb9f5b_57f855438c9f423da59658c6b54e5320.webp"
 excerpt: "Minecraft is a very fun game, but can be very frustrating if you keep dying and losing progress. In order to survive for a long time, you have to learn the basics of the game and how to survive your first few nights…"
 draft: false

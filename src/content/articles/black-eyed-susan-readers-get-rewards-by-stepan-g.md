@@ -2,7 +2,7 @@
 title: "Black-Eyed Susan: Readers Get Rewards"
 author: "Stepan G."
 pubDate: 2024-12-11
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/black-eyed-susan-readers-get-rewards-by-stepan-g/fb9f5b_2cf9b9d8279246fb9a802c47c9bdb759.webp"
 excerpt: "Do you enjoy reading? Why not head to the media center to check out some captivating, statewide-student-selected books to read? The Black Eyed Susan is a student-selected award for new books in Maryland, where…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Undercover: A Fictional Story"
 author: "Eyual G."
 pubDate: 2020-10-28
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/undercover-a-fictional-story-by-eyual-g/fb9f5b_27f394c98e93444e8628d1ec62452bb8.webp"
 excerpt: "When Steven Jones started college, he wasn't good at anything related to sports or academics. He wanted to be a teacher, but his friends wanted to be professional athletes. At first, Steven studied hard and was doing…"
 draft: false

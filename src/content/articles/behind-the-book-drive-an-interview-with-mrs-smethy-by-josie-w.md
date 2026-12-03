@@ -2,7 +2,7 @@
 title: "Behind the Book Drive: An Interview with Mrs. Smethy"
 author: "Josie W."
 pubDate: 2021-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/behind-the-book-drive-an-interview-with-mrs-smethy-by-josie-w/fb9f5b_3385390293514c6aa5b46c715a84730e.webp"
 excerpt: "Julius West’s Student Government Association (SGA) and 8th grade English teacher Mrs. Smethy recently helped support the City of Rockville in a book donation campaign running from November 27 to December 10, 2021.…"
 draft: false

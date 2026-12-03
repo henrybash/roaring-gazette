@@ -2,7 +2,7 @@
 title: "The Lunar Eclipse: The Science of How it Happens"
 author: "Petra P."
 pubDate: 2020-06-09
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/the-lunar-eclipse-the-science-of-how-it-happens-by-petra-p/fb9f5b_a445f5aeae664a5e98f261c7c829c455.webp"
 excerpt: "Lunar eclipses are extraordinary sights that are worth seeing at least once in your lifetime. What is a Lunar Eclipse? A Lunar Eclipse is a period of time when the Earth passes between the Moon and Sun, leaving a…"
 draft: false

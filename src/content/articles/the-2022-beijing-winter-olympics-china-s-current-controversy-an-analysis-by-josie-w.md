@@ -2,7 +2,7 @@
 title: "The 2022 Beijing Winter Olympics & China’s Current Controversy: An Analysis"
 author: "Josie W."
 pubDate: 2022-02-04
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Sports and Recreation"]
 coverImage: "/images/articles/the-2022-beijing-winter-olympics-china-s-current-controversy-an-analysis-by-josie-w/fb9f5b_9f43de5a2376418394c8bc0aa48b8148.webp"
 excerpt: "The USA is holding a diplomatic boycott against the 2022 Beijing Winter Olympics, primarily protesting against China’s recent alleged human rights offenses. The games began February 4, 2022, and will last until…"
 draft: false

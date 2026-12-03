@@ -2,7 +2,7 @@
 title: "Earthquake Strikes Nepal"
 author: "Simone F."
 pubDate: 2022-12-16
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/earthquake-strikes-nepal-by-simone-f/fb9f5b_0e27bc9e9e75468a965aad56b54d0d5c.webp"
 excerpt: "On November 9, 2022, there was an earthquake in western Nepal. The earthquake hit at around 2 am local time, on Wednesday. The earthquake was at a magnitude of 6.6, killing six people and injuring several others. An…"
 draft: false

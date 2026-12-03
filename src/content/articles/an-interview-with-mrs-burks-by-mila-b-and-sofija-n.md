@@ -2,7 +2,7 @@
 title: "An Interview with Mrs. Burks"
 author: "Mila B. and Sofija N."
 pubDate: 2025-03-05
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/an-interview-with-mrs-burks-by-mila-b-and-sofija-n/fb9f5b_d99e0599820b4f038a7105aafcb43f9e.webp"
 excerpt: "What is your favorite thing about our school? I think one of my favorite things about the school is the staff because it’s more like a family because that’s how everyone is so willing to help each other, and provide…"
 draft: false

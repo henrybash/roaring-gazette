@@ -2,7 +2,7 @@
 title: "Google Classroom vs. Canvas (MyMCPS Classroom)"
 author: "Shoshana P."
 pubDate: 2020-06-02
-category: "JWMS Life"
+category: ["JWMS Life", "Reviews"]
 coverImage: "/images/articles/google-classroom-vs-canvas-mymcps-classroom-by-shoshana-p/fb9f5b_f170658537fe4b1cb4efe9477eb2b3bf.webp"
 excerpt: "Before school closed, the bulk of our work was in lessons directly from our teacher, on paper, or in discussions, simulations, and fun activities. Almost all of it relied on seeing our teachers every day. Now, in…"
 draft: false

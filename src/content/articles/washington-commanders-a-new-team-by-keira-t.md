@@ -2,7 +2,7 @@
 title: "Washington Commanders - A New Team"
 author: "Keira T."
 pubDate: 2022-03-25
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/washington-commanders-a-new-team-by-keira-t/fb9f5b_65f49e87bc3a46289ce0f084bb3f794f.webp"
 excerpt: "For an incredibly long time, Washington D.C.’s NFL team kept their former name, then lasted two seasons as the Washington Football Team. They determined their new name and logo as the Washington Commanders. Team…"
 draft: false

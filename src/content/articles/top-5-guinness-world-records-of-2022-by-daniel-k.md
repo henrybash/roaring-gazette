@@ -2,7 +2,7 @@
 title: "Top 5 Guinness World Records of 2022"
 author: "Daniel K."
 pubDate: 2022-04-07
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/top-5-guinness-world-records-of-2022-by-daniel-k/fb9f5b_41c64308ccbc45e696368894063ef84c.webp"
 excerpt: "If you have clicked on this article, you probably want to see some of the top 5 amazing world records. These records will blow your mind! From the tallest living person to shocking pandemics, in my opinion, these are…"
 draft: false

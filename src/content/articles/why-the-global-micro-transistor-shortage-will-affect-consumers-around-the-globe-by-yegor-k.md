@@ -2,7 +2,7 @@
 title: "Why The Global Micro Transistor Shortage Will Affect Consumers Around the Globe"
 author: "Yegor K."
 pubDate: 2021-06-02
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/why-the-global-micro-transistor-shortage-will-affect-consumers-around-the-globe-by-yegor-k/fb9f5b_7827a79479bb4a6682848ada2c0be6f4.webp"
 excerpt: "If you’ve been doing virtual school for a while, chances are you wanted to get a technology upgrade. Maybe your phone, maybe your computer; however, this demand is what caused the global semiconductor shortage and…"
 draft: false

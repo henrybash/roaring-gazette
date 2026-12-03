@@ -2,7 +2,7 @@
 title: "What Makes Good Pizza Good?"
 author: "Nuala G."
 pubDate: 2021-01-27
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/what-makes-good-pizza-good-by-nuala-g/fb9f5b_07f61a33e2204846b05d33103de51042.webp"
 excerpt: "Last Saturday, my mom and I were eating our favorite pizza, and we started talking about what makes good pizza good. We did not agree. Pizza seems to be one of those foods where everyone has a strong opinion, and…"
 draft: false

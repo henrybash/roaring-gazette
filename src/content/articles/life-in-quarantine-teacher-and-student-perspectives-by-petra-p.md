@@ -2,7 +2,7 @@
 title: "Life in Quarantine: Teacher and Student Perspectives"
 author: "Petra P."
 pubDate: 2020-05-19
-category: "JWMS Life"
+category: ["JWMS Life", "Advice & How-To"]
 coverImage: "/images/articles/life-in-quarantine-teacher-and-student-perspectives-by-petra-p/fb9f5b_1f3756ba906949ea96203f78cfbdf4cf.webp"
 excerpt: "We're all in this together - fighting COVID-19 as a JW community. To help us feel a little more connected, this article is Q&A-style piece, which features teacher and student responses to three questions related to…"
 draft: false

@@ -2,7 +2,7 @@
 title: "No Place For Hate Week"
 author: "Keira T. & Thalia C."
 pubDate: 2021-12-16
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/no-place-for-hate-week-by-keira-t-thalia-c/fb9f5b_776d96c64963431b8ff2e1626d6b06a3.webp"
 excerpt: "Meant to prevent bullying, discrimination, bias, and most importantly, hate, No Place for Hate (NPFH) is a well-known organization at JW, but have you ever really taken a moment to really try and learn about it? NPFH…"
 draft: false

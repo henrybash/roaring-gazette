@@ -2,7 +2,7 @@
 title: "Gordon Ramsay reveals the “Perfect Roast Turkey” for use this Thanksgiving"
 author: "Henry W. and Samson L."
 pubDate: 2024-11-21
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/gordon-ramsay-reveals-the-perfect-roast-turkey-for-use-this-thanksgiving-by-henry-w-and-samson-l/fb9f5b_0eeb6729d44542cd85f4725870aeaec0.webp"
 excerpt: "Ingredients: [Serves 8-10] 1 free-range turkey (ideally Norfolk Black or Bronze), about 5-5.5kg Sea salt and freshly ground black pepper 2 onions, peeled and halved 1 lemon, halved 1 head of garlic, halved…"
 draft: false

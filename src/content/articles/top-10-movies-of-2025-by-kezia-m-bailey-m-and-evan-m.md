@@ -2,7 +2,7 @@
 title: "Top 10 Movies of 2025"
 author: "Kezia M., Bailey M., and Evan M."
 pubDate: 2026-06-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/top-10-movies-of-2025-by-kezia-m-bailey-m-and-evan-m/fb9f5b_b453c4882b10440eb5a23483a5c3f975.webp"
 excerpt: "Films are ranked by the number of views they received internationally. The conflict on Pandora escalates as Jake and Neytiri's family encounter a new, aggressive Na'vi tribe. This movie was especially good because it…"
 draft: false

@@ -2,7 +2,7 @@
 title: "SMOB Candidate Elections"
 author: "Daniel K."
 pubDate: 2023-04-18
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/smob-candidate-elections-by-daniel-k/fb9f5b_f5b3532d10444644989c16b3cf73c6d1.webp"
 excerpt: "The Student Member of the Board (SMOB) Elections is a yearly event with students from 11th or 12th grade running as a candidate. The two finalists that were selected for the 46th SMOB are Mr. Sami Saeed & Mr. Yoseph…"
 draft: false

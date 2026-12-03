@@ -2,7 +2,7 @@
 title: "Pumpkin Spice Season is Here"
 author: "Stephan G.A."
 pubDate: 2024-10-23
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/pumpkin-spice-season-is-here-by-stephan-g-a/fb9f5b_1865a6911b0d438f9f0c9b063b7c3c71.webp"
 excerpt: "Who doesn’t love pumpkin spice? My mom does not – but for me, its scent is a signature of the fall, and its taste in sweet desserts brings me warmth every autumn season. It’s not only me, according to The Week Junior…"
 draft: false

@@ -77,9 +77,12 @@ collections:
         date_format: MMMM D, YYYY
         time_format: false
         picker_utc: true
-      - label: Category
+      - label: Categories
         name: category
         widget: select
+        multiple: true
+        min: 1
+        hint: Pick one or more. The first one is the main category shown on the homepage.
         options:
           - JWMS Life
           - Current Events & Pop Culture

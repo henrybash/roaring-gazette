@@ -2,7 +2,7 @@
 title: "Red & Blue #23"
 author: "Calvin C."
 pubDate: 2024-05-22
-category: "Comics"
+category: ["Comics"]
 coverImage: "/images/articles/red-blue-23-by-calvin-c/fb9f5b_f7ebb7fbd19f43deb764559acbe23835.webp"
 excerpt: ""
 draft: false

@@ -2,7 +2,7 @@
 title: "Dog Man: A Faithful Remake"
 author: "Ryan M."
 pubDate: 2025-02-27
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/dog-man-a-faithful-remake-by-ryan-m/fb9f5b_247f1be717e54dc1a23cc0fe6f4877ef.webp"
 excerpt: "The Dog-Man movie was released in theaters on January 31st, earlier this year. It received fairly positive ratings from critics and was widely enjoyed by the audience. The film is heavily inspired by the books and…"
 draft: false

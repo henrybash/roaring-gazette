@@ -2,7 +2,7 @@
 title: "How to Bake Pumpkin Brownies"
 author: "Brooke B."
 pubDate: 2020-11-04
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/how-to-bake-pumpkin-brownies-by-brooke-b/fb9f5b_c6e5542d9e6d462899ae4cf93276e38e.webp"
 excerpt: "Fall is one of my favorite seasons, with the air turning from hot summer days to cool, crisp fall afternoons. The leaves change from bright green to deep reds, oranges, yellows, and browns. It’s the season where we…"
 draft: false

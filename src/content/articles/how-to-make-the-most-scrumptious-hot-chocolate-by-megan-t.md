@@ -2,7 +2,7 @@
 title: "How to Make the Most Scrumptious Hot Chocolate"
 author: "Megan T."
 pubDate: 2020-12-14
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/how-to-make-the-most-scrumptious-hot-chocolate-by-megan-t/fb9f5b_39462fbb9d014078b0083155b640eb12.webp"
 excerpt: "Hot chocolate is one of the most popular drinks, especially during the winter season. People drink it very frequently, and yet, there are all sorts of recipes for the perfect hot chocolate. It is not only yummy, but…"
 draft: false

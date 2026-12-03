@@ -2,7 +2,7 @@
 title: "How to Make Linzer Cookies"
 author: "Petra P."
 pubDate: 2020-12-24
-category: "Food & Recipes"
+category: ["Food & Recipes"]
 coverImage: "/images/articles/how-to-make-linzer-cookies-by-petra-p/fb9f5b_bc99c6b193994cc09d2f030440e89dd5.webp"
 excerpt: "Linzer cookies have been on many families’ holiday cookies list for years, bringing holiday cheer around the world. You would probably think that the name of this European holiday cookie is named after the city of…"
 draft: false

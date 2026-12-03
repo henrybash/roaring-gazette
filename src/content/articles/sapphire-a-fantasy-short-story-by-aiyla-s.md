@@ -2,7 +2,7 @@
 title: "Sapphire: A Fictional Story"
 author: "Aiyla S."
 pubDate: 2021-01-06
-category: "Creative Writing"
+category: ["Creative Writing"]
 coverImage: "/images/articles/sapphire-a-fantasy-short-story-by-aiyla-s/fb9f5b_b634d123ba2448b687b50b989e30cdcc.webp"
 excerpt: "Sapphire’s cousin had been missing for days now. The police had finally agreed to create search parties for her cousin, her only living relative. Both Sapphire’s parents and her cousin’s parents had disappeared…"
 draft: false

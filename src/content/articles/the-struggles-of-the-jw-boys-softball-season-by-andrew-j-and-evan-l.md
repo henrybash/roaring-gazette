@@ -2,7 +2,7 @@
 title: "The Struggles of the JW Boys Softball Season"
 author: "Andrew J. and Evan L."
 pubDate: 2023-02-02
-category: "JWMS Life"
+category: ["JWMS Life", "Sports and Recreation"]
 coverImage: "/images/articles/the-struggles-of-the-jw-boys-softball-season-by-andrew-j-and-evan-l/fb9f5b_3a7a18f2afc94518beaf80c37bbacd9e.webp"
 excerpt: "It was a rough season for the Julius West boys softball team. They started off with a tough loss to Hoover MS. Nobody on the team was able to find a rhythm, the bats were quiet the whole game, and the outfield was…"
 draft: false

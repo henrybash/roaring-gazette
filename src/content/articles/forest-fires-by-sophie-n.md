@@ -2,7 +2,7 @@
 title: "The Danger of Forest Fires"
 author: "Sophie N."
 pubDate: 2020-11-05
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/forest-fires-by-sophie-n/fb9f5b_f303936d750d4ed2bc08bb5828b6ce85.webp"
 excerpt: "Forest fires can happen anywhere, but they mostly happen in the forest areas around Canada, the United States, and some vegetated areas in Australia. In 2018, the California wildfires destroyed nearly 2 million…"
 draft: false

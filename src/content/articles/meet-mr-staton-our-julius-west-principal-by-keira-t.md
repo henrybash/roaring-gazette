@@ -2,7 +2,7 @@
 title: "Meet Mr. Staton: Our Julius West Principal"
 author: "Keira T."
 pubDate: 2021-01-13
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/meet-mr-staton-our-julius-west-principal-by-keira-t/fb9f5b_22ef82f62ca14cec9f7e0014f608fa72.webp"
 excerpt: "There are umpteen things that we don’t know about Mr. Staton, our thoughtful, kind, outgoing, and passionate principal. Did you know that his favorite color, hands down, is navy blue? Do you know what his favorite…"
 draft: false

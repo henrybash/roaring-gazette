@@ -2,7 +2,7 @@
 title: "JW's 2019 Winter Jamboree"
 author: "Ema D."
 pubDate: 2019-12-13
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/jw-s-2019-winter-jamboree/fb9f5b_fc33418f94de4d1b865b410f4ef5ff8f.webp"
 excerpt: "It’s that time of year again, many students’ favorite event, the Jamboree! If you are not familiar with the JWMS Basketball Jamboree, it is a school-wide fundraiser for Daniel Garcia Beech, one of JW’s former…"
 draft: false

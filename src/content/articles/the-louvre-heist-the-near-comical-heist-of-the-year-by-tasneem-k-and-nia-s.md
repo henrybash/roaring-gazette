@@ -2,7 +2,7 @@
 title: "The Louvre Heist, the Near Comical Heist of the Year"
 author: "Tasneem K. and Nia S."
 pubDate: 2025-12-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/the-louvre-heist-the-near-comical-heist-of-the-year-by-tasneem-k-and-nia-s/fb9f5b_ed4db9d503ed4b0d86a1a3a519bafd7a.webp"
 excerpt: "On October 19th at 9:30 am, only 30 minutes after opening, the world famous Louvre was robbed in broad daylight by a group of 4 people in under 10 minutes. Dressed up as construction workers, they used a ladder…"
 draft: false

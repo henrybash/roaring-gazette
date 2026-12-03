@@ -2,7 +2,7 @@
 title: "Making the Season Bright: How MCPS Students are Celebrating the 2020 Holiday Season"
 author: "Maya G."
 pubDate: 2020-12-23
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/making-the-season-bright-how-mcps-students-are-celebrating-the-2020-holiday-season-by-maya-g/fb9f5b_b71fb6699c4440e4a3193f77300a94b2.webp"
 excerpt: "As winter break gets closer, people have been brainstorming ideas on how they can maintain traditions and make the holidays special in this unusual time. Some families might be traveling this year, but most are going…"
 draft: false

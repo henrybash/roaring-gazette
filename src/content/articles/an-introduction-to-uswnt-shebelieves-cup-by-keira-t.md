@@ -2,7 +2,7 @@
 title: "An Introduction to: USWNT SheBelieves Cup"
 author: "Keira T."
 pubDate: 2021-02-10
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Sports and Recreation"]
 coverImage: "/images/articles/an-introduction-to-uswnt-shebelieves-cup-by-keira-t/fb9f5b_0c580b9b50e243d882b428c818bac60e.webp"
 excerpt: "Many people do not pay attention to women’s sports, let alone women’s soccer. But women can be just as impressive as men, maybe even more so. On February 18th, the U.S. Women’s soccer team will compete in their first…"
 draft: false

@@ -2,7 +2,7 @@
 title: "The Art of Astrology Signs"
 author: "Petra P."
 pubDate: 2020-06-09
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture"]
 coverImage: "/images/articles/the-art-of-astrology-signs-by-petra-p/fb9f5b_708db1c1f8cf429aad76b76e3186382e.webp"
 excerpt: "Have you ever wondered what your zodiac symbol means? Well here’s your chance to find out! (Don’t forget to fill out the survey at the bottom of this article!) Aries March 21 - April 19 An Aries is often impulsive…"
 draft: false

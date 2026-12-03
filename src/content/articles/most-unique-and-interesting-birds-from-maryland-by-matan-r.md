@@ -2,7 +2,7 @@
 title: "Most Unique and Interesting Birds from Maryland"
 author: "Matan R."
 pubDate: 2021-06-15
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/most-unique-and-interesting-birds-from-maryland-by-matan-r/fb9f5b_87bab5b7f6484a81973463b9c673d04a.webp"
 excerpt: "Animals are some of the most fascinating things in the whole universe. Like humans, they are living creatures and require food, water, shelter, and air. Many animals also have abilities far superior to humans, like…"
 draft: false

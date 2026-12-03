@@ -2,7 +2,7 @@
 title: "Procrastination: What is it and How do you stop it?"
 author: "Connie C."
 pubDate: 2022-02-10
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/procrastination-what-is-it-and-how-do-you-stop-it-by-connie-c/fb9f5b_426d3d97fb7842c8a7df510dd612e172.webp"
 excerpt: "Are you sick of having a lot of missing work due to procrastination? Do you want to learn how to stop procrastinating? Procrastination is a bad study habit to get into, no matter how much you do it. To start…"
 draft: false

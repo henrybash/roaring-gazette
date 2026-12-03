@@ -2,7 +2,7 @@
 title: "Book Review: Game Changer"
 author: "Shoshana P."
 pubDate: 2020-01-16
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/book-review-game-changer-by-shoshana-p/fb9f5b_529cdc5e53534e8ca57990d583b14a6f.webp"
 excerpt: "We’ve all heard of the dangers of playing football. In the fictional story Game Changer by Tommy Greenwald, thirteen-year-old Teddy Youngblood is in a coma. While this book is his story, he can’t tell it. Instead…"
 draft: false

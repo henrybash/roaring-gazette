@@ -19,12 +19,15 @@ interface Props {
 }
 
 const { article, articles } = Astro.props;
-const { title, author, pubDate, category, coverImage, excerpt, draft } = article.data;
+const { title, author, pubDate, category: categories, coverImage, excerpt, draft } = article.data;
 const { Content } = await render(article);
 // Many migrated posts open with their own picture, which Wix also used as the cover.
 // Don't show the same picture twice: the cover still appears on cards and link previews.
 const showCover = Boolean(coverImage) && !/^\s*!\[/.test(article.body ?? '');
-const related = articles.filter((a) => a.data.category === category && a.id !== article.id).slice(0, 3);
+// Related: other articles sharing any of this one's categories, newest first.
+const related = articles
+  .filter((a) => a.id !== article.id && a.data.category.some((c) => categories.includes(c)))
+  .slice(0, 3);
 const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length || 0) / 200));
 ---
 
@@ -32,7 +35,14 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
   <article class="container-page py-10">
     <header class="mx-auto max-w-3xl text-center">
       {draft && <p class="mb-3 inline-block rounded bg-yellow-200 px-2 py-0.5 text-xs font-bold uppercase">Draft</p>}
-      <a href={categoryUrl(category)} class="kicker hover:underline">{category}</a>
+      <p class="kicker">
+        {categories.map((c, i) => (
+          <>
+            {i > 0 && <span class="mx-1.5 text-ink/30" aria-hidden="true">·</span>}
+            <a href={categoryUrl(c)} class="hover:underline">{c}</a>
+          </>
+        ))}
+      </p>
       <h1 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">{title}</h1>
       {excerpt && <p class="mt-4 font-serif text-xl italic text-ink/70">{excerpt}</p>}
       <p class="mt-5 border-y border-ink/10 py-3 text-sm text-ink/70">
@@ -59,7 +69,7 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
 
     <footer class="mx-auto mt-12 flex max-w-2xl items-start justify-between gap-4 border-t-2 border-roar-600 pt-4 text-sm text-ink/60">
       <p>
-        Filed under <a href={categoryUrl(category)} class="font-semibold text-roar-700 hover:underline">{category}</a>.
+        Filed under {categories.map((c, i) => (<>{i > 0 && (i === categories.length - 1 ? ' and ' : ', ')}<a href={categoryUrl(c)} class="font-semibold text-roar-700 hover:underline">{c}</a></>))}.
         Have a story idea? Email <a href="mailto:jwmsnewspaper@gmail.com" class="underline">jwmsnewspaper@gmail.com</a>.
       </p>
       <HeartButton id={article.id} />
@@ -69,7 +79,7 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
   {related.length > 0 && (
     <section class="container-page" aria-labelledby="more-heading">
       <div class="rule mb-6 pt-3">
-        <h2 id="more-heading" class="font-display text-2xl font-black">More in {category}</h2>
+        <h2 id="more-heading" class="font-display text-2xl font-black">More like this</h2>
       </div>
       <div class="grid gap-8 sm:grid-cols-3">{related.map((a) => <ArticleCard article={a} />)}</div>
     </section>

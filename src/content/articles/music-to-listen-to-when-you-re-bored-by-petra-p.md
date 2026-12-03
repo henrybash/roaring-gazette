@@ -2,7 +2,7 @@
 title: "Music to Listen to When You're Bored"
 author: "Petra P."
 pubDate: 2020-06-09
-category: "Reviews"
+category: ["Reviews", "Art & Music"]
 coverImage: "/images/articles/music-to-listen-to-when-you-re-bored-by-petra-p/fb9f5b_db71c10c851b45ad870e0b4149fa5350.webp"
 excerpt: "Are you bored during quarantine? Need something to take your mind off of everything? Here are some of the BEST songs to tune in to when you have nothing to do! Dynasty is an alluringly song that will touch your heart…"
 draft: false

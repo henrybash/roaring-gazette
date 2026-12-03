@@ -2,7 +2,7 @@
 title: "Massive Change To Content Blockers: What It Means to MCPS"
 author: "Lucas W."
 pubDate: 2024-10-31
-category: "JWMS Life"
+category: ["JWMS Life", "Science, Technology, & Nature"]
 excerpt: "Change can come unexpectedly, and sometimes it comes forced. The change discussed in this article involves something that has been coming for a long time, but it is not widely known: Manifest V2, the platform that…"
 draft: false
 ---

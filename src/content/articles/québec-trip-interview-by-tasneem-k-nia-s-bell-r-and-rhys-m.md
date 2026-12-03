@@ -2,7 +2,7 @@
 title: "Québec Trip Interview"
 author: "Tasneem K., Nia S., Bell R., and Rhys M."
 pubDate: 2025-02-21
-category: "JWMS Life"
+category: ["JWMS Life", "Interviews"]
 coverImage: "/images/articles/québec-trip-interview-by-tasneem-k-nia-s-bell-r-and-rhys-m/fb9f5b_e895cdba5dfb4db288481b71732fa8a5.webp"
 excerpt: "Last week, we interviewed Mr. Lee about the Quebec Trip. Here’s what he said: What were the main events of the trip? We got to see basically Quebec City, like the old Quebec City. We got to see the Chateau Frontenac.…"
 draft: false

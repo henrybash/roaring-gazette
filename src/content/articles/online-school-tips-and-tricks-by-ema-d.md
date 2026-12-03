@@ -2,7 +2,7 @@
 title: "Online School Tips and Tricks"
 author: "Ema D."
 pubDate: 2020-11-04
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/online-school-tips-and-tricks-by-ema-d/fb9f5b_ab8df3ac760e4125b639845f96f09f56.webp"
 excerpt: "Online school can be tricky, especially during these tough times. Sometimes, it’s difficult to maintain organization and continue getting good grades when you have no motivation. Staying at home all day and having…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Impossible Creatures Book Reviews, By: Sofija N."
 author: "JWMS Newspaper Club"
 pubDate: 2025-03-20
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/impossible-creatures-book-reviews-by-sofija-n/fb9f5b_2a3bc33b49a8482e9b5ed08ccbd40cad.webp"
 excerpt: "Many people might have heard of the book Impossible Creatures, by Katherine Rundell. It takes place in some islands called the Archipelago, which is on this Earth, but hidden by some magic called the glimourie. The…"
 draft: false

@@ -2,7 +2,7 @@
 title: "JW Student Interviews: Band, Orchestra, & Choir Adjudication 2022"
 author: "Josie W. & Rafaella C."
 pubDate: 2022-04-29
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/jw-student-interviews-band-orchestra-choir-adjudication-2022-by-josie-w-rafaella-c/fb9f5b_c476867aa8b641bb82669e16fc7e6842.webp"
 excerpt: "Julius West’s band, orchestra, and choir ensembles recently attended their annual adjudication. During an adjudication, students’ musical performance is judged based on criteria such as intonation, dynamics, balance…"
 draft: false

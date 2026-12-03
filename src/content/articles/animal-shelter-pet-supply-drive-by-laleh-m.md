@@ -2,7 +2,7 @@
 title: "Animal Shelter Pet Supply Drive"
 author: "Laleh M."
 pubDate: 2025-01-30
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/animal-shelter-pet-supply-drive-by-laleh-m/fb9f5b_b7817558ba2f4fceb3e204bd7667c783.webp"
 excerpt: "- flat sheets (no tears or fraying) - towels (all sizes, not torn or frayed) - exam gloves, powder-free (all sizes) - rubbing alcohol - batteries (all sizes but mostly AA) - liquid hand soap in pump dispensers -…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Swift Steps Into the Spotlight-- Cue the Applause!"
 author: "Isabella M.F. and Kia E."
 pubDate: 2026-03-11
-category: "Current Events & Pop Culture"
+category: ["Current Events & Pop Culture", "Art & Music"]
 coverImage: "/images/articles/swift-steps-into-the-spotlight-cue-the-applause-by-isabella-m-f-and-kia-e/fb9f5b_45c66a6aa8f143d9ad1d8c3217fff70c.webp"
 excerpt: "It’s that time! Last year, on October 3rd, the famous singer and songwriter Taylor Swift, released her newest hit, The Life of A Showgirl. At its release, the album broke multiple records and sold millions of albums…"
 draft: false

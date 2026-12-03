@@ -2,7 +2,7 @@
 title: "A Cross Country Dream Team"
 author: "Aditi B."
 pubDate: 2019-11-22
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/a-cross-country-dream-team-by-aditi-b/fb9f5b_2e02badd21694990934bda8896cb912a.webp"
 excerpt: "Julius West Middle School recently wrapped up their cross country season, and wow, it was great! Coaches Mrs. Joanna Martinez-Mack and Mrs. Schaefer worked very hard to coach the talented runners this year, and they…"
 draft: false

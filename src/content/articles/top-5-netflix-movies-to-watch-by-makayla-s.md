@@ -2,7 +2,7 @@
 title: "Top 5 Netflix Movies to Watch"
 author: "Makayla S."
 pubDate: 2020-05-13
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/top-5-netflix-movies-to-watch-by-makayla-s/fb9f5b_b3ce51501f7447299cb63b2247c59ccb.webp"
 excerpt: "During quarantine, many of us have struggled to find good movies to watch. Here are some of the best on Netflix! #1.The Kissing Booth(Romantic Comedy) Elle and Lee are lifelong friends. When they were five, they made…"
 draft: false

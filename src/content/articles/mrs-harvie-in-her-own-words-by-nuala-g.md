@@ -2,7 +2,7 @@
 title: "Mrs. Harvie in Her Own Words"
 author: "Nuala G."
 pubDate: 2021-02-10
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/mrs-harvie-in-her-own-words-by-nuala-g/fb9f5b_bf3df68a4325487a9b6ae195f23c6452.webp"
 excerpt: "During my first semester at Julius West, I had Ms. Harvie for my art class. I quickly learned that she has an interesting personality and has a lot to teach students about art. I asked her if I could write an article…"
 draft: false

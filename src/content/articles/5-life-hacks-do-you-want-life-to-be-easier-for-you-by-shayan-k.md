@@ -2,7 +2,7 @@
 title: "5 Life Hacks: Do you want life to be easier for you?"
 author: "Shayan K."
 pubDate: 2022-02-10
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/5-life-hacks-do-you-want-life-to-be-easier-for-you-by-shayan-k/fb9f5b_341bb5582ddc4b39889b16da6c63a5e4.webp"
 excerpt: "Have you ever gone through a problem that took you so long to figure out, but then realized that there was a much easier way to do it? This article will share five awesome life hacks, which I hope you find useful! 1.…"
 draft: false

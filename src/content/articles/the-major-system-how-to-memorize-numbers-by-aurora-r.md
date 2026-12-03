@@ -2,7 +2,7 @@
 title: "The Major System: How To Memorize Numbers"
 author: "Aurora R."
 pubDate: 2020-11-18
-category: "Science, Technology, & Nature"
+category: ["Science, Technology, & Nature"]
 coverImage: "/images/articles/the-major-system-how-to-memorize-numbers-by-aurora-r/fb9f5b_26316003a8cf4ea3972bcf4f67b5f148.webp"
 excerpt: "I opened the door and hit a doll and broke her bone. Then on the floor, I see a shell red and black like the Milan soccer team that vibe gave me. Then, I sit down and sell kebab online to get enough money to watch a…"
 draft: false

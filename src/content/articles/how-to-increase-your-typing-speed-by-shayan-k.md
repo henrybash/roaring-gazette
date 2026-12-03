@@ -2,7 +2,7 @@
 title: "How to Increase Your Typing Speed"
 author: "Shayan K."
 pubDate: 2022-05-26
-category: "Advice & How-To"
+category: ["Advice & How-To"]
 coverImage: "/images/articles/how-to-increase-your-typing-speed-by-shayan-k/2dec8d61a3dcbc32575da89087d5b1d3.webp"
 excerpt: "Imagine you were absent and you had to rush to meet the deadline for an assignment you had written on paper but you needed to type on the computer. Instead of pecking one letter at a time, trying to locate where the…"
 draft: false

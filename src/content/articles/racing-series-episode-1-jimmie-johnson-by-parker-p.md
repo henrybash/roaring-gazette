@@ -2,7 +2,7 @@
 title: "Racing Series Episode 1: Jimmie Johnson"
 author: "Parker P."
 pubDate: 2025-12-10
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/racing-series-episode-1-jimmie-johnson-by-parker-p/fb9f5b_cf15cb3fef4b4dbeb369173c6454b32a.webp"
 excerpt: "The day is October 7th, 2001, where a young racer in search of his first big break in NASCAR, would race for Hendrick Motorsports, one of the most successful racing teams in the United States. Champion of the season…"
 draft: false

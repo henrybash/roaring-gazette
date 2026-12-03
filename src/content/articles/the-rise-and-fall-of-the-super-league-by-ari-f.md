@@ -2,7 +2,7 @@
 title: "The Quick Rise and Fall of the Super League"
 author: "Ari F."
 pubDate: 2021-05-06
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/the-rise-and-fall-of-the-super-league-by-ari-f/fb9f5b_add2589d301746869b25f037c5b2c519.webp"
 excerpt: "Have you ever had an idea that you thought would be incredible, only to realize minutes later it probably wasn’t the best idea? Well, that's what the creators of the European Super League are feeling right now. After…"
 draft: false

@@ -2,7 +2,7 @@
 title: "Spicing Up the Year with Perspectives On Valentine’s Day"
 author: "Megan T."
 pubDate: 2021-02-17
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/spicing-up-the-year-with-perspectives-on-valentine-s-day-by-megan-t/fb9f5b_5ae26ef380374b56819df50cd952c517.webp"
 excerpt: "It’s finally that time of year when you get to spread more love to everyone. It’s the week after Valentine’s Day, a worldwide celebration to express joyful feelings! Although you are supposed to love your friends and…"
 draft: false

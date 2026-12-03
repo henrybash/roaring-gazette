@@ -2,7 +2,7 @@
 title: "Boys Basketball Team Victorious Over Cabin John Middle School"
 author: "Ryan M., Jonah L., and Parker P."
 pubDate: 2025-01-17
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/boys-basketball-team-victorious-over-cabin-john-middle-school-by-ryan-m-jonah-l-and-parker-p/fb9f5b_e10538e95cac46c1bf488d9f9c32c6d4.webp"
 excerpt: "On Wednesday, January 15th, the JW Boys Basketball team faced off against Cabin John Middle School. The game started strong, with the Jaguars scoring the first basket and a three-pointer soon after. 8th grader Eelai…"
 draft: false

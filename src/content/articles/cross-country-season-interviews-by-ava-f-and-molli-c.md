@@ -2,7 +2,7 @@
 title: "Cross Country Season Interviews"
 author: "Ava F. and Molli C."
 pubDate: 2021-12-02
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/cross-country-season-interviews-by-ava-f-and-molli-c/11062b_1f39976c4733405ab8cd34cf27b3cce5.webp"
 excerpt: "The 2021 JW Cross Country season has been a wonderful experience for everyone on the team! Their most recent meet was an away meet at Thomas W. Pyle Middle School. We asked two student-athletes, Gwen H. and Lily H.…"
 draft: false

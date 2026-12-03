@@ -26,7 +26,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
 
         <section aria-label="Top stories" class="grid gap-8 border-b-2 border-ink py-6 lg:grid-cols-3">
           <article class="group lg:col-span-2 lg:border-r lg:border-ink/15 lg:pr-8">
-            <a href={categoryUrl(lead.data.category)} class="kicker hover:underline">{lead.data.category}</a>
+            <a href={categoryUrl(lead.data.category[0]!)} class="kicker hover:underline">{lead.data.category[0]}</a>
             <h2 class="mt-2 font-display text-4xl font-black leading-[1.05] sm:text-5xl">
               <a href={articleUrl(lead)} class="hover:text-roar-700">{lead.data.title}</a>
             </h2>
@@ -53,7 +53,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
               {sidebar.map((a) => (
                 <li class="flex gap-3 py-4">
                   <div class="min-w-0 flex-1">
-                    <a href={categoryUrl(a.data.category)} class="kicker text-[10px] hover:underline">{a.data.category}</a>
+                    <a href={categoryUrl(a.data.category[0]!)} class="kicker text-[10px] hover:underline">{a.data.category[0]}</a>
                     <h3 class="mt-0.5 font-display text-lg font-bold leading-snug">
                       <a href={articleUrl(a)} class="hover:text-roar-700">{a.data.title}</a>
                     </h3>
@@ -79,7 +79,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
                     <img src={withBase(a.data.coverImage)} alt="" loading="lazy" class="aspect-[3/2] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
                   </a>
                 )}
-                <a href={categoryUrl(a.data.category)} class="kicker text-[10px] hover:underline">{a.data.category}</a>
+                <a href={categoryUrl(a.data.category[0]!)} class="kicker text-[10px] hover:underline">{a.data.category[0]}</a>
                 <h3 class="mt-1 font-display text-xl font-bold leading-snug">
                   <a href={articleUrl(a)} class="hover:text-roar-700">{a.data.title}</a>
                 </h3>
@@ -103,7 +103,7 @@ const briefs = rest.slice(7, 19); // text-only headlines
             <ul class="gap-8 sm:columns-2 lg:columns-3 [column-rule:1px_solid_rgb(15_27_51/0.12)]">
               {briefs.map((a) => (
                 <li class="mb-5 break-inside-avoid border-b border-ink/10 pb-4">
-                  <a href={categoryUrl(a.data.category)} class="kicker text-[10px] hover:underline">{a.data.category}</a>
+                  <a href={categoryUrl(a.data.category[0]!)} class="kicker text-[10px] hover:underline">{a.data.category[0]}</a>
                   <h3 class="mt-0.5 font-display text-base font-bold leading-snug">
                     <a href={articleUrl(a)} class="hover:text-roar-700">{a.data.title}</a>
                   </h3>

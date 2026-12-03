@@ -2,7 +2,7 @@
 title: "COVID-19 Vaccines for Kids: What You Should Know"
 author: "Aurora R."
 pubDate: 2021-06-09
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/covid-19-vaccines-for-kids-what-you-should-know-by-aurora-r/fb9f5b_88f279fe3e514229a841bc6e55cb472f.webp"
 excerpt: "March 12th. Though few remember the date, everyone knows the change that day brought: it was the day schools were announced to close. That’s when we knew things were becoming serious. I remember it was a Thursday…"
 draft: false

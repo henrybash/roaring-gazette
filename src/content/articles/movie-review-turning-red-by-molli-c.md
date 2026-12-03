@@ -2,7 +2,7 @@
 title: "Movie Review: Turning Red"
 author: "Molli C."
 pubDate: 2022-05-12
-category: "Reviews"
+category: ["Reviews"]
 coverImage: "/images/articles/movie-review-turning-red-by-molli-c/fb9f5b_a485ec3b3fb548b6bb0479087c1b20aa.webp"
 excerpt: "Turning Red is a new animation brought to you by the Pixar film about a young girl named Meilin Lee. She is a girl living back in 2002 dealing with navigating growing pains, but there is a twist when Meilin gets too…"
 draft: false

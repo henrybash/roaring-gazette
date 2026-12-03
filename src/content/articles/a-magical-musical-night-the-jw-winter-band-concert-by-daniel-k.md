@@ -2,7 +2,7 @@
 title: "A Magical & Musical Night: The JW Winter Band Concert"
 author: "Daniel K."
 pubDate: 2022-01-07
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/a-magical-musical-night-the-jw-winter-band-concert-by-daniel-k/1866e77fa23f4efba5fee26987a72c40.webp"
 excerpt: "The Winter Band Concert was performed on December 14, during which the 6th, 7th and 8th grade bands gathered in the main gym so they could play their music in a larger, grander space. The teachers and staff placed…"
 draft: false

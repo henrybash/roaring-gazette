@@ -2,7 +2,7 @@
 title: "All About Imagineering"
 author: "Jonah L., Parker P., and Henry W."
 pubDate: 2025-02-27
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/all-about-imagineering-by-jonah-l-parker-p-and-henry-w/fb9f5b_dba624404222457b82f08401a93a6190.webp"
 excerpt: "Imagineering is one of the many electives at JW. It involves making movies with classmates and friends, using Chromebooks, and working on fun projects. Now you're probably wondering how we make these videos, right?…"
 draft: false

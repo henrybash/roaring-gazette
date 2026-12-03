@@ -2,7 +2,7 @@
 title: "The Cell Phone Policy at JW: Is it Fair?"
 author: "Juno S."
 pubDate: 2023-02-06
-category: "Opinion (Op-Ed) Pieces"
+category: ["Opinion (Op-Ed) Pieces"]
 coverImage: "/images/articles/the-cell-phone-policy-at-jw-is-it-fair-by-juno-s/fb9f5b_f3df5537fb294c6d9f8b435b13fe8e95.webp"
 excerpt: "“The cell phone policy has pros and cons,” said a 7th grader. “Last year, the teachers let us use our cell phones during certain times, but this year, we can’t use them at all, unless it’s in the cafeteria. The good…"
 draft: false

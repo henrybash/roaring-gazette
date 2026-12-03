@@ -2,7 +2,7 @@
 title: "Trusting the Process: Margaret Purce’s Journey to the USWNT Stage"
 author: "Keira T."
 pubDate: 2021-06-08
-category: "Sports and Recreation"
+category: ["Sports and Recreation"]
 coverImage: "/images/articles/trusting-the-process-margaret-purce-s-journey-to-the-uswnt-stage-by-keira-t/fb9f5b_cb8c7eaa68514ba89b305c90957f53e5.webp"
 excerpt: "U.S. Women's National Team (USWNT) defender Margaret \"Midge\" Purce is making her mark as a professional soccer player on and off the field. Margaret Purce, who is now a pro soccer player, quite surprisingly is a…"
 draft: false

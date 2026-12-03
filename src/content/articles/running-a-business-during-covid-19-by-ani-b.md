@@ -2,7 +2,7 @@
 title: "Running a Business During COVID-19"
 author: "Ani B."
 pubDate: 2020-12-14
-category: "JWMS Life"
+category: ["JWMS Life"]
 coverImage: "/images/articles/running-a-business-during-covid-19-by-ani-b/fb9f5b_9d460dc6b87b44e59bbcff3e59f9fe27.webp"
 excerpt: "Running a business may seem easy, but it's not as easy as you think it is. It's undeniable that a lot of businesses are suffering as a result of the pandemic. We interviewed many entrepreneurs to gain perspective and…"
 draft: false
