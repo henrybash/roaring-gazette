@@ -1,0 +1,54 @@
+---
+/** Click any image in an article to see it full size. Esc, a click, or the × closes it. */
+---
+
+<dialog
+  id="lightbox"
+  aria-label="Enlarged image"
+  class="m-0 h-full max-h-none w-full max-w-none bg-transparent p-0 backdrop:bg-navy-900/90 backdrop:backdrop-blur-sm"
+>
+  <div class="flex h-full w-full cursor-zoom-out items-center justify-center p-4 sm:p-10" data-lightbox-close>
+    <img alt="" class="max-h-full max-w-full rounded-lg object-contain shadow-2xl" data-lightbox-img />
+  </div>
+  <button
+    type="button"
+    class="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full bg-white/10 text-2xl leading-none text-white hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
+    aria-label="Close"
+    data-lightbox-close
+  >
+    ×
+  </button>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('lightbox') as HTMLDialogElement | null;
+  const big = dialog?.querySelector<HTMLImageElement>('[data-lightbox-img]');
+
+  if (dialog && big) {
+    const images = document.querySelectorAll<HTMLImageElement>('article figure img, article .prose img');
+    for (const img of images) {
+      img.classList.add('cursor-zoom-in');
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', img.alt ? `Enlarge image: ${img.alt}` : 'Enlarge image');
+      const open = () => {
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt;
+        dialog.showModal();
+        document.documentElement.style.overflow = 'hidden';
+      };
+      img.addEventListener('click', open);
+      img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          open();
+        }
+      });
+    }
+    for (const el of dialog.querySelectorAll('[data-lightbox-close]')) el.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+      document.documentElement.style.overflow = '';
+      big.removeAttribute('src');
+    });
+  }
+</script>

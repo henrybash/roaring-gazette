@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import HeartButton from '../../components/HeartButton.astro';
+import Lightbox from '../../components/Lightbox.astro';
 import { getPublishedArticles, formatDate, type Article } from '../../lib/articles';
 import { categoryUrl } from '../../lib/categories';
 import { withBase } from '../../lib/url';
@@ -20,6 +21,9 @@ interface Props {
 const { article, articles } = Astro.props;
 const { title, author, pubDate, category, coverImage, excerpt, draft } = article.data;
 const { Content } = await render(article);
+// Many migrated posts open with their own picture, which Wix also used as the cover.
+// Don't show the same picture twice: the cover still appears on cards and link previews.
+const showCover = Boolean(coverImage) && !/^\s*!\[/.test(article.body ?? '');
 const related = articles.filter((a) => a.data.category === category && a.id !== article.id).slice(0, 3);
 const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length || 0) / 200));
 ---
@@ -40,7 +44,7 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
       </p>
     </header>
 
-    {coverImage && (
+    {showCover && coverImage && (
       <figure class="mx-auto mt-8 max-w-4xl">
         <img src={withBase(coverImage)} alt="" class="mx-auto block h-auto max-h-[70vh] w-auto max-w-full rounded-2xl shadow-lg shadow-roar-900/10" />
       </figure>
@@ -51,6 +55,7 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
     >
       <Content />
     </div>
+    <Lightbox />
 
     <footer class="mx-auto mt-12 flex max-w-2xl items-start justify-between gap-4 border-t-2 border-roar-600 pt-4 text-sm text-ink/60">
       <p>
