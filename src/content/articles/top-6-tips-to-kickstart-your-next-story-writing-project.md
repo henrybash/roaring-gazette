@@ -1,13 +1,16 @@
 ---
-title: "Top 6 Tips to Kickstart Your Next Story Writing Project"
-author: "JWMS Newspaper Club"
+title: Top 6 Tips to Kickstart Your Next Story Writing Project, by Ben D.
+author: JWMS Newspaper Club
 pubDate: 2026-11-19
-category: "JWMS Life"
-excerpt: "Have you ever had an idea that you think would make a great story? Perhaps you have a seed of a plot, an original character outline, an exotic setting, or an ingenious magic system. But how do you write your story if…"
+category: JWMS Life
+coverImage: /images/articles/top-6-tips-to-kickstart-your-next-story-writing-project/pexels-cottonbro-6830862.jpg
+excerpt: Have you ever had an idea that you think would make a great story?
+  Perhaps you have a seed of a plot, an original character outline, an exotic
+  setting, or an ingenious magic system. But how do you write your story if…
+featured: false
 draft: false
 ---
 
-by Ben D.
 
 Have you ever had an idea that you think would make a great story? Perhaps you have a seed of a plot, an original character outline, an exotic setting, or an ingenious magic system. But how do you write your story if you struggle to start it? That’s a problem that lots of people encounter, but these 6 tips will help kick-start your first chapter.
 
