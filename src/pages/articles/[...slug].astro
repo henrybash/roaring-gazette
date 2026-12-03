@@ -42,12 +42,12 @@ const minutes = Math.max(1, Math.round(((article.body ?? '').split(/\s+/).length
 
     {coverImage && (
       <figure class="mx-auto mt-8 max-w-4xl">
-        <img src={withBase(coverImage)} alt="" class="max-h-[70vh] w-full rounded-2xl object-contain shadow-lg shadow-roar-900/10" />
+        <img src={withBase(coverImage)} alt="" class="mx-auto block h-auto max-h-[70vh] w-auto max-w-full rounded-2xl shadow-lg shadow-roar-900/10" />
       </figure>
     )}
 
     <div
-      class="prose prose-lg mx-auto mt-10 max-w-2xl font-serif prose-headings:font-display prose-a:text-roar-700 prose-img:mx-auto prose-img:rounded-xl prose-blockquote:border-roar-500 prose-strong:text-ink"
+      class="prose prose-lg mx-auto mt-10 max-w-2xl font-serif prose-headings:font-display prose-a:text-roar-700 prose-img:mx-auto prose-img:rounded-2xl prose-img:shadow-lg prose-img:shadow-roar-900/10 prose-blockquote:border-roar-500 prose-strong:text-ink"
     >
       <Content />
     </div>
