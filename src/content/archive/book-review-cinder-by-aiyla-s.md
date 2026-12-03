@@ -8,7 +8,7 @@ excerpt: "Marissa Meyer’s Cinder, the first book in the New York Times #1 Best
 draft: false
 ---
 
-Marissa Meyer’s *Cinder*, the first book in the *New York Times* [#1](https://www.theroaringgazette.net/home/hashtags/1) Bestselling series *The Lunar Chronicles*, is a riveting and fascinating science fiction novel recounting the fictitious tale of a
+Marissa Meyer’s *Cinder*, the first book in the *New York Times* #1 Bestselling series *The Lunar Chronicles*, is a riveting and fascinating science fiction novel recounting the fictitious tale of a
 
 sixteen-year-old cyborg in a futuristic world. What with Meyer’s detailed, prolific writing;
 

@@ -14,13 +14,13 @@ The Black Eyed Susan Book Award is a children’s book award in Maryland. Named 
 
 *Rebound* by Kwame Alexander
 
-[*Halfway Normal*](https://www.theroaringgazette.net/home/book-review-halfway-normal-by-shoshana-p) by Barbara Dee
+[*Halfway Normal*](/articles/book-review-halfway-normal-by-shoshana-p/) by Barbara Dee
 
-[*Game Changer*](https://www.theroaringgazette.net/home/book-review-game-changer-by-shoshana-p) by Tommy Greenwald
+[*Game Changer*](/articles/book-review-game-changer-by-shoshana-p/) by Tommy Greenwald
 
-[*Lifeboat 12*](https://www.theroaringgazette.net/home/book-review-lifeboat-12-by-shoshana-p) by Susan Hood
+[*Lifeboat 12*](/articles/book-review-lifeboat-12-by-shoshana-p/) by Susan Hood
 
-[*Deep Water*](https://www.theroaringgazette.net/home/book-review-deep-water-by-shoshana-p) by Watt Key
+[*Deep Water*](/articles/book-review-deep-water-by-shoshana-p/) by Watt Key
 
 *The Miscalculations of Lightning Girl* by Stacy McAnulty
 

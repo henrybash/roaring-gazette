@@ -18,12 +18,12 @@ Well, some people just naturally take advantage of others on the internet. Some 
 
 The first piece of advice is VERY well-known. Even your parents know this one.
 
-**Tip [#1](https://www.theroaringgazette.net/home/hashtags/1): Don't click on any questionable links or links that you don’t recognize.**
+**Tip #1: Don't click on any questionable links or links that you don’t recognize.**
 
-Next is **Tip [#2](https://www.theroaringgazette.net/home/hashtags/2): Use secure passwords.**
+Next is **Tip #2: Use secure passwords.**
 
 If, for example, you use a password that is just "*cat123,*" then once that account with that password gains traction, it’ll be simple for anyone to guess that password. According to ["](https://www.security.org/how-secure-is-my-password/)[How Secure Is My Password](https://www.security.org/how-secure-is-my-password/)," "*cat123"* is in the top 5280 most used passwords. You might think, “Oh the top 5280 isn’t *THAT* bad.” And to that I’ll say, yes it is. In fact, according to the same security site, a computer can crack that password INSTANTLY.
 
-And finally, **Tip [#3](https://www.theroaringgazette.net/home/hashtags/3): Keep your information safe.**
+And finally, **Tip #3: Keep your information safe.**
 
 You can use a VPN (Virtual Private Network), a Virtual Machine (I’d recommend a Linux Virtual Machine), or you even a USB to store files if you ever get infected with a virus or malware. Whatever is in your price range is the best choice. Students, the only people that it is safe to share your passwords with are your parents or guardians. Stay safe online.

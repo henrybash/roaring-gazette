@@ -268,8 +268,12 @@ class Converter:
         text = "".join(self.inline(c) for c in node.children)
         if node.name == "a" and node.get("href"):
             href = node["href"]
-            if href.startswith(BASE_URL + "/post/"):
-                href = "/articles/" + href.split("/post/", 1)[1].strip("/") + "/"
+            if "/hashtags/" in href:
+                return text  # Wix turns "#1", "#tips" etc. into hashtag-page links; keep just the text
+            for prefix in ("/post/", "/home/"):  # links to other Gazette posts → the new article URL
+                if href.startswith(BASE_URL + prefix) and href.rstrip("/") != BASE_URL + prefix.rstrip("/"):
+                    href = "/articles/" + href.split(prefix, 1)[1].strip("/") + "/"
+                    break
             return f"[{text.strip()}]({href})" if text.strip() else ""
         if node.name == "code":
             return f"`{node.get_text()}`"

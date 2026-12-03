@@ -14,13 +14,13 @@ The 80’s gave us technological breakthroughs like walkmans and gameboys along 
 
 ![](/images/articles/top-80-s-bands-by-brynn-johnson/fb9f5b_76076493468945f594eb1b5eab3302ea.webp)
 
-One band you probably already know is Queen. Even though they rose to the top in 1974, they’re considered an 80’s band for their rock and roll hits. The band members were Freddie Mercury as lead singer and pianist, Brian May, singer and guitarist, John Deacon on bass, and finally Roger Taylor, singer and drummer. They first started in 1970, and after changing their band name from Smile to Queen, soon after signed with EMI records. In 1975 “Bohemian Rhapsody” reached [#1](https://www.theroaringgazette.net/home/hashtags/1) in the UK for a record of nine weeks. Five years later “Another One Bites The Dust” hit [#1](https://www.theroaringgazette.net/home/hashtags/1) in America, and in 1981 “Under Pressure” reached [#1](https://www.theroaringgazette.net/home/hashtags/1) in the UK.
+One band you probably already know is Queen. Even though they rose to the top in 1974, they’re considered an 80’s band for their rock and roll hits. The band members were Freddie Mercury as lead singer and pianist, Brian May, singer and guitarist, John Deacon on bass, and finally Roger Taylor, singer and drummer. They first started in 1970, and after changing their band name from Smile to Queen, soon after signed with EMI records. In 1975 “Bohemian Rhapsody” reached #1 in the UK for a record of nine weeks. Five years later “Another One Bites The Dust” hit #1 in America, and in 1981 “Under Pressure” reached #1 in the UK.
 
 ## 2. Guns N’ Roses
 
 ![](/images/articles/top-80-s-bands-by-brynn-johnson/fb9f5b_bbdc8a336bce4d3ba6628aae48879203.webp)
 
-“Guns N’ Roses” are a rock band most famous for some of their songs like “Paradise City” and “Sweet Child O’ Mine,” which was [#1](https://www.theroaringgazette.net/home/hashtags/1) in America for two weeks. The band’s original members were Axl Rose who formed the band and played on it as lead vocalist, Paul Hudson, who changed his name to “Slash,” on guitar, Izzy Stradlin an original member of the band on guitar, Duff McKagan on bass, and Steven Adler on drums. Along with the band’s popular music, they also got publicity for their constant arrests.
+“Guns N’ Roses” are a rock band most famous for some of their songs like “Paradise City” and “Sweet Child O’ Mine,” which was #1 in America for two weeks. The band’s original members were Axl Rose who formed the band and played on it as lead vocalist, Paul Hudson, who changed his name to “Slash,” on guitar, Izzy Stradlin an original member of the band on guitar, Duff McKagan on bass, and Steven Adler on drums. Along with the band’s popular music, they also got publicity for their constant arrests.
 
 ## 3. Bon Jovi
 

@@ -10,7 +10,7 @@ draft: false
 
 ## Snacks Unwrapped
 
-## [#1](https://www.theroaringgazette.net/home/hashtags/1) - Cheetos
+## #1 - Cheetos
 
 **INTRODUCTION**
 

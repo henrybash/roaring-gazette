@@ -12,11 +12,11 @@ Lately, the release of the Xbox Series X and PlayStation 5 has gotten all the at
 
 ![](/images/articles/top-3-pc-games-to-play-by-brice-y/fb9f5b_dbeda36d02e645ccaaaf4fc3043ede1c.webp)
 
-**[#1](https://www.theroaringgazette.net/home/hashtags/1): Roblox**
+**#1: Roblox**
 
 Roblox is a platform that has existed since it’s beta in 2004, and it has millions or even billions of games on it, including gameplay options like Phantom Forces (a team game), Adopt Me (a roleplaying game), Royale High (another roleplaying game), Welcome to Bloxburg, Reason 2 Die (a zombie game), and much more. You can find any type of game on Roblox, and you can also make your own games with blocks you can summon out of thin air and with Roblox’s very own code language, Lua. You can play with your friends and meet new people with Roblox’s chat system.
 
-### [#2](https://www.theroaringgazette.net/home/hashtags/2): Among Us
+### #2: Among Us
 
 Among Us is a mafia-type game where there are 1-3 impostors who are trying to kill all the crewmates (the innocent) while the crewmates are trying to finish their tasks and/or vote off the impostor(s).
 
@@ -28,7 +28,7 @@ find the body. The other two sabotages are simple. The crewmates have to hold th
 
 There are currently three maps in Among Us. The Skeld is the first map, and on April Fool's Day, the map structure is reversed and the map is called “ehT dlekS.” The second map is Mira HQ (based in the sky), and the third is Polus (based on a cold planet). For a game that was made a few years ago, it has a gigantic community of players.
 
-### [#3](https://www.theroaringgazette.net/home/hashtags/3): Geometry Dash
+### #3: Geometry Dash
 
 ![](/images/articles/top-3-pc-games-to-play-by-brice-y/fb9f5b_445de31ec4ab4337a09d6e7094732c9c.webp)
 
