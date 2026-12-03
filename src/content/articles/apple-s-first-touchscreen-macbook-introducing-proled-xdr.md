@@ -7,6 +7,7 @@ coverImage: /images/articles/apple-s-first-touchscreen-macbook-introducing-prole
 excerpt: Apple has finally released a touchscreen MacBook Pro, breaking its
   16-year design rule. Announced on October 28, 2026, the new laptop lets users
   interact with the 14-inch and 16-inch display options in ways…
+featured: false
 draft: false
 ---
 
