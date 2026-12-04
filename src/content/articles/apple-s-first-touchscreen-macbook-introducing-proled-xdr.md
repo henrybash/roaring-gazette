@@ -1,6 +1,6 @@
 ---
 title: "Apple’s First Touchscreen MacBook: Introducing PROLED XDR"
-author: JWMS Newspaper Club
+author: Henry W.
 pubDate: 2026-12-03
 category: Science, Technology, & Nature
 coverImage: /images/articles/apple-s-first-touchscreen-macbook-introducing-proled-xdr/fb9f5b_1dc9280eee324c6cb6d9d55f888d34a9.webp
