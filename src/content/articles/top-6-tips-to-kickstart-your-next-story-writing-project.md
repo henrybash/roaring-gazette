@@ -1,6 +1,6 @@
 ---
-title: Top 6 Tips to Kickstart Your Next Story Writing Project, by Ben D.
-author: JWMS Newspaper Club
+title: Top 6 Tips to Kickstart Your Next Story Writing Project
+author: Ben D.
 pubDate: 2026-11-19
 category:
   - Advice & How-To
